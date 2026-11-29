@@ -7060,7 +7060,17 @@
     "malware",
     "empresas",
     "estafa expuesta"
-   ]
+   ],
+   "localizations": {
+    "en": {
+     "title": "\"Attached is your pending invoice\": The email that installs a virus #shorts",
+     "description": "Scam exposed No. 35: \"attached is your pending invoice\": the email that installs a virus 📎\nAn email arrives that looks like it's from a vendor, a utility company, or a courier: \"attached is your invoice\" or \"your payment was declined\". The attachment (a .zip file, a document asking to \"enable content\", or a link to \"view invoice\") installs software that steals passwords or hijacks your computer.\nWhat to do: if you weren't expecting that invoice, don't open it. Confirm with the vendor through another channel, and never enable macros in documents sent to you.\n\nComment INVOICE if you received one you didn't recognize 👇\nSend this to whoever manages the business accounts.\n\nAI-generated voice · Educational cybersecurity content.\n#scamexposed #phishing #malware #business #cybersecurity"
+    },
+    "pt": {
+     "title": "\"Segue em anexo a sua fatura pendente\": o e-mail que instala um vírus #shorts",
+     "description": "Golpe exposto Nº 35: \"segue em anexo a sua fatura pendente\": o e-mail que instala um vírus 📎\nChega um e-mail que parece ser de um fornecedor, de uma empresa de serviços ou de uma transportadora: \"segue em anexo a sua fatura\" ou \"seu pagamento foi recusado\". O arquivo anexado (um .zip, um documento pedindo para \"habilitar conteúdo\" ou um link para \"ver fatura\") instala um programa que rouba senhas ou sequestra o computador.\nO que fazer: se você não esperava essa fatura, não abra. Confirme com o fornecedor por outro canal e nunca ative macros em documentos enviados para você.\n\nComente FATURA se você recebeu uma que não reconheceu 👇\nEnvie isto para quem cuida das contas da empresa.\n\nVoz gerada por IA · Conteúdo educativo de cibersegurança.\n#golpeexposto #phishing #malware #empresas #ciberseguranca"
+    }
+   }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
  },
@@ -7106,7 +7116,17 @@
     "verificacion en dos pasos",
     "familia",
     "hack del dia"
-   ]
+   ],
+   "localizations": {
+    "en": {
+     "title": "Safer Internet Day: 4 Things in 5 Minutes #shorts",
+     "description": "Hack of the day No. 67: today is Safer Internet Day: 4 things in 5 minutes ✅\nToday, February 9, is Safer Internet Day worldwide. Take advantage and do these 4 things:\n1. Update your phone and apps.\n2. Enable two-step verification on your email and WhatsApp.\n3. Change the password you reuse the most.\n4. Agree on an emergency keyword with your family.\nFive minutes today save you trouble tomorrow.\n\nComment DONE when you finish all 4 👇\nSend it to your whole family.\n\nSource: Better Internet for Kids (European Commission), Safer Internet Day 2027.\nAI-generated voice · Cybersecurity educational content.\n#hackoftheday #saferinternetday #cybersecurity #family #dr"
+    },
+    "pt": {
+     "title": "Dia da Internet Segura: 4 coisas em 5 minutos #shorts",
+     "description": "Hack do dia Nº 67: hoje é o Dia da Internet Segura: 4 coisas em 5 minutos ✅\nHoje, 9 de fevereiro, é o Dia da Internet Segura no mundo todo. Aproveite e faça estas 4 coisas:\n1. Atualize o celular e os aplicativos.\n2. Ative a verificação em duas etapas no seu e-mail e no WhatsApp.\n3. Mude a senha que você mais repete.\n4. Combine uma palavra-chave para emergências com a sua família.\nCinco minutos hoje te economizam dor de cabeça amanhã.\n\nComente FEITO quando terminar as 4 👇\nEnvie para toda a sua família.\n\nFonte: Better Internet for Kids (Comissão Europeia), Dia da Internet Segura 2027.\nVoz gerada por IA · Conteúdo educativo de cibersegurança.\n#hackdodia #diadainternetsegura #ciberseguranca #familia #rd"
+    }
+   }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
  },
@@ -7152,7 +7172,17 @@
     "ajedrez",
     "inteligencia artificial",
     "historia de la tecnologia"
-   ]
+   ],
+   "localizations": {
+    "en": {
+     "title": "February 10, 1996: A computer beats the chess champion #shorts",
+     "description": "Happened in tech No. 23: February 10, 1996: A computer beats the world chess champion ♟️\nOn February 10, 1996, Deep Blue, an IBM computer, won a game against Garry Kasparov, the world champion. It was the first time a machine defeated a world champion in a game under tournament time controls. Kasparov won that match, but in the 1997 rematch, the machine won the entire match.\nToday, any chess app on your phone plays better than a human champion.\n\nComment CHESS if you play chess 👇\nSend it to someone who plays chess.\n\nSource: IBM.\nAI-generated voice · Educational content.\n#techhistory #chess #artificialintelligence #ai #curiosities"
+    },
+    "pt": {
+     "title": "10 de fevereiro de 1996: um computador vence o campeão de xadrez #shorts",
+     "description": "Aconteceu na tech Nº 23: 10 de fevereiro de 1996: um computador vence o campeão mundial de xadrez ♟️\nEm 10 de fevereiro de 1996, o Deep Blue, um computador da IBM, venceu uma partida contra Garry Kasparov, o campeão do mundo. Foi a primeira vez que uma máquina derrotou um campeão mundial em uma partida com tempo oficial de torneio. Kasparov venceu esse confronto, mas na revanche de 1997 a máquina venceu o confronto completo.\nHoje, qualquer aplicativo de xadrez no celular joga melhor que um campeão humano.\n\nComente XADREZ se você joga xadrez 👇\nEnvie para quem joga xadrez.\n\nFonte: IBM.\nVoz gerada por IA · Conteúdo educativo.\n#historiadatecnologia #xadrez #inteligenciaartificial #ia #curiosidades"
+    }
+   }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
  },
@@ -7198,7 +7228,17 @@
     "historia del hackeo",
     "correo",
     "historia de la tecnologia"
-   ]
+   ],
+   "localizations": {
+    "en": {
+     "title": "February 2001: The virus that pretended to be a photo #shorts",
+     "description": "It happened in tech No. 24: February 2001: the virus pretending to be a celebrity's photo 🦠\nOn February 11, 2001, an email started arriving promising a photo of tennis player Anna Kournikova. The file looked like an image (.jpg), but actually ended in .vbs: it was a program. When opened, it automatically forwarded itself to all your contacts. In a few hours, it filled millions of inboxes.\nToday the trick is the same: a file that looks like a photo, video, or PDF, but is a program. If you weren't expecting it, don't open it.\n\nComment PHOTO if you've ever opened an attachment out of curiosity 👇\nSend this to someone who opens everything they receive.\n\nSource: F-Secure and press archives (2001).\nAI-generated voice · Educational content.\n#techhistory #virus #malware #cybersecurity #funfacts"
+    },
+    "pt": {
+     "title": "Fevereiro de 2001: o vírus que se passava por uma foto #shorts",
+     "description": "Aconteceu na tech Nº 24: fevereiro de 2001: o vírus que se passava por uma foto de uma famosa 🦠\nEm 11 de fevereiro de 2001, começou a chegar um e-mail prometendo uma foto da tenista Anna Kournikova. O arquivo parecia uma imagem (.jpg), mas na verdade terminava em .vbs: era um programa. Ao abri-lo, ele se reenviava sozinho para todos os seus contatos. Em poucas horas, lotou milhões de caixas de entrada.\nHoje o truque é o mesmo: um arquivo que parece foto, vídeo ou PDF, mas é um programa. Se você não estava esperando, não abra.\n\nComente FOTO se você já abriu um anexo por curiosidade 👇\nEnvie para quem abre tudo o que recebe.\n\nFonte: F-Secure e arquivo de imprensa (2001).\nVoz gerada por IA · Conteúdo educativo.\n#historiadatecnologia #virus #malware #ciberseguranca #curiosidades"
+    }
+   }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
  },
@@ -7234,7 +7274,17 @@
     "amor a distancia",
     "estafas",
     "republica dominicana"
-   ]
+   ],
+   "localizations": {
+    "en": {
+     "title": "Your long-distance love is coming for Valentine's… and needs money (Part 1) #shorts",
+     "description": "Scam Exposed No. 37 · Part 1/2: long-distance love is finally coming to see you… but needs help 💌\nChris has been talking for two months with someone met on a social network. They work abroad, can never video call because \"the camera is broken,\" but text every day. They're finally coming for Valentine's Day. Only, their luggage was held at the airport and they need 25,000 pesos for the customs fine.\n\nWhat would you do?\n\nComment SEND or NO and tell me what you would do 👇\nPart 2: Today at 6 PM. Follow me so you don't miss it.\nSend this to someone in a long-distance relationship.\n\nStory recreated for educational purposes. Voice generated with AI.\n#scams #valentinesday #dating #dominicanrepublic #cybersecurity"
+    },
+    "pt": {
+     "title": "Seu amor a distância vem no Dia dos Namorados… e precisa de dinheiro (Parte 1) #shorts",
+     "description": "Golpe Exposto Nº 37 · Parte 1/2: o amor a distância que finalmente vem te ver… mas precisa de ajuda 💌\nChris está há dois meses conversando com alguém que conheceu em uma rede social. Trabalha no exterior, nunca pode fazer videochamada porque \"a câmera está quebrada\", mas manda mensagem todo dia. Finalmente vai vir no Dia dos Namorados. Só que no aeroporto retiveram a bagagem e precisa de 25.000 pesos para a multa alfandegária.\n\nO que você faria?\n\nComente MANDO ou NÃO e me diga o que você faria 👇\nParte 2: hoje às 6 da tarde. Siga-me para não perder.\nEnvie para quem tem um relacionamento a distância.\n\nHistória recriada para fins educativos. Voz gerada por IA.\n#golpes #diadosnamorados #relacionamentos #republicadominicana #ciberseguranca"
+    }
+   }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
  },
@@ -7252,7 +7302,17 @@
     "amor a distancia",
     "estafas",
     "republica dominicana"
-   ]
+   ],
+   "localizations": {
+    "en": {
+     "title": "Long-Distance Love Was Fake: How Romance Scams Work (Part 2) #shorts",
+     "description": "Scam Exposed No. 37 · Part 2/2: the answer was B: that person doesn't exist 💔\nThe photos are stolen from someone else and the story is set up to ask for money: first the plane ticket, then customs, then the hospital. The \"broken\" camera is so you never see their face.\nRed flags: no video call, asking for money for an emergency, and asking you not to tell anyone.\nWhat to do: search their photos on Google Images, request a video call before anything else, and if you already sent money, call your bank right away. It's not your fault: these scams are designed to make you fall in love.\n\nComment VIDEOCALL if you got it right 👇\nSend this to someone in a long-distance relationship.\n\nStory recreated for educational purposes. AI-generated voice.\n#scams #valentinesday #dating #dominicanrepublic #cybersecurity"
+    },
+    "pt": {
+     "title": "O Amor à Distância Era Falso: Como Funciona o Golpe Romântico (Parte 2) #shorts",
+     "description": "Golpe Exposto Nº 37 · Parte 2/2: a resposta era B: essa pessoa não existe 💔\nAs fotos são roubadas de outra pessoa e a história é inventada para pedir dinheiro: primeiro a passagem, depois a alfândega, depois o hospital. A câmera \"quebrada\" é para você nunca ver o rosto dela.\nSinais: sem chamada de vídeo, pede dinheiro por uma emergência e pede para você não contar a ninguém.\nO que fazer: busque as fotos no Google Imagens, peça uma chamada de vídeo antes de qualquer coisa e, se já mandou dinheiro, ligue para o seu banco agora. Não é sua culpa: esses golpes são feitos para apaixonar.\n\nComente CHAMADADEVIDEO se você acertou 👇\nEnvie para quem está em um relacionamento à distância.\n\nHistória recriada para fins educativos. Voz gerada por IA.\n#golpes #diadosnamorados #namoro #republicadominicana #ciberseguranca"
+    }
+   }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
  },
@@ -7270,7 +7330,17 @@
     "red wifi",
     "seguridad",
     "hack del dia"
-   ]
+   ],
+   "localizations": {
+    "en": {
+     "title": "Create a Wi-Fi network just for guests #shorts",
+     "description": "Hack of the day No. 69: create a Wi-Fi network just for guests 📶\nWhen you give your Wi-Fi password to guests, their phone (and whatever is installed on it) stays on the same network as your computers, cameras, and TVs.\nMost routers have a \"guest network\": a separate network, with another password, that gives internet access but doesn't let them see your devices.\nLog into your router settings (the address is usually on the bottom label) and look for \"Guest network\" or \"Guest\". If you can't find it, ask your internet provider.\n\nComment GUESTS once you create it 👇\nSend this to someone who always shares their Wi-Fi password.\n\nAI-generated voice · Educational cybersecurity content.\n#hackoftheday #cybersecurity #wifi #router #dr"
+    },
+    "pt": {
+     "title": "Crie uma rede Wi-Fi só para visitas #shorts",
+     "description": "Hack do dia N.º 69: crie uma rede Wi-Fi só para visitas 📶\nQuando você dá a sua senha do Wi-Fi para as visitas, o celular delas (e o que estiver instalado nele) fica na mesma rede que os seus computadores, câmeras e TVs.\nA maioria dos roteadores tem \"rede de convidados\": uma rede separada, com outra senha, que dá internet mas não deixa ver os seus dispositivos.\nAcesse as configurações do seu roteador (o endereço costuma estar na etiqueta de baixo) e procure por \"Rede de convidados\" ou \"Guest\". Se não encontrar, peça para a sua empresa de internet.\n\nComente VISITAS quando criar 👇\nEnvie para quem sempre compartilha a senha do Wi-Fi.\n\nVoz gerada por IA · Conteúdo educativo de cibersegurança.\n#hackdodia #ciberseguranca #wifi #roteador #rd"
+    }
+   }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
  },
