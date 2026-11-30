@@ -6682,7 +6682,17 @@
     "spanning tree",
     "mentes",
     "historia de la tecnologia"
-   ]
+   ],
+   "localizations": {
+    "en": {
+     "title": "Radia Perlman: The engineer who kept the internet from getting tangled #shorts",
+     "description": "Minds No. 12: Radia Perlman: The engineer who kept the internet from getting tangled 🕸️\nIn the 1980s, when many networks were being connected together, messages could get stuck going in circles until everything crashed. Radia Perlman invented a way for networks to find a single path without loops: the Spanning Tree Protocol. That's why she's called the mother of the internet, though she doesn't like that title.\n\nHer work is the foundation of almost all office and university networks.\n\nComment NETWORKS if you didn't know her 👇\nSend this to someone studying networking.\n\nSource: Internet Hall of Fame.\nAI-generated voice · Educational content.\n#minds #techhistory #networking #internet #technology"
+    },
+    "pt": {
+     "title": "Radia Perlman: a engenheira que impediu a internet de se emaranhar #shorts",
+     "description": "Mentes Nº 12: Radia Perlman: a engenheira que impediu a internet de se emaranhar 🕸️\nNos anos oitenta, quando muitas redes eram conectadas entre si, as mensagens podiam ficar dando voltas em círculo até colapsar tudo. Radia Perlman inventou uma forma de as redes encontrarem um único caminho sem círculos, o protocolo de árvore geradora. Por isso a chamam de mãe da internet, embora ela não goste desse título.\n\nO trabalho dela é a base de quase todas as redes de escritórios e universidades.\n\nComente REDES se você não a conhecia 👇\nEnvie para quem estuda redes.\n\nFonte: Internet Hall of Fame.\nVoz gerada por IA · Conteúdo educativo.\n#mentes #historiadatecnologia #redes #internet #tecnologia"
+    }
+   }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
  },
@@ -6952,7 +6962,17 @@
     "estafas",
     "dinero",
     "republica dominicana"
-   ]
+   ],
+   "localizations": {
+    "en": {
+     "title": "The investment a friend recommends… what would you do? (Part 1) #shorts",
+     "description": "Scam exposed No. 34 · Part 1/2: the \"investment\" recommended by someone you trust 🤝\nA lifelong friend of Chris tells him he joined an investment club: you put in 50,000 pesos and every week they pay you 10%. He shows him the deposits he already received. If he also brings others, he gets a bonus.\n\nWhat would you do?\n\nComment IN or OUT and tell me what you would do 👇\nPart 2: today at 6 PM. Follow me so you don't miss it.\nSend this to your church or work group.\n\nStory recreated for educational purposes. Voice generated with AI.\n#scams #investments #pyramidscheme #dominicanrepublic #cybersecurity"
+    },
+    "pt": {
+     "title": "O investimento que um amigo te recomenda… o que você faria? (Parte 1) #shorts",
+     "description": "Golpe exposto N.º 34 · Parte 1/2: o \"investimento\" recomendado por alguém de confiança 🤝\nUm amigo de longa data do Chris conta para ele que entrou em um clube de investimento: você coloca 50.000 pesos e toda semana te pagam 10%. Ele mostra os depósitos que já recebeu. Se além disso trouxer outros, ganha um bônus.\n\nO que você faria?\n\nComente ENTRARIA ou NÃO e me diga o que faria 👇\nParte 2: hoje às 6 da tarde. Siga-me para não perder.\nEnvie para o grupo da igreja ou do trabalho.\n\nHistória recriada para fins educativos. Voz gerada com IA.\n#golpes #investimentos #piramide #republicadominicana #ciberseguranca"
+    }
+   }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
  },
@@ -7026,7 +7046,17 @@
     "contraseñas",
     "tech explicada",
     "ciberseguridad"
-   ]
+   ],
+   "localizations": {
+    "en": {
+     "title": "What is a keylogger and how does it steal your passwords? #shorts",
+     "description": "Tech explained No. 21: what is a keylogger and how does it steal your passwords? ⌨️\nA keylogger is a program (or a small device plugged into your keyboard) that saves everything you type: passwords, messages, card numbers, and sends it to someone else.\nIt usually arrives hidden in pirated software, game \"cracks\", or attachments.\nTo protect yourself: don't log into your bank from public or someone else's computers, don't install pirated software, and enable two-factor authentication, so a stolen password isn't enough.\n\nComment KEYS if you use public computers 👇\nSend this to someone who logs into their bank from a work computer.\n\nAI-generated voice · Educational cybersecurity content.\n#techexplained #keylogger #malware #cybersecurity #rd"
+    },
+    "pt": {
+     "title": "O que é um keylogger e como ele rouba suas senhas? #shorts",
+     "description": "Tech explicada N.º 21: o que é um keylogger e como ele rouba suas senhas? ⌨️\nUm keylogger é um programa (ou um dispositivo conectado ao teclado) que salva tudo o que você digita: senhas, mensagens, números de cartão, e envia para outra pessoa.\nGeralmente chega escondido em programas piratas, \"cracks\" de jogos ou arquivos anexos.\nPara se proteger: não acesse seu banco em computadores públicos ou de terceiros, não instale programas piratas e ative a verificação em duas etapas, assim uma senha roubada não é suficiente.\n\nComente TECLAS se você usa computadores públicos 👇\nEnvie para quem acessa o banco pelo computador do trabalho.\n\nVoz gerada por IA · Conteúdo educativo de cibersegurança.\n#techexplicada #keylogger #malware #ciberseguranca #rd"
+    }
+   }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
  },
@@ -7044,7 +7074,17 @@
     "historia del hackeo",
     "yahoo",
     "historia de la tecnologia"
-   ]
+   ],
+   "localizations": {
+    "en": {
+     "title": "February 2000: A 15-year-old took down Yahoo #shorts",
+     "description": "It happened in tech #22: February 2000: a 15-year-old took down the biggest websites on the internet 💥\nOn February 7, 2000, Yahoo's website stopped working for hours. In the following days, other massive sites of the era went down. The person responsible was a 15-year-old Canadian student who went by \"Mafiaboy\": he used infected computers belonging to others to flood them with traffic, an attack known as denial-of-service.\nHe got caught because he bragged in forums. Lesson: many regular people's computers participated without their owners knowing.\n\nComment MAFIABOY if you didn't know this story 👇\nSend this to whoever says hackers are geniuses.\n\nSource: FBI and Royal Canadian Mounted Police (2000).\nAI-generated voice · Educational content.\n#techhistory #hackers #cybersecurity #internet #curiosities"
+    },
+    "pt": {
+     "title": "Fevereiro de 2000: um garoto de 15 anos derrubou o Yahoo #shorts",
+     "description": "Aconteceu na tech Nº 22: fevereiro de 2000: um garoto de 15 anos derrubou os maiores sites da internet 💥\nEm 7 de fevereiro de 2000, o site do Yahoo parou de funcionar por horas. Nos dias seguintes, outros sites gigantes da época caíram. O responsável era um estudante canadense de 15 anos que se chamava \"Mafiaboy\": ele usou computadores infectados de outras pessoas para inundá-los de tráfego, um ataque chamado de negação de serviço.\nEle foi pego porque se gabou em fóruns. Lição: muitos computadores de pessoas comuns participaram sem que seus donos soubessem.\n\nComente MAFIABOY se você não conhecia essa história 👇\nEnvie para quem diz que hackers são gênios.\n\nFonte: FBI e Polícia Montada do Canadá (2000).\nVoz gerada por IA · Conteúdo educativo.\n#historiadatecnologia #hackers #ciberseguranca #internet #curiosidades"
+    }
+   }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
  },
@@ -7062,7 +7102,17 @@
     "apps conectadas",
     "privacidad",
     "hack del dia"
-   ]
+   ],
+   "localizations": {
+    "en": {
+     "title": "Check which apps have access to your Instagram and Facebook #shorts",
+     "description": "Hack of the Day No. 66: check which apps have access to your Instagram and Facebook 🔗\nEvery time you log into an app or game \"with Facebook\" or grant permission to a follower app, that app can retain access to your account.\nCheck it: Meta Accounts Center → Password and security → or in Settings → Apps and websites. Remove any you don't recognize, especially \"who viewed your profile\" or \"free followers\" apps: they don't work and keep your data.\n\nComment REMOVED if you found a weird one 👇\nSend this to someone who used \"who viewed your profile\" apps.\n\nAI-generated voice · Cybersecurity educational content.\n#hackoftheday #cybersecurity #instagram #facebook #privacy"
+    },
+    "pt": {
+     "title": "Veja quais apps têm acesso ao seu Instagram e Facebook #shorts",
+     "description": "Hack do Dia N.º 66: veja quais apps têm acesso ao seu Instagram e Facebook 🔗\nToda vez que você entra em um app ou jogo \"com o Facebook\" ou dá permissão para um app de seguidores, esse app pode continuar com acesso à sua conta.\nConfira: Central de Contas da Meta → Senha e segurança → ou em Configurações → Apps e sites. Remova os que você não reconhecer, especialmente os de \"quem viu seu perfil\" ou \"seguidores grátis\": eles não funcionam e ficam com seus dados.\n\nComente REMOVI se encontrou algum estranho 👇\nMande para quem usou apps de \"quem viu seu perfil\".\n\nVoz gerada por IA · Conteúdo educativo de cibersegurança.\n#hackdodia #cibersegurança #instagram #facebook #privacidade"
+    }
+   }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
  },
@@ -7276,7 +7326,17 @@
     "privacidad",
     "gps",
     "hack del dia"
-   ]
+   ],
+   "localizations": {
+    "en": {
+     "title": "Which apps know where you are even when you don't use them? #shorts",
+     "description": "Hack of the day No. 68: which apps know where you are even when you're not using them? 📍\nSome apps have permission to see your location \"always\", even when closed. Many don't need it.\niPhone: Settings → Privacy & Security → Location Services: change to \"While Using the App\" or \"Never\".\nAndroid: Settings → Location → App location permissions: check those that say \"Allow all the time\".\nLeave \"always\" only for what truly needs it, like the app to find your phone.\n\nComment LOCATION with how many apps had permission always 👇\nSend this to whoever always has their GPS turned on.\n\nAI-generated voice · Educational cybersecurity content.\n#hackoftheday #cybersecurity #privacy #location #dr"
+    },
+    "pt": {
+     "title": "Quais apps sabem onde você está mesmo sem você usá-los? #shorts",
+     "description": "Hack do dia N.º 68: quais apps sabem onde você está mesmo quando não está usando? 📍\nAlguns apps têm permissão para ver sua localização \"sempre\", mesmo fechados. Muitos não precisam.\niPhone: Ajustes → Privacidade e Segurança → Serviços de Localização: mude para \"Durante o Uso do App\" ou \"Nunca\".\nAndroid: Configurações → Localização → Permissões do app para localização: confira os que dizem \"Permitir o tempo todo\".\nDeixe \"sempre\" só para o que realmente precisa, como o app para encontrar seu telefone.\n\nComente LOCALIZAÇÃO com quantos apps tinham permissão sempre 👇\nMande para quem tem o GPS sempre ligado.\n\nVoz gerada por IA · Conteúdo educativo de cibersegurança.\n#hackdodia #ciberseguranca #privacidade #localizacao #rd"
+    }
+   }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
  },
@@ -7378,7 +7438,17 @@
     "botnet",
     "tech explicada",
     "ciberseguridad"
-   ]
+   ],
+   "localizations": {
+    "en": {
+     "title": "What is a DDoS attack? Explained simply #shorts",
+     "description": "Tech explained No. 22: what is a DDoS attack and why does it take down entire websites? 🚧\nA denial of service (DDoS) attack is like thousands of people calling the same number at once: the line gets overloaded and real customers can't get through. Attackers use thousands of infected computers, cameras, and routers to send junk traffic at the same time.\nIt doesn't steal data by itself, but it leaves banks, stores, or governments out of service. That's why it's important not to leave your devices with default passwords: they could be participating without you knowing.\n\nComment TRAFFIC if a website ever failed to load for you because of this 👇\nSend this to someone who owns an online store.\n\nAI-generated voice · Educational cybersecurity content.\n#techexplained #ddos #cybersecurity #internet #tech"
+    },
+    "pt": {
+     "title": "O que é um ataque DDoS? Te explico fácil #shorts",
+     "description": "Tech explicada Nº 22: o que é um ataque DDoS e por que derruba sites inteiros? 🚧\nUm ataque de negação de serviço (DDoS) é como se milhares de pessoas ligassem ao mesmo tempo para o mesmo número: a linha fica saturada e os clientes de verdade não conseguem entrar. Os atacantes usam milhares de computadores, câmeras e roteadores infectados para enviar tráfego lixo ao mesmo tempo.\nNão rouba dados por si só, mas deixa bancos, lojas ou governos fora do ar. Por isso é importante não deixar seus dispositivos com a senha de fábrica: eles podem estar participando sem você saber.\n\nComente TRÁFEGO se alguma vez um site não carregou para você por causa disso 👇\nMande para quem tem uma loja online.\n\nVoz gerada por IA · Conteúdo educativo de cibersegurança.\n#techexplicada #ddos #ciberseguranca #internet #tecnologia"
+    }
+   }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
  },
@@ -7396,7 +7466,17 @@
     "san valentin",
     "historia de la tecnologia",
     "curiosidades"
-   ]
+   ],
+   "localizations": {
+    "en": {
+     "title": "February 14, 2005: how YouTube started #shorts",
+     "description": "Happened in tech No. 25: February 14, 2005: youtube.com is registered ▶️\nThe youtube.com domain was registered on February 14, 2005. A few months later, in April, the first video was uploaded: 19 seconds of one of its founders at the zoo. Today, hundreds of hours of video are uploaded every minute.\nAnd watch out: there are also scams on YouTube, like videos with fake \"celebrities\" made with AI giving away crypto, or links in the description asking for your data.\n\nComment YOUTUBE if you see this on YouTube 👇\nSend this to whoever lives on YouTube.\n\nSource: YouTube (official history).\nAI-generated voice · Educational content.\n#techhistory #youtube #technology #curiosities #valentinesday"
+    },
+    "pt": {
+     "title": "14 de fevereiro de 2005: assim começou o YouTube #shorts",
+     "description": "Aconteceu na tech Nº 25: 14 de fevereiro de 2005: o youtube.com é registrado ▶️\nO domínio youtube.com foi registrado em 14 de fevereiro de 2005. Alguns meses depois, em abril, o primeiro vídeo foi publicado: 19 segundos de um dos seus fundadores no zoológico. Hoje, centenas de horas de vídeo são enviadas a cada minuto.\nE atenção: no YouTube também existem golpes, como vídeos com \"famosos\" falsos criados com IA dando criptomoedas, ou links na descrição pedindo seus dados.\n\nComente YOUTUBE se você está vendo isso no YouTube 👇\nEnvie para quem vive no YouTube.\n\nFonte: YouTube (história oficial).\nVoz gerada por IA · Conteúdo educativo.\n#historiadatecnologia #youtube #tecnologia #curiosidades #diadosnamorados"
+    }
+   }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
  },
@@ -7414,7 +7494,17 @@
     "san valentin",
     "pareja",
     "hack del dia"
-   ]
+   ],
+   "localizations": {
+    "en": {
+     "title": "Check who you share your location with #shorts",
+     "description": "Hack of the day No. 70: Valentine's Day: check who you share your location with 💞\nOver the years, we share our location with partners, exes, friends, or family, and we forget. That person can still see where you are at all times.\niPhone: Find My app → People.\nAndroid and Google Maps: profile picture → Location sharing.\nWhatsApp: Settings → Privacy → Live location.\nRemove anyone who shouldn't see it anymore. Sharing location should be a mutual decision, and you can remove it whenever you want.\n\nComment SHARED if you found someone you didn't expect 👇\nSend this to your partner.\n\nAI-generated voice · Educational cybersecurity content.\n#hackoftheday #cybersecurity #valentinesday #privacy #dr"
+    },
+    "pt": {
+     "title": "Veja com quem você compartilha sua localização #shorts",
+     "description": "Hack do dia Nº 70: Dia dos Namorados: veja com quem você compartilha sua localização 💞\nCom os anos, vamos compartilhando a localização com parceiros, ex-parceiros, amigos ou familiares, e nos esquecemos. Essa pessoa pode continuar vendo onde você está a todo momento.\niPhone: app Buscar → Pessoas.\nAndroid e Google Maps: foto do perfil → Compartilhar localização.\nWhatsApp: Configurações → Privacidade → Localização em tempo real.\nRemova quem não deveria mais ver. Compartilhar localização deve ser uma decisão dos dois, e pode ser removida quando você quiser.\n\nComente COMPARTILHADA se encontrou alguém que não esperava 👇\nEnvie para o seu parceiro.\n\nVoz gerada por IA · Conteúdo educativo de cibersegurança.\n#hackdodia #ciberseguranca #diadosnamorados #privacidade #rd"
+    }
+   }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
  },
@@ -7432,7 +7522,17 @@
     "historia de la computacion",
     "historia de la tecnologia",
     "curiosidades"
-   ]
+   ],
+   "localizations": {
+    "en": {
+     "title": "February 15, 1946: The computer that occupied an entire room #shorts",
+     "description": "Happened in tech No. 26: February 15, 1946: The computer that occupied an entire room is presented 🖥️\nOn February 15, 1946, ENIAC was unveiled at the University of Pennsylvania, considered the first general-purpose electronic computer. It occupied an entire room, had thousands of vacuum tubes, and was programmed by plugging in cables. The press called it a \"giant brain\".\nIt was programmed by six women whom for decades almost no one mentioned. Today your phone is millions of times more powerful.\n\nComment ENIAC if you didn't know it was so big 👇\nSend this to whoever studies computer science.\n\nSource: University of Pennsylvania.\nAI-generated voice · Educational content.\n#techhistory #computers #eniac #technology #trivia"
+    },
+    "pt": {
+     "title": "15 de fevereiro de 1946: o computador que ocupava uma sala inteira #shorts",
+     "description": "Aconteceu na tech Nº 26: 15 de fevereiro de 1946: apresentam o computador que ocupava uma sala inteira 🖥️\nEm 15 de fevereiro de 1946, foi apresentado na Universidade da Pensilvânia o ENIAC, considerado o primeiro computador eletrônico de uso geral. Ocupava uma sala inteira, tinha milhares de válvulas e era programado conectando cabos. A imprensa o chamou de \"cérebro gigante\".\nFoi programado por seis mulheres que durante décadas quase ninguém mencionou. Hoje seu telefone é milhões de vezes mais potente.\n\nComente ENIAC se você não sabia que ele era tão grande 👇\nEnvie para quem estuda informática.\n\nFonte: Universidade da Pensilvânia.\nVoz gerada por IA · Conteúdo educativo.\n#historiadatecnologia #computadores #eniac #tecnologia #curiosidades"
+    }
+   }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
  },
@@ -7450,7 +7550,17 @@
     "deudas",
     "estafas",
     "estafa expuesta"
-   ]
+   ],
+   "localizations": {
+    "en": {
+     "title": "\"We'll clean your credit history\": it's a scam #shorts",
+     "description": "Scam exposed No. 38: \"we'll clean your credit history\": the promise that costs you money 📉\nAds and profiles appear promising to \"get you out of the bureau\" or \"clean your credit history\" in days, in exchange for an upfront payment. Nobody can erase real debts from your history: only errors are corrected, and you can request that yourself, for free, from the credit bureau and the bank.\nRed flags: they ask for upfront payment, guarantee results, and tell you not to speak with the bank.\n\nComment CREDIT if you've been offered this 👇\nSend this to someone who is getting out of debt.\n\nAI-generated voice · Educational cybersecurity content.\n#scamexposed #credit #debts #scams #rd"
+    },
+    "pt": {
+     "title": "\"Limpamos seu histórico de crédito\": é um golpe #shorts",
+     "description": "Golpe exposto N.º 38: \"limpamos seu histórico de crédito\": a promessa que te custa dinheiro 📉\nSurgem anúncios e perfis prometendo \"tirar seu nome do buró\" ou \"limpar seu histórico de crédito\" em dias, em troca de um pagamento antecipado. Ninguém pode apagar dívidas reais do seu histórico: apenas erros são corrigidos, e você mesmo pode solicitar isso, de graça, aos órgãos de proteção ao crédito e ao banco.\nSinais de golpe: pedem pagamento antecipado, garantem resultados e dizem para não falar com o banco.\n\nComente CRÉDITO se já te ofereceram isso 👇\nEnvie para quem está saindo das dívidas.\n\nVoz gerada por IA · Conteúdo educativo de cibersegurança.\n#golpeexposto #credito #dividas #golpes #rd"
+    }
+   }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
  },
@@ -7468,7 +7578,17 @@
     "foros",
     "cbbs",
     "historia de la tecnologia"
-   ]
+   ],
+   "localizations": {
+    "en": {
+     "title": "February 16, 1978: The first online group (BBS) is born #shorts",
+     "description": "Happened in tech No. 27: February 16, 1978: The first online \"group\" is born, by phone ☎️\nOn February 16, 1978, in Chicago, Ward Christensen and Randy Suess launched CBBS, considered the first Bulletin Board System (BBS). You connected with your computer over the phone line to leave messages, and only one person could log in at a time.\nThat's where forums, Facebook groups, and WhatsApp groups come from. And the same risk has existed ever since: not everyone writing in a group is who they claim to be.\n\nComment BBS if you ever used a forum 👇\nSend this to someone who lives in groups and forums.\n\nAI-generated voice · Educational content.\n#technologyhistory #internet #forums #technology #trivia"
+    },
+    "pt": {
+     "title": "16 de fevereiro de 1978: nasce o primeiro grupo online (BBS) #shorts",
+     "description": "Aconteceu na tech N.º 27: 16 de fevereiro de 1978: nasce o primeiro \"grupo\" online, por telefone ☎️\nEm 16 de fevereiro de 1978, em Chicago, Ward Christensen e Randy Suess colocaram online o CBBS, considerado o primeiro sistema de quadro de avisos eletrônico (BBS). Você se conectava com o seu computador pela linha telefônica para deixar mensagens, e apenas uma pessoa podia entrar por vez.\nDaí vêm os fóruns, os grupos do Facebook e do WhatsApp. E desde então existe o mesmo risco: nem todo mundo que escreve em um grupo é quem diz ser.\n\nComente BBS se você já usou um fórum 👇\nMande para quem vive em grupos e fóruns.\n\nVoz gerada por IA · Conteúdo educativo.\n#historiadatecnologia #internet #foruns #tecnologia #curiosidades"
+    }
+   }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
  },
@@ -7486,7 +7606,17 @@
     "reportar cuenta",
     "instagram",
     "hack del dia"
-   ]
+   ],
+   "localizations": {
+    "en": {
+     "title": "Someone copied your profile: here's how to report it #shorts",
+     "description": "Hack of the day No. 71: someone copied your profile: here's how to report it so it gets removed 🪪\nIf someone creates an account with your photos and name to ask your contacts for money:\n1. Go to the fake profile → three dots → Report → \"Pretending to be someone else\" → \"Me\".\n2. Ask your friends to report it too.\n3. Post a story warning that it's fake and not to send them money.\nInstagram and Facebook have impersonation forms; sometimes they ask for a photo of your ID to prove it's you, only within their official pages.\n\nComment REPORTED if someone impersonated you 👇\nSend this to whoever had their profile copied.\n\nAI-generated voice · Cybersecurity educational content.\n#hackoftheday #cybersecurity #instagram #facebook #dr"
+    },
+    "pt": {
+     "title": "Alguém copiou seu perfil: veja como denunciar #shorts",
+     "description": "Hack do dia Nº 71: alguém copiou seu perfil: veja como denunciar para apagarem 🪪\nSe alguém criar uma conta com suas fotos e seu nome para pedir dinheiro aos seus contatos:\n1. Entre no perfil falso → três pontos → Denunciar → \"Fingindo ser outra pessoa\" → \"Eu\".\n2. Peça aos seus amigos para denunciarem também.\n3. Poste um story avisando que é falso e para não enviarem dinheiro.\nO Instagram e o Facebook têm formulários para falsificação de identidade; às vezes pedem uma foto do seu documento para comprovar que é você, apenas dentro das páginas oficiais deles.\n\nComente DENUNCIADO se alguém se passou por você 👇\nEnvie para quem teve o perfil copiado.\n\nVoz gerada por IA · Conteúdo educativo de cibersegurança.\n#hackdodia #ciberseguranca #instagram #facebook #rd"
+    }
+   }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
  },
@@ -7504,7 +7634,17 @@
     "robo de cuenta",
     "estafas",
     "estafa expuesta"
-   ]
+   ],
+   "localizations": {
+    "en": {
+     "title": "\"Is this you in this video?\": the message that steals accounts #shorts",
+     "description": "Scam exposed No. 39: \"is this you in this video? 😱\": the message that steals accounts\nA contact (or someone unknown) texts you: \"is this you in this video?\" with a link. Out of curiosity or fear, you tap it. The page asks you to log in to Facebook or Instagram to \"watch the video\", and that's how they steal your account. Then they use it to send the same message to your contacts.\nThere is no video. If a friend sends it to you, ask them through another channel: their account was most likely stolen.\n\nComment VIDEO if you received one like this 👇\nSend it to the family group.\n\nAI-generated voice · Cybersecurity educational content.\n#scamexposed #phishing #accounttheft #scams #dr"
+    },
+    "pt": {
+     "title": "\"É você neste vídeo?\": a mensagem que rouba contas #shorts",
+     "description": "Golpe exposto N.º 39: \"é você neste vídeo? 😱\": a mensagem que rouba contas\nUm contato (ou alguém desconhecido) te manda: \"é você neste vídeo?\" com um link. Por curiosidade ou medo, você clica. A página pede para você fazer login no Facebook ou Instagram para \"ver o vídeo\", e assim roubam a sua conta. Depois usam ela para enviar a mesma mensagem para os seus contatos.\nNão existe vídeo nenhum. Se um amigo te mandar, pergunte a ele por outro meio: com certeza a conta dele foi roubada.\n\nComente VÍDEO se recebeu um assim 👇\nMande no grupo da família.\n\nVoz gerada por IA · Conteúdo educativo de cibersegurança.\n#golpeexposto #phishing #roubodecontas #golpes #rd"
+    }
+   }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
  },
@@ -7522,7 +7662,17 @@
     "bloatware",
     "privacidad",
     "por que"
-   ]
+   ],
+   "localizations": {
+    "en": {
+     "title": "Why does your phone have apps you can't delete? #shorts",
+     "description": "Why? No. 23: why does your new phone come with apps you can't delete? 📦\nMany Android phones come with apps pre-installed by the manufacturer or carrier: games, stores, \"cleaners\". Some are there because of commercial deals.\nThe ones you can't uninstall can almost always be disabled: Settings → Apps → select the app → Disable. That way they stop running and showing notifications.\nAnd check their permissions: a pre-installed game doesn't need your contacts or your microphone.\n\nComment APPS if your phone has a lot 👇\nSend this to someone who just bought a new phone.\n\nAI-generated voice · Educational content.\n#why #android #apps #technology #privacy"
+    },
+    "pt": {
+     "title": "Por que o seu celular vem com apps que você não pode apagar? #shorts",
+     "description": "Por quê? N.º 23: por que o seu celular novo vem com apps que você não pode apagar? 📦\nMuitos celulares Android vêm com apps pré-instalados pelo fabricante ou pela operadora: jogos, lojas, \"limpadores\". Alguns vêm assim por acordos comerciais.\nOs que não podem ser desinstalados quase sempre podem ser desativados: Configurações → Apps → escolha o app → Desativar. Assim eles param de rodar e de mostrar notificações.\nE confira as permissões deles: um jogo pré-instalado não precisa dos seus contatos nem do seu microfone.\n\nComente APPS se o seu celular vem com muitos 👇\nMande para quem comprou um celular novo.\n\nVoz gerada por IA · Conteúdo educativo.\n#porque #android #apps #tecnologia #privacidade"
+    }
+   }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
  },
@@ -7540,7 +7690,17 @@
     "almacenamiento",
     "seguridad",
     "hack del dia"
-   ]
+   ],
+   "localizations": {
+    "en": {
+     "title": "WhatsApp auto-downloads everything sent to you: turn it off #shorts",
+     "description": "Hack of the day No. 72: WhatsApp auto-downloads everything sent to you: turn it off 📥\nBy default, WhatsApp automatically saves photos, videos, and files that arrive in your chats and groups. That fills up your phone and leaves things in your gallery you never wanted to see.\nSettings → Storage and data → Media auto-download: set \"No media\" on mobile data, Wi-Fi, and roaming.\nThis way, only what you tap gets downloaded. And never open .apk files sent to you on WhatsApp: they are apps, not documents.\n\nComment DOWNLOAD once you turn it off 👇\nSend this to someone who is in a thousand WhatsApp groups.\n\nAI-generated voice · Educational cybersecurity content.\n#hackoftheday #cybersecurity #whatsapp #storage #dr"
+    },
+    "pt": {
+     "title": "WhatsApp baixa sozinho tudo o que te mandam: desative #shorts",
+     "description": "Hack do dia Nº 72: WhatsApp baixa sozinho tudo o que te mandam: desative 📥\nPor padrão, o WhatsApp salva automaticamente fotos, vídeos e arquivos que chegam nos seus chats e grupos. Isso enche o celular e deixa na sua galeria coisas que você nunca quis ver.\nConfigurações → Armazenamento e dados → Download automático de mídia: coloque \"Nenhum arquivo\" em dados móveis, Wi-Fi e roaming.\nAssim, só baixa o que você tocar. E nunca abra arquivos .apk enviados pelo WhatsApp: são aplicativos, não documentos.\n\nComente DOWNLOAD quando desativar 👇\nEnvie para quem está em mil grupos do WhatsApp.\n\nVoz gerada por IA · Conteúdo educativo de cibersegurança.\n#hackdodia #ciberseguranca #whatsapp #armazenamento #rd"
+    }
+   }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
  },
