@@ -7738,7 +7738,17 @@
     "cifrado",
     "privacidad",
     "mentes"
-   ]
+   ],
+   "localizations": {
+    "en": {
+     "title": "Phil Zimmermann: investigated for gifting encryption to the world #shorts",
+     "description": "Minds No. 14: Investigated for gifting encryption to the world 🔐\nIn 1991, programmer Phil Zimmermann released PGP for free, a program to encrypt emails that anyone could use. Back then, in the United States, strong encryption was treated almost like a weapon, and the government investigated him for three years over the program's export. In 1996, they closed the investigation without charges.\nToday, end-to-end encryption in apps like WhatsApp or Signal follows the same idea: that only you and the other person can read what you write.\n\nComment PGP if you didn't know his story 👇\nSend this to someone who values their privacy.\n\nAI-generated voice · Educational content.\n#minds #encryption #privacy #techhistory #cybersecurity"
+    },
+    "pt": {
+     "title": "Phil Zimmermann: foi investigado por dar criptografia ao mundo #shorts",
+     "description": "Mentes N.º 14: foi investigado por dar criptografia ao mundo 🔐\nEm 1991, o programador Phil Zimmermann publicou gratuitamente o PGP, um programa para criptografar e-mails que qualquer pessoa podia usar. Naquela época, nos Estados Unidos, a criptografia forte era tratada quase como uma arma, e o governo o investigou durante três anos pela exportação do programa. Em 1996, encerraram a investigação sem acusações.\nHoje, a criptografia de ponta a ponta de apps como WhatsApp ou Signal segue a mesma ideia: que apenas você e a outra pessoa possam ler o que escrevem.\n\nComente PGP se você não conhecia a história dele 👇\nEnvie para quem cuida da sua privacidade.\n\nVoz gerada por IA · Conteúdo educativo.\n#mentes #criptografia #privacidade #historiadatecnologia #ciberseguranca"
+    }
+   }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
  },
@@ -7810,7 +7820,17 @@
     "recuperar cuenta",
     "seguridad",
     "hack del dia"
-   ]
+   ],
+   "localizations": {
+    "en": {
+     "title": "If you lose your phone, these codes will save your account #shorts",
+     "description": "Hack of the day #73: If you lose your phone, these codes will save your account 🗝️\nWhen you enable two-step verification, Google, Instagram, Facebook, and others give you backup codes: one-time use codes to log in if you lose your phone.\nFind them in the security settings of each account (\"Backup codes\" or \"Recovery codes\"), and keep them printed or in your password manager, never in a photo on the same phone.\nWithout them, losing your phone can mean losing your account.\n\nComment CODES once you save them 👇\nSend this to anyone using two-step verification.\n\nAI-generated voice · Educational cybersecurity content.\n#hackoftheday #cybersecurity #twostepverification #accounts #security"
+    },
+    "pt": {
+     "title": "Se você perder o celular, esses códigos salvam sua conta #shorts",
+     "description": "Hack do dia Nº 73: se você perder o celular, esses códigos salvam sua conta 🗝️\nQuando você ativa a verificação em duas etapas, o Google, Instagram, Facebook e outros te dão códigos de backup: códigos de uso único para entrar se você perder o celular.\nProcure por eles nas configurações de segurança de cada conta (\"Códigos de backup\" ou \"de recuperação\") e guarde-os impressos ou no seu gerenciador de senhas, nunca em uma foto no próprio celular.\nSem eles, perder o celular pode significar perder a conta.\n\nComente CÓDIGOS quando salvar 👇\nEnvie para quem usa verificação em duas etapas.\n\nVoz gerada por IA · Conteúdo educativo de cibersegurança.\n#hackdodia #cibersegurança #verificaçãoemduasetapas #contas #segurança"
+    }
+   }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
  },
@@ -7828,7 +7848,17 @@
     "seguridad movil",
     "tech explicada",
     "telefono"
-   ]
+   ],
+   "localizations": {
+    "en": {
+     "title": "Does your phone store a photo of your fingerprint? How it works #shorts",
+     "description": "Tech explained No. 23: does your phone store a photo of your fingerprint? 👆\nNot exactly. The sensor reads the points and lines on your finger and converts them into a mathematical template, which is stored encrypted in a special part of the phone's chip. That template never leaves the phone nor is sent to the internet, and your fingerprint cannot be reconstructed from it.\nFingerprint is convenient, but someone could use your finger while you're asleep. For banking or sensitive stuff, combine it with a code.\n\nComment FINGERPRINT if you use fingerprint 👇\nSend this to whoever unlocks with their fingerprint.\n\nAI-generated voice · Educational cybersecurity content.\n#techexplained #fingerprint #biometrics #mobilesecurity #technology"
+    },
+    "pt": {
+     "title": "Seu celular guarda uma foto da sua digital? Veja como funciona #shorts",
+     "description": "Tech explicada N.º 23: seu celular guarda uma foto da sua digital? 👆\nNão exatamente. O sensor lê os pontos e as linhas do seu dedo e os transforma em um modelo matemático, que fica salvo criptografado em uma parte especial do chip do celular. Esse modelo não sai do celular nem é enviado para a internet, e a partir dele não dá para reconstruir a sua digital.\nA digital é prática, mas alguém pode usar seu dedo enquanto você dorme. Para o banco ou o mais sensível, combine com um código.\n\nComente DIGITAL se você usa a digital 👇\nEnvie para quem desbloqueia com a digital.\n\nVoz gerada por IA · Conteúdo educativo de cibersegurança.\n#techexplicada #digital #biometria #segurancamovel #tecnologia"
+    }
+   }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
  },
@@ -7900,7 +7930,17 @@
     "phishing",
     "estafas",
     "estafa expuesta"
-   ]
+   ],
+   "localizations": {
+    "en": {
+     "title": "You booked a hotel and they ask to \"verify your card\": it's a scam #shorts",
+     "description": "Exposed Scam No. 42: you booked a hotel… and they message you to \"verify your card\" 🏨\nAfter booking on a travel site, you get a message (sometimes inside the chat of the site itself) from the \"hotel\": your reservation will be canceled if you don't verify your card through a link in 24 hours. They know everything: your name, dates, and hotel, because they hacked the hotel's or the website's account.\nWhat to do: don't tap the link. Open the official booking app and call the hotel at their public number. Hotels don't ask for card details via a link.\n\nComment BOOKING if you're about to travel 👇\nSend this to anyone who books hotels online.\n\nAI-generated voice · Cybersecurity educational content.\n#scamexposed #travel #hotels #scams #dr"
+    },
+    "pt": {
+     "title": "Reservou um hotel e pedem para \"verificar seu cartão\": é golpe #shorts",
+     "description": "Golpe exposto Nº 42: você reservou um hotel… e te mandam mensagem para \"verificar seu cartão\" 🏨\nDepois de reservar em um site de viagens, chega uma mensagem (às vezes no próprio chat do site) do \"hotel\": sua reserva será cancelada se você não verificar o cartão em um link em 24 horas. Eles sabem tudo: seu nome, datas e hotel, porque invadiram a conta do hotel ou do site.\nO que fazer: não clique no link. Entre no app oficial da reserva e ligue para o hotel pelo número público deles. Os hotéis não pedem dados do cartão por link.\n\nComente RESERVA se estiver prestes a viajar 👇\nEnvie para quem reserva hotéis pela internet.\n\nVoz gerada por IA · Conteúdo educativo de cibersegurança.\n#golpeexposto #viagens #hoteis #golpes #rd"
+    }
+   }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
  },
@@ -7918,7 +7958,17 @@
     "actualizaciones",
     "tech explicada",
     "ciberseguridad"
-   ]
+   ],
+   "localizations": {
+    "en": {
+     "title": "What is a zero-day vulnerability? Let me explain #shorts",
+     "description": "Tech Explained No. 24: what is a \"zero-day\" flaw and why do they ask you to update right away? 🚨\nA zero-day vulnerability is a security bug that attackers discover and use before the developer knows about it or fixes it: the developer had \"zero days\" to prepare.\nWhen Apple, Google, or Microsoft release an urgent update saying \"this vulnerability may be actively exploited,\" this is what it means.\nThat's why, when an update is for security, install it that very same day.\n\nComment PATCH if you update as soon as it comes out 👇\nSend this to someone who always postpones updates.\n\nAI-generated voice · Educational cybersecurity content.\n#techexplained #zeroday #updates #cybersecurity #technology"
+    },
+    "pt": {
+     "title": "O que é uma falha de dia zero (zero-day)? Eu te explico #shorts",
+     "description": "Tech explicada Nº 24: o que é uma falha de \"dia zero\" e por que pedem para você atualizar agora? 🚨\nUma falha de dia zero (zero-day) é um erro de segurança que os atacantes descobrem e usam antes que o fabricante saiba ou corrija: o fabricante teve \"zero dias\" para se preparar.\nQuando Apple, Google ou Microsoft lançam uma atualização urgente dizendo \"esta falha pode estar sendo explorada\", é isso.\nPor isso, quando uma atualização for de segurança, instale-a no mesmo dia.\n\nComente PATCH se você atualiza assim que sai 👇\nEnvie para quem sempre adia as atualizações.\n\nVoz gerada por IA · Conteúdo educativo de cibersegurança.\n#techexplicada #zeroday #atualizacoes #ciberseguranca #tecnologia"
+    }
+   }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
  },
