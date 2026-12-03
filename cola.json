@@ -8044,7 +8044,17 @@
     "criptografia",
     "historia",
     "mentes"
-   ]
+   ],
+   "localizations": {
+    "en": {
+     "title": "Marian Rejewski: the mathematician who broke Enigma before anyone else #shorts",
+     "description": "Minds No. 15: the mathematician who broke the Enigma machine before anyone else 🧩\nMarian Rejewski was a Polish mathematician. In late 1932, using mathematics, he managed to reconstruct how Enigma worked, the machine the German army used to encrypt its messages. With two colleagues, Poland read those messages for years.\nIn July 1939, weeks before the war, they shared everything with the British and the French. That work was the foundation of what Alan Turing's team later did.\n\nComment ENIGMA if you didn't know his story 👇\nSend this to someone who loves math.\n\nAI-generated voice · Educational content.\n#minds #enigma #cryptography #technologyhistory #math"
+    },
+    "pt": {
+     "title": "Marian Rejewski: o matemático que decifrou a Enigma antes de todos #shorts",
+     "description": "Mentes N.º 15: o matemático que decifrou a máquina Enigma antes de todos 🧩\nMarian Rejewski era um matemático polonês. No final de 1932, usando matemática, conseguiu reconstruir como a Enigma funcionava, a máquina com a qual o exército alemão criptografava suas mensagens. Com dois colegas, a Polônia leu essas mensagens durante anos.\nEm julho de 1939, semanas antes da guerra, eles compartilharam tudo com os britânicos e os franceses. Esse trabalho foi a base do que a equipe de Alan Turing fez mais tarde.\n\nComente ENIGMA se você não conhecia a história dele 👇\nEnvie para quem ama matemática.\n\nVoz gerada por IA · Conteúdo educativo.\n#mentes #enigma #criptografia #historiadatecnologia #matematica"
+    }
+   }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
  },
