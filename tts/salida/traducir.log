@@ -1,34 +1,42 @@
 modelos: ['gemini-flash-latest', 'gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-2.5-flash', 'gemini-omni-1.2-flash', 'gemini-omni-1.1-flash', 'gemini-omni-flash-preview', 'gemini-3-flash-preview', 'gemini-flash-lite-latest', 'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-2.5-flash-lite', 'gemini-3.1-flash-lite-preview']
-ERR 20270219-1000-comprador-misterioso-p1 gemini-flash-latest 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-ERR 20270219-1000-comprador-misterioso-p1 gemini-3.8-flash 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-ERR 20270219-1000-comprador-misterioso-p1 gemini-3.7-flash 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-OK 20270219-1000-comprador-misterioso-p1 gemini-3.6-flash 99s
-ERR 20270219-1800-comprador-misterioso-p2 gemini-flash-latest  The read operation timed out
-ERR 20270219-1800-comprador-misterioso-p2 gemini-3.8-flash  The read operation timed out
-ERR 20270219-1800-comprador-misterioso-p2 gemini-3.7-flash  The read operation timed out
-OK 20270219-1800-comprador-misterioso-p2 gemini-3.6-flash 325s
-ERR 20270220-1000-python-1991 gemini-flash-latest  The read operation timed out
-OK 20270220-1000-python-1991 gemini-3.8-flash 424s
-ERR 20270221-1800-casting-falso gemini-flash-latest  The read operation timed out
-ERR 20270221-1800-casting-falso gemini-3.8-flash  The read operation timed out
-ERR 20270221-1800-casting-falso gemini-3.7-flash  The read operation timed out
-OK 20270221-1800-casting-falso gemini-3.6-flash 650s
-ERR 20270222-1000-gps-1978 gemini-flash-latest 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-OK 20270222-1000-gps-1978 gemini-3.8-flash 719s
-ERR 20270222-1800-escaneo-wifi-bluetooth gemini-flash-latest 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-OK 20270222-1800-escaneo-wifi-bluetooth gemini-3.8-flash 788s
-OK 20270224-1000-nombre-wifi gemini-flash-latest 802s
-ERR 20270225-1000-insignia-azul gemini-flash-latest  The read operation timed out
-ERR 20270225-1000-insignia-azul gemini-3.8-flash  The read operation timed out
-ERR 20270225-1000-insignia-azul gemini-3.7-flash  The read operation timed out
-OK 20270225-1000-insignia-azul gemini-3.6-flash 1024s
-ERR 20270225-1800-codigos-expiran gemini-flash-latest 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-ERR 20270225-1800-codigos-expiran gemini-3.8-flash  The read operation timed out
-ERR 20270225-1800-codigos-expiran gemini-3.7-flash 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
-OK 20270225-1800-codigos-expiran gemini-3.6-flash 1137s
-ERR 20270226-1000-solar-falso-p1 gemini-flash-latest 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
-OK 20270226-1000-solar-falso-p1 gemini-3.8-flash 1198s
+ERR 20270226-1800-solar-falso-p2 gemini-flash-latest 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+ERR 20270226-1800-solar-falso-p2 gemini-3.8-flash 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+ERR 20270226-1800-solar-falso-p2 gemini-3.7-flash  The read operation timed out
+OK 20270226-1800-solar-falso-p2 gemini-3.6-flash 86s
+OK 20270227-1000-independencia-dos-pasos gemini-flash-latest 149s
+OK 20270227-1800-cedula-en-apps gemini-flash-latest 186s
+OK 20270228-1000-carnaval-robo-telefono gemini-flash-latest 226s
+OK 20270228-1800-malware-bancario gemini-flash-latest 289s
+ERR 20270301-1000-vista-previa-notificaciones gemini-flash-latest  The read operation timed out
+OK 20270301-1000-vista-previa-notificaciones gemini-3.8-flash 412s
+OK 20270301-1800-tareas-pagadas gemini-flash-latest 475s
+OK 20270302-1000-dispositivos-vinculados gemini-flash-latest 516s
+OK 20270302-1800-actualizar-apps gemini-flash-latest 547s
+ERR 20270303-1000-codigo-qr gemini-flash-latest 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+OK 20270303-1000-codigo-qr gemini-3.8-flash 614s
+ERR 20270303-1800-numero-nuevo-familiar gemini-flash-latest 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+ERR 20270303-1800-numero-nuevo-familiar gemini-3.8-flash 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+ERR 20270303-1800-numero-nuevo-familiar gemini-3.7-flash 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+OK 20270303-1800-numero-nuevo-familiar gemini-3.6-flash 648s
+OK 20270304-1000-compartir-cercanos gemini-flash-latest 683s
+OK 20270304-1800-sobrepago-venta gemini-flash-latest 737s
+OK 20270305-1000-grupo-inversion-p1 gemini-flash-latest 757s
+OK 20270305-1800-grupo-inversion-p2 gemini-flash-latest 789s
+OK 20270306-1000-michelangelo-1992 gemini-flash-latest 821s
+OK 20270306-1800-misma-contrasena gemini-flash-latest 877s
+OK 20270307-1000-carpeta-segura gemini-flash-latest 915s
+OK 20270307-1800-mejora-plan gemini-flash-latest 978s
+ERR 20270308-1000-frances-allen gemini-flash-latest 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+OK 20270308-1000-frances-allen gemini-3.8-flash 1058s
+ERR 20270308-1800-pin-desbloqueo gemini-flash-latest 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+ERR 20270308-1800-pin-desbloqueo gemini-3.8-flash 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+ERR 20270308-1800-pin-desbloqueo gemini-3.7-flash 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+OK 20270308-1800-pin-desbloqueo gemini-3.6-flash 1139s
+ERR 20270309-1000-sesiones-redes gemini-3.8-flash 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+ERR 20270309-1000-sesiones-redes gemini-3.7-flash 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+OK 20270309-1000-sesiones-redes gemini-3.6-flash 1196s
+OK 20270309-1800-sim-swapping gemini-3.6-flash 1208s
 tiempo agotado, sigo mañana
-traducidas 10
+traducidas 23
 subtítulos: sigo mañana
 subtítulos traducidos 0
