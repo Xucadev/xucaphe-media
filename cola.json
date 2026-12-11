@@ -3815,7 +3815,9 @@
     "url": "https://youtube.com/shorts/o4jK-kXZxls",
     "publicado": "2026-12-09T05:07:51+00:00",
     "subs": [
-     "es"
+     "es",
+     "en",
+     "pt-BR"
     ]
    }
   }
@@ -3854,7 +3856,9 @@
     "url": "https://youtube.com/shorts/J9EQj41SQuo",
     "publicado": "2026-12-09T18:56:12+00:00",
     "subs": [
-     "es"
+     "es",
+     "en",
+     "pt-BR"
     ]
    }
   }
@@ -3892,7 +3896,9 @@
     "url": "https://youtube.com/shorts/guZBJpaQDhk",
     "publicado": "2026-12-10T08:01:10+00:00",
     "subs": [
-     "es"
+     "es",
+     "en",
+     "pt-BR"
     ]
    }
   }
@@ -3931,7 +3937,9 @@
     "url": "https://youtube.com/shorts/b7HFWfsn9hQ",
     "publicado": "2026-12-10T08:01:17+00:00",
     "subs": [
-     "es"
+     "es",
+     "en",
+     "pt-BR"
     ]
    }
   }
@@ -3962,7 +3970,19 @@
     }
    }
   },
-  "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
+  "otras_redes": "Metricool (Instagram, Facebook, TikTok)",
+  "estado": {
+   "youtube": {
+    "intentos": 0,
+    "url": "https://youtube.com/shorts/Y7_vLak3ovQ",
+    "publicado": "2026-12-11T16:47:25+00:00",
+    "subs": [
+     "en",
+     "es",
+     "pt-BR"
+    ]
+   }
+  }
  },
  {
   "id": "20261211-1800-entradas-fiesta-p2",
@@ -3990,7 +4010,19 @@
     }
    }
   },
-  "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
+  "otras_redes": "Metricool (Instagram, Facebook, TikTok)",
+  "estado": {
+   "youtube": {
+    "intentos": 0,
+    "url": "https://youtube.com/shorts/XkILTZV0ob4",
+    "publicado": "2026-12-11T16:47:31+00:00",
+    "subs": [
+     "en",
+     "es",
+     "pt-BR"
+    ]
+   }
+  }
  },
  {
   "id": "20261212-1000-log4shell",
