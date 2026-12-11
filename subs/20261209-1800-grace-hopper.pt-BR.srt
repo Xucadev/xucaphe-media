@@ -1,0 +1,63 @@
+1
+00:00:00,100 --> 00:00:02,575
+Hoje seria aniversário da mulher que ensinou os
+
+2
+00:00:02,575 --> 00:00:04,601
+computadores a entender palavras.
+
+3
+00:00:04,751 --> 00:00:06,359
+Ela se chamava Grace Hopper.
+
+4
+00:00:06,359 --> 00:00:10,080
+Matemática e oficial da Marinha dos EUA.
+
+5
+00:00:10,230 --> 00:00:10,588
+Antes,
+
+6
+00:00:10,588 --> 00:00:14,936
+programar era escrever números e códigos que só a máquina entendia.
+
+7
+00:00:15,086 --> 00:00:18,839
+Fica até o final, que o mais importante vem agora.
+
+8
+00:00:18,989 --> 00:00:21,460
+Ela criou um dos primeiros compiladores:
+
+9
+00:00:21,460 --> 00:00:24,560
+um tradutor de instruções parecidas com palavras.
+
+10
+00:00:24,710 --> 00:00:29,302
+Suas ideias levaram ao COBOL, linguagem que muitos bancos ainda usam.
+
+11
+00:00:29,452 --> 00:00:31,393
+E para explicar um nanossegundo,
+
+12
+00:00:31,393 --> 00:00:34,318
+ela dava pedaços de fio de cerca de 30 centímetros.
+
+13
+00:00:34,468 --> 00:00:37,782
+É a distância que a luz percorre em um bilionésimo de segundo.
+
+14
+00:00:37,932 --> 00:00:41,137
+Comente NANOSSEGUNDO se você quer mais mentes assim.
+
+15
+00:00:41,137 --> 00:00:41,833
+E me segue:
+
+16
+00:00:41,833 --> 00:00:45,693
+mais mentes que mudaram tudo.

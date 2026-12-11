@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:03,808
+Aquela atualização que você deixa pra amanhã traz algo importante.
+
+2
+00:00:03,958 --> 00:00:05,928
+Quando alguém descobre uma falha,
+
+3
+00:00:05,928 --> 00:00:08,487
+a empresa corrige e lança um patch.
+
+4
+00:00:08,637 --> 00:00:12,464
+Mas esse patch também mostra aos invasores onde estava a falha.
+
+5
+00:00:12,614 --> 00:00:15,676
+Salva agora, pra não esquecer depois.
+
+6
+00:00:15,826 --> 00:00:19,687
+Eles estudam isso e atacam quem ainda não atualizou.
+
+7
+00:00:19,837 --> 00:00:24,098
+Por isso, os dias logo após um update são os mais perigosos.
+
+8
+00:00:24,248 --> 00:00:26,961
+Atualize logo, principalmente o celular,
+
+9
+00:00:26,961 --> 00:00:29,380
+o navegador e os apps de banco.
+
+10
+00:00:29,530 --> 00:00:34,002
+E ative as atualizações automáticas pra não ter que lembrar.
+
+11
+00:00:34,152 --> 00:00:37,182
+Comente ATUALIZEI se você já atualizou hoje.
+
+12
+00:00:37,182 --> 00:00:37,921
+E me segue:
+
+13
+00:00:37,921 --> 00:00:41,539
+mais tecnologia descomplicada.

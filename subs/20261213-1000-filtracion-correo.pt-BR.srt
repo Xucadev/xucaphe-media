@@ -1,0 +1,55 @@
+1
+00:00:00,100 --> 00:00:04,056
+Seu e-mail pode estar numa lista vazada, e você nem sabe.
+
+2
+00:00:04,056 --> 00:00:05,567
+Veja em um minuto.
+
+3
+00:00:05,717 --> 00:00:07,595
+Digite no seu navegador:
+
+4
+00:00:07,595 --> 00:00:10,894
+have i been pwned ponto com, e coloque seu e-mail.
+
+5
+00:00:11,044 --> 00:00:13,995
+Ele mostra em quais vazamentos de empresas ele apareceu.
+
+6
+00:00:14,145 --> 00:00:16,656
+Salva aí e testa hoje mesmo.
+
+7
+00:00:16,806 --> 00:00:18,915
+Se aparecer, mude essa senha,
+
+8
+00:00:18,915 --> 00:00:22,011
+e a de qualquer site onde você a repetiu.
+
+9
+00:00:22,161 --> 00:00:24,543
+E ative a verificação em duas etapas.
+
+10
+00:00:24,693 --> 00:00:27,371
+Aparecer ali não significa que você foi hackeado.
+
+11
+00:00:27,371 --> 00:00:30,154
+Significa que essa senha não é mais secreta.
+
+12
+00:00:30,304 --> 00:00:33,123
+Comente VAZOU se o seu e-mail apareceu.
+
+13
+00:00:33,123 --> 00:00:33,845
+E me segue:
+
+14
+00:00:33,845 --> 00:00:37,711
+amanhã tem outro hack do dia.

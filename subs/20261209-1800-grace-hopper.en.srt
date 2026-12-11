@@ -1,0 +1,63 @@
+1
+00:00:00,100 --> 00:00:02,575
+Today would be the birthday of the woman who taught
+
+2
+00:00:02,575 --> 00:00:04,601
+computers to understand words.
+
+3
+00:00:04,751 --> 00:00:06,359
+Her name was Grace Hopper.
+
+4
+00:00:06,359 --> 00:00:10,080
+Mathematician, and US Navy officer.
+
+5
+00:00:10,230 --> 00:00:10,588
+Before,
+
+6
+00:00:10,588 --> 00:00:14,936
+programming meant writing numbers and code only machines understood.
+
+7
+00:00:15,086 --> 00:00:18,839
+Stay until the end, the most important part is now.
+
+8
+00:00:18,989 --> 00:00:21,460
+She created one of the first compilers:
+
+9
+00:00:21,460 --> 00:00:24,560
+a translator of word-like instructions.
+
+10
+00:00:24,710 --> 00:00:29,302
+Her ideas led to COBOL, a language many banks still use.
+
+11
+00:00:29,452 --> 00:00:31,393
+And to explain a nanosecond,
+
+12
+00:00:31,393 --> 00:00:34,318
+she handed out wires of about 30 centimeters.
+
+13
+00:00:34,468 --> 00:00:37,782
+That's how far light travels in a billionth of a second.
+
+14
+00:00:37,932 --> 00:00:41,137
+Comment NANOSECOND if you want more minds like this.
+
+15
+00:00:41,137 --> 00:00:41,833
+And follow me:
+
+16
+00:00:41,833 --> 00:00:45,693
+for more minds that changed everything.

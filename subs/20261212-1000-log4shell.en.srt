@@ -1,0 +1,75 @@
+1
+00:00:00,100 --> 00:00:01,504
+December 2021.
+
+2
+00:00:01,504 --> 00:00:04,795
+A bug sent half the internet scrambling.
+
+3
+00:00:04,945 --> 00:00:05,974
+It was in Log4j,
+
+4
+00:00:05,974 --> 00:00:09,316
+a free piece of code that millions of programs
+
+5
+00:00:09,316 --> 00:00:11,285
+use to save logs.
+
+6
+00:00:11,435 --> 00:00:14,639
+All it took was a program saving a specific text,
+
+7
+00:00:14,639 --> 00:00:17,838
+for an attacker to take over that server.
+
+8
+00:00:17,988 --> 00:00:20,960
+Send this to whoever always asks you these things.
+
+9
+00:00:21,110 --> 00:00:22,865
+And it was everywhere:
+
+10
+00:00:22,865 --> 00:00:26,684
+games, cloud services, enterprise software.
+
+11
+00:00:26,834 --> 00:00:29,575
+The US cybersecurity agency
+
+12
+00:00:29,575 --> 00:00:32,318
+called it one of the worst they had ever seen.
+
+13
+00:00:32,468 --> 00:00:35,941
+Thousands of teams spent Christmas patching servers.
+
+14
+00:00:36,091 --> 00:00:36,842
+The lesson:
+
+15
+00:00:36,842 --> 00:00:39,916
+a tiny piece can be inside everything.
+
+16
+00:00:39,916 --> 00:00:41,520
+That's why you update.
+
+17
+00:00:41,670 --> 00:00:45,173
+Comment PATCH if you had to patch that December.
+
+18
+00:00:45,173 --> 00:00:45,888
+And follow me:
+
+19
+00:00:45,888 --> 00:00:49,231
+for more tech stories.

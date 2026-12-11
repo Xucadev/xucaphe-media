@@ -1,0 +1,59 @@
+1
+00:00:00,100 --> 00:00:02,953
+She wrote a computer program over a hundred years
+
+2
+00:00:02,953 --> 00:00:05,373
+before computers even existed.
+
+3
+00:00:05,523 --> 00:00:10,761
+Her name was Ada Lovelace, born on this day in 1815.
+
+4
+00:00:10,911 --> 00:00:13,872
+She studied a calculating machine that Charles Babbage
+
+5
+00:00:13,872 --> 00:00:16,365
+designed, but never finished building.
+
+6
+00:00:16,515 --> 00:00:19,577
+Save this now, before you forget.
+
+7
+00:00:19,727 --> 00:00:21,286
+In her 1843 notes,
+
+8
+00:00:21,286 --> 00:00:26,727
+she wrote the steps for that machine to calculate a series of numbers.
+
+9
+00:00:26,877 --> 00:00:30,524
+That's why she's considered the first programmer in history.
+
+10
+00:00:30,674 --> 00:00:31,696
+And she went even further:
+
+11
+00:00:31,696 --> 00:00:35,446
+she imagined that such a machine could work with music,
+
+12
+00:00:35,446 --> 00:00:36,979
+not just numbers.
+
+13
+00:00:37,129 --> 00:00:39,697
+Comment ADA if you knew her story.
+
+14
+00:00:39,697 --> 00:00:40,411
+And follow me:
+
+15
+00:00:40,411 --> 00:00:44,321
+more minds that changed everything.

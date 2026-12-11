@@ -1,0 +1,75 @@
+1
+00:00:00,100 --> 00:00:01,504
+Dezembro de 2021.
+
+2
+00:00:01,504 --> 00:00:04,795
+Uma falha botou metade da internet pra correr.
+
+3
+00:00:04,945 --> 00:00:05,974
+Estava no Log4j,
+
+4
+00:00:05,974 --> 00:00:09,316
+um código gratuito que milhões de programas
+
+5
+00:00:09,316 --> 00:00:11,285
+usam para salvar logs.
+
+6
+00:00:11,435 --> 00:00:14,639
+Bastava um programa registrar um texto específico,
+
+7
+00:00:14,639 --> 00:00:17,838
+para um invasor assumir o controle daquele servidor.
+
+8
+00:00:17,988 --> 00:00:20,960
+Manda pra quem sempre te pergunta essas coisas.
+
+9
+00:00:21,110 --> 00:00:22,865
+E estava em todo lugar:
+
+10
+00:00:22,865 --> 00:00:26,684
+jogos, serviços em nuvem, sistemas de empresas.
+
+11
+00:00:26,834 --> 00:00:29,575
+A agência de cibersegurança dos EUA
+
+12
+00:00:29,575 --> 00:00:32,318
+classificou entre as mais graves que já tinha visto.
+
+13
+00:00:32,468 --> 00:00:35,941
+Milhares de equipes passaram o Natal aplicando patches.
+
+14
+00:00:36,091 --> 00:00:36,842
+A lição:
+
+15
+00:00:36,842 --> 00:00:39,916
+uma pecinha pequena pode estar dentro de tudo.
+
+16
+00:00:39,916 --> 00:00:41,520
+É por isso que a gente atualiza.
+
+17
+00:00:41,670 --> 00:00:45,173
+Comenta PATCH se você teve que trabalhar naquele dezembro.
+
+18
+00:00:45,173 --> 00:00:45,888
+E me segue:
+
+19
+00:00:45,888 --> 00:00:49,231
+mais histórias de tech.

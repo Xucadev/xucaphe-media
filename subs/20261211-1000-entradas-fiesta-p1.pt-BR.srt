@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:03,276
+Os ingressos pra festa de Réveillon esgotaram.
+
+2
+00:00:03,426 --> 00:00:08,326
+Um perfil diz que tem dois, pela metade do preço, porque não vai poder ir.
+
+3
+00:00:08,476 --> 00:00:12,070
+Te manda fotos dos ingressos, com o código e tudo.
+
+4
+00:00:12,220 --> 00:00:14,961
+Pede uma transferência pra segurar.
+
+5
+00:00:14,961 --> 00:00:17,415
+Tem mais duas pessoas interessadas.
+
+6
+00:00:17,565 --> 00:00:19,215
+O que você faria?
+
+7
+00:00:19,365 --> 00:00:19,522
+A:
+
+8
+00:00:19,522 --> 00:00:23,441
+transfiro rápido, antes que outro leve.
+
+9
+00:00:23,441 --> 00:00:23,598
+B:
+
+10
+00:00:23,598 --> 00:00:28,236
+peço pra ver pessoalmente ou compro na bilheteria oficial.
+
+11
+00:00:28,386 --> 00:00:31,063
+Comente PAGO ou CONFIRO e me diga o que faria.
+
+12
+00:00:31,063 --> 00:00:33,740
+A parte 2 sai hoje às 6 da tarde.
+
+13
+00:00:33,740 --> 00:00:37,317
+Me segue pra não perder.

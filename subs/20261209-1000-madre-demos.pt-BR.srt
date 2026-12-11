@@ -1,0 +1,59 @@
+1
+00:00:00,100 --> 00:00:06,276
+Em um dia como hoje, em 1968, alguém mostrou o futuro em 90 minutos.
+
+2
+00:00:06,426 --> 00:00:08,201
+O nome dele era Douglas Engelbart,
+
+3
+00:00:08,201 --> 00:00:12,103
+e sua apresentação ficou conhecida como a mãe de todas as demos.
+
+4
+00:00:12,253 --> 00:00:14,875
+Ele mostrou um aparelhinho de madeira com rodinhas,
+
+5
+00:00:14,875 --> 00:00:17,050
+que movia um ponto na tela:
+
+6
+00:00:17,050 --> 00:00:17,795
+o mouse.
+
+7
+00:00:17,945 --> 00:00:21,958
+Se alguém da sua família cairia nessa, manda esse vídeo pra ela.
+
+8
+00:00:22,108 --> 00:00:22,753
+E além disso:
+
+9
+00:00:22,753 --> 00:00:25,258
+janelas, links entre documentos,
+
+10
+00:00:25,258 --> 00:00:28,577
+e editar texto junto com outra pessoa ao mesmo tempo.
+
+11
+00:00:28,727 --> 00:00:32,765
+E até uma videochamada com a equipe dele, a quilômetros de distância.
+
+12
+00:00:32,915 --> 00:00:39,034
+Quase tudo o que você usa no computador hoje já estava lá, em 1968.
+
+13
+00:00:39,184 --> 00:00:41,687
+Comente MOUSE se você não sabia disso.
+
+14
+00:00:41,687 --> 00:00:42,469
+E me siga:
+
+15
+00:00:42,469 --> 00:00:45,959
+para mais histórias de tech.

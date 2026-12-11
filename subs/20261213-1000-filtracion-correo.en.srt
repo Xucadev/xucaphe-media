@@ -1,0 +1,55 @@
+1
+00:00:00,100 --> 00:00:04,056
+Your email might be in a data leak, and you don't know it.
+
+2
+00:00:04,056 --> 00:00:05,567
+Check it in one minute.
+
+3
+00:00:05,717 --> 00:00:07,595
+Type this in your browser:
+
+4
+00:00:07,595 --> 00:00:10,894
+have i been pwned dot com, and enter your email.
+
+5
+00:00:11,044 --> 00:00:13,995
+It shows you which company breaches it appeared in.
+
+6
+00:00:14,145 --> 00:00:16,656
+Save this, and try it today.
+
+7
+00:00:16,806 --> 00:00:18,915
+If it shows up, change that password,
+
+8
+00:00:18,915 --> 00:00:22,011
+and anywhere else you reused it.
+
+9
+00:00:22,161 --> 00:00:24,543
+And turn on two-factor authentication.
+
+10
+00:00:24,693 --> 00:00:27,371
+Showing up doesn't mean you got hacked.
+
+11
+00:00:27,371 --> 00:00:30,154
+It means that password is no longer a secret.
+
+12
+00:00:30,304 --> 00:00:33,123
+Comment LEAKED if your email appeared.
+
+13
+00:00:33,123 --> 00:00:33,845
+And follow me:
+
+14
+00:00:33,845 --> 00:00:37,711
+tomorrow there's another hack of the day.

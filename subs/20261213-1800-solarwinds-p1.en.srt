@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:03,356
+What if the attack came inside an official update?
+
+2
+00:00:03,506 --> 00:00:05,250
+On a day like today, back in 2020,
+
+3
+00:00:05,250 --> 00:00:09,744
+one of the most famous attacks in history was revealed.
+
+4
+00:00:09,894 --> 00:00:12,607
+Someone had injected malicious code into Orion,
+
+5
+00:00:12,607 --> 00:00:16,530
+software that companies and governments use to monitor networks.
+
+6
+00:00:16,680 --> 00:00:20,434
+Stay until the end—the most important part is coming.
+
+7
+00:00:20,584 --> 00:00:24,779
+The company, SolarWinds, pushed the update unknowingly.
+
+8
+00:00:24,929 --> 00:00:28,906
+Around 18,000 customers installed it, trusting it completely.
+
+9
+00:00:29,056 --> 00:00:34,039
+And the code stayed silent, waiting, to avoid suspicion.
+
+10
+00:00:34,189 --> 00:00:37,868
+Comment PART 2 if you want to know how they were caught.
+
+11
+00:00:37,868 --> 00:00:41,347
+Part 2 drops Wednesday the 16th at 6 PM.
+
+12
+00:00:41,347 --> 00:00:44,924
+Follow me so you don't miss it.

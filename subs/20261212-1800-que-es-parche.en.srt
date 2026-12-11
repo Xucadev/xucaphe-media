@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:03,808
+That update you're putting off has something important.
+
+2
+00:00:03,958 --> 00:00:05,928
+When someone discovers a flaw,
+
+3
+00:00:05,928 --> 00:00:08,487
+the company fixes it and releases a patch.
+
+4
+00:00:08,637 --> 00:00:12,464
+But that patch also reveals where the flaw was to attackers.
+
+5
+00:00:12,614 --> 00:00:15,676
+Save this now, before you forget.
+
+6
+00:00:15,826 --> 00:00:19,687
+They study it and target anyone who hasn't updated yet.
+
+7
+00:00:19,837 --> 00:00:24,098
+That's why the days right after an update are the most dangerous.
+
+8
+00:00:24,248 --> 00:00:26,961
+Update quickly, especially your phone,
+
+9
+00:00:26,961 --> 00:00:29,380
+your browser, and banking apps.
+
+10
+00:00:29,530 --> 00:00:34,002
+And turn on automatic updates so you don't have to worry.
+
+11
+00:00:34,152 --> 00:00:37,182
+Comment UPDATED if you already updated today.
+
+12
+00:00:37,182 --> 00:00:37,921
+And follow me:
+
+13
+00:00:37,921 --> 00:00:41,539
+more tech explained.

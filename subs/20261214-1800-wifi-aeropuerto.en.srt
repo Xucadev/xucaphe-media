@@ -1,0 +1,55 @@
+1
+00:00:00,100 --> 00:00:02,481
+Free Wi-Fi at the airport.
+
+2
+00:00:02,481 --> 00:00:04,148
+Can it steal from you?
+
+3
+00:00:04,148 --> 00:00:06,143
+Yes, but not how you think.
+
+4
+00:00:06,293 --> 00:00:08,988
+Today almost all websites are encrypted.
+
+5
+00:00:08,988 --> 00:00:11,180
+It's not easy to read what you do.
+
+6
+00:00:11,330 --> 00:00:15,863
+The real risk is fake networks with a name similar to the official one.
+
+7
+00:00:16,013 --> 00:00:19,076
+Save this now, because you'll forget it later.
+
+8
+00:00:19,226 --> 00:00:23,372
+And login pages asking for your email and password.
+
+9
+00:00:23,372 --> 00:00:24,371
+Or your card.
+
+10
+00:00:24,521 --> 00:00:27,403
+Only connect to the network indicated by the airport.
+
+11
+00:00:27,553 --> 00:00:31,073
+And for banking, better use your mobile data.
+
+12
+00:00:31,223 --> 00:00:34,676
+Comment WIFI if you connect at the airport.
+
+13
+00:00:34,676 --> 00:00:35,443
+And follow me:
+
+14
+00:00:35,443 --> 00:00:39,208
+every week, more explanations.
