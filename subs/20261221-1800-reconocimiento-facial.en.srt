@@ -1,0 +1,59 @@
+1
+00:00:00,100 --> 00:00:03,818
+Your phone recognizes your face in under a second.
+
+2
+00:00:03,818 --> 00:00:04,393
+How?
+
+3
+00:00:04,543 --> 00:00:07,521
+There are two types, and they're not equally secure.
+
+4
+00:00:07,671 --> 00:00:11,049
+Those that only use the regular camera compare a photo.
+
+5
+00:00:11,049 --> 00:00:12,939
+They're easier to fool.
+
+6
+00:00:13,090 --> 00:00:16,843
+Stay till the end, the most important part is coming up.
+
+7
+00:00:16,993 --> 00:00:20,248
+3D sensor ones project over thirty thousand
+
+8
+00:00:20,248 --> 00:00:21,871
+invisible dots onto your face.
+
+9
+00:00:22,021 --> 00:00:25,320
+They measure the shape of your face, not just how it looks.
+
+10
+00:00:25,320 --> 00:00:27,069
+And they work in the dark.
+
+11
+00:00:27,219 --> 00:00:29,340
+If your phone only uses the camera,
+
+12
+00:00:29,340 --> 00:00:32,380
+for banking, better use fingerprint or passcode.
+
+13
+00:00:32,530 --> 00:00:35,425
+Comment FACE if you unlock with your face.
+
+14
+00:00:35,425 --> 00:00:36,149
+And follow me:
+
+15
+00:00:36,149 --> 00:00:39,728
+more tech explained.

@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:03,387
+Your family abroad always sends you something for Christmas.
+
+2
+00:00:03,537 --> 00:00:04,954
+You get a message:
+
+3
+00:00:04,954 --> 00:00:06,966
+you have a money transfer on hold.
+
+4
+00:00:07,116 --> 00:00:11,597
+To release it, you must pay a small fee with your card.
+
+5
+00:00:11,747 --> 00:00:15,046
+It says if you don't pay today, the transfer gets returned.
+
+6
+00:00:15,196 --> 00:00:16,846
+What would you do?
+
+7
+00:00:16,996 --> 00:00:17,155
+A:
+
+8
+00:00:17,155 --> 00:00:19,774
+I pay the fee, it's just a little bit.
+
+9
+00:00:19,774 --> 00:00:19,933
+B:
+
+10
+00:00:19,933 --> 00:00:24,865
+I call my family and the transfer company at their official number.
+
+11
+00:00:25,015 --> 00:00:27,617
+Comment PAY or CALL and tell me what you'd do.
+
+12
+00:00:27,617 --> 00:00:30,287
+Part 2 comes out today at 6 PM.
+
+13
+00:00:30,287 --> 00:00:33,859
+Follow me so you don't miss it.

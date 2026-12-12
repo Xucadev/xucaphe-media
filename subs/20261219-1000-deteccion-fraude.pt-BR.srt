@@ -1,0 +1,43 @@
+1
+00:00:00,100 --> 00:00:02,736
+Como o seu banco sabe que uma compra não foi você?
+
+2
+00:00:02,886 --> 00:00:05,240
+Ele compara cada compra com a sua rotina.
+
+3
+00:00:05,390 --> 00:00:07,608
+Se você sempre compra em Santiago de dia,
+
+4
+00:00:07,608 --> 00:00:10,930
+e surge uma compra grande de madrugada em outro país…
+
+5
+00:00:11,080 --> 00:00:15,093
+Se alguém da sua família cairia nessa, manda esse vídeo.
+
+6
+00:00:15,243 --> 00:00:19,081
+O sistema marca como suspeita, bloqueia ou te pergunta.
+
+7
+00:00:19,231 --> 00:00:22,324
+Por isso vale a pena avisar o banco antes de viajar.
+
+8
+00:00:22,474 --> 00:00:27,122
+E se te mandarem mensagem, confirme no app, não por um link.
+
+9
+00:00:27,272 --> 00:00:31,049
+Comente BLOQUEIO se o seu banco já bloqueou uma compra.
+
+10
+00:00:31,049 --> 00:00:31,736
+E me siga:
+
+11
+00:00:31,736 --> 00:00:35,223
+mais tecnologia explicada.

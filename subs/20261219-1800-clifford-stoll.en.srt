@@ -1,0 +1,59 @@
+1
+00:00:00,100 --> 00:00:03,499
+A 75-cent error uncovered a spy.
+
+2
+00:00:03,649 --> 00:00:06,756
+In 1986, Clifford Stoll, an astronomer,
+
+3
+00:00:06,756 --> 00:00:11,587
+managed computers at a lab in California.
+
+4
+00:00:11,737 --> 00:00:15,561
+The usage bill was off by seventy-five cents.
+
+5
+00:00:15,561 --> 00:00:16,984
+And he didn't let it slide.
+
+6
+00:00:17,134 --> 00:00:20,887
+Stay till the end, the key part is coming.
+
+7
+00:00:21,037 --> 00:00:23,903
+He found an intruder using the lab to
+
+8
+00:00:23,903 --> 00:00:25,561
+break into military networks.
+
+9
+00:00:25,711 --> 00:00:29,017
+He tracked him for months, logging every step.
+
+10
+00:00:29,167 --> 00:00:33,250
+And helped identify a hacker selling info to the KGB.
+
+11
+00:00:33,400 --> 00:00:34,148
+The lesson:
+
+12
+00:00:34,148 --> 00:00:36,969
+tiny, weird details matter.
+
+13
+00:00:37,119 --> 00:00:40,359
+Comment 75 if you want more stories like this.
+
+14
+00:00:40,359 --> 00:00:41,168
+And follow for
+
+15
+00:00:41,168 --> 00:00:45,368
+more minds that changed everything.

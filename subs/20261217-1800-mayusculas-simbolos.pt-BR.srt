@@ -1,0 +1,55 @@
+1
+00:00:00,100 --> 00:00:03,114
+Uma maiúscula, um número e um símbolo.
+
+2
+00:00:03,114 --> 00:00:04,907
+Por que pedem isso?
+
+3
+00:00:05,057 --> 00:00:08,402
+A ideia era deixar as senhas mais difíceis de adivinhar.
+
+4
+00:00:08,552 --> 00:00:10,663
+Mas todo mundo fez a mesma coisa:
+
+5
+00:00:10,663 --> 00:00:13,773
+um nome, o ano e um símbolo no final.
+
+6
+00:00:13,923 --> 00:00:17,677
+Fica até o final, que o mais importante vem agora.
+
+7
+00:00:17,827 --> 00:00:21,330
+E os programas que descobrem senhas já conhecem esse truque.
+
+8
+00:00:21,480 --> 00:00:21,726
+Hoje,
+
+9
+00:00:21,726 --> 00:00:26,143
+a agência de padrões dos EUA recomenda priorizar o tamanho.
+
+10
+00:00:26,293 --> 00:00:26,719
+Melhor:
+
+11
+00:00:26,719 --> 00:00:31,359
+uma frase com palavras aleatórias, diferente pra cada site.
+
+12
+00:00:31,509 --> 00:00:34,476
+Comenta LONGA se a sua senha já é longa.
+
+13
+00:00:34,476 --> 00:00:35,257
+E me segue:
+
+14
+00:00:35,257 --> 00:00:39,058
+toda semana, mais porquês.

@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:03,842
+É seguro pagar só por aproximação, com o cartão ou celular?
+
+2
+00:00:03,992 --> 00:00:08,543
+No pagamento por aproximação, um código único é gerado a cada compra.
+
+3
+00:00:08,693 --> 00:00:11,986
+Se alguém copiar, ele não serve pra outra compra.
+
+4
+00:00:12,136 --> 00:00:15,889
+Fica até o final, porque o mais importante vem agora.
+
+5
+00:00:16,039 --> 00:00:18,188
+Com o celular é melhor ainda:
+
+6
+00:00:18,188 --> 00:00:22,134
+a loja recebe um número substituto, não o do seu cartão.
+
+7
+00:00:22,284 --> 00:00:26,172
+E você precisa desbloquear com seu rosto, digital ou senha.
+
+8
+00:00:26,322 --> 00:00:27,555
+Ainda assim, é essencial:
+
+9
+00:00:27,555 --> 00:00:30,193
+manter as notificações de compra ativadas.
+
+10
+00:00:30,343 --> 00:00:33,785
+Comente APROXIMO se você paga por aproximação com o celular.
+
+11
+00:00:33,785 --> 00:00:34,534
+E me segue:
+
+12
+00:00:34,534 --> 00:00:38,175
+pra mais tecnologia explicada.

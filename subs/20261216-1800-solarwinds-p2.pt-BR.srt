@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:04,056
+Como descobriram um ataque escondido numa atualização oficial?
+
+2
+00:00:04,206 --> 00:00:07,313
+A FireEye, uma empresa de cibersegurança, descobriu,
+
+3
+00:00:07,313 --> 00:00:10,591
+ao investigar o roubo das suas próprias ferramentas.
+
+4
+00:00:10,741 --> 00:00:14,980
+Rastreando por onde entraram, chegaram à atualização do Orion.
+
+5
+00:00:15,130 --> 00:00:18,192
+Salva agora, pra não esquecer depois.
+
+6
+00:00:18,342 --> 00:00:21,342
+Isso se chama ataque à cadeia de suprimentos.
+
+7
+00:00:21,492 --> 00:00:25,396
+Em vez de atacar você, atacam alguém em quem você confia.
+
+8
+00:00:25,546 --> 00:00:26,698
+A lição aprendida:
+
+9
+00:00:26,698 --> 00:00:29,961
+dar a cada programa apenas as permissões necessárias.
+
+10
+00:00:30,111 --> 00:00:33,939
+E monitorar o que for estranho, mesmo vindo de um fornecedor confiável.
+
+11
+00:00:34,089 --> 00:00:37,018
+Comente CADEIA se quiser mais casos assim.
+
+12
+00:00:37,018 --> 00:00:37,750
+E me segue:
+
+13
+00:00:37,750 --> 00:00:41,130
+para mais histórias de tech.

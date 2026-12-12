@@ -1,0 +1,55 @@
+1
+00:00:00,100 --> 00:00:02,695
+That smart bulb you're giving as a gift,
+
+2
+00:00:02,695 --> 00:00:05,762
+is a tiny computer connected to the internet.
+
+3
+00:00:05,912 --> 00:00:09,940
+And with the default password, it can be hacked remotely.
+
+4
+00:00:10,090 --> 00:00:10,680
+In 2016,
+
+5
+00:00:10,680 --> 00:00:14,365
+a program called Mirai took over hundreds of thousands of
+
+6
+00:00:14,365 --> 00:00:16,156
+cameras and routers just like that.
+
+7
+00:00:16,306 --> 00:00:19,369
+Save this now, before you forget.
+
+8
+00:00:19,519 --> 00:00:22,766
+And used them all at once to take down famous websites.
+
+9
+00:00:22,916 --> 00:00:23,960
+When setting it up:
+
+10
+00:00:23,960 --> 00:00:26,442
+change the password, and update it.
+
+11
+00:00:26,592 --> 00:00:30,031
+And if your router has a guest network, connect it there.
+
+12
+00:00:30,182 --> 00:00:33,947
+Comment KEY if you have smart devices at home.
+
+13
+00:00:33,947 --> 00:00:34,671
+And follow me:
+
+14
+00:00:34,671 --> 00:00:38,324
+every week, more tech explained.

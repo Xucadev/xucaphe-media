@@ -1,0 +1,59 @@
+1
+00:00:00,100 --> 00:00:03,499
+Um erro de 75 centavos desmascarou um espião.
+
+2
+00:00:03,649 --> 00:00:06,756
+Em 1986, Clifford Stoll, um astrônomo,
+
+3
+00:00:06,756 --> 00:00:11,587
+cuidava dos computadores de um laboratório na Califórnia.
+
+4
+00:00:11,737 --> 00:00:15,561
+A conta de uso não batia por setenta e cinco centavos.
+
+5
+00:00:15,561 --> 00:00:16,984
+E ele não deixou passar.
+
+6
+00:00:17,134 --> 00:00:20,887
+Fica até o final, que o mais importante vem agora.
+
+7
+00:00:21,037 --> 00:00:23,903
+Ele descobriu um invasor usando o laboratório para
+
+8
+00:00:23,903 --> 00:00:25,561
+entrar em redes militares.
+
+9
+00:00:25,711 --> 00:00:29,017
+Ele o seguiu por meses, anotando cada passo.
+
+10
+00:00:29,167 --> 00:00:33,250
+E ajudou a identificar um hacker que vendia dados para a KGB.
+
+11
+00:00:33,400 --> 00:00:34,148
+A lição:
+
+12
+00:00:34,148 --> 00:00:36,969
+pequenos detalhes estranhos importam.
+
+13
+00:00:37,119 --> 00:00:40,359
+Comente 75 se quiser mais histórias assim.
+
+14
+00:00:40,359 --> 00:00:41,168
+E me siga para
+
+15
+00:00:41,168 --> 00:00:45,368
+mais mentes que mudaram tudo.

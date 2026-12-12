@@ -1,0 +1,55 @@
+1
+00:00:00,100 --> 00:00:02,145
+On a day like today, in 1947,
+
+2
+00:00:02,145 --> 00:00:06,568
+the invention that's in everything you use was unveiled.
+
+3
+00:00:06,718 --> 00:00:08,260
+At Bell Labs,
+
+4
+00:00:08,260 --> 00:00:11,513
+three scientists showed the first transistor.
+
+5
+00:00:11,663 --> 00:00:15,032
+It's a tiny switch, with no moving parts,
+
+6
+00:00:15,032 --> 00:00:17,046
+that controls electricity.
+
+7
+00:00:17,196 --> 00:00:21,209
+If someone in your family would fall for this, send them this video.
+
+8
+00:00:21,359 --> 00:00:23,553
+It replaced vacuum tubes:
+
+9
+00:00:23,553 --> 00:00:26,413
+big, hot, and prone to burning out.
+
+10
+00:00:26,563 --> 00:00:29,888
+Today your phone has billions of transistors.
+
+11
+00:00:30,038 --> 00:00:35,165
+For that invention, they won the Nobel Prize in Physics in 1956.
+
+12
+00:00:35,315 --> 00:00:38,128
+Comment TRANSISTOR if you didn't know this.
+
+13
+00:00:38,128 --> 00:00:38,888
+And follow me:
+
+14
+00:00:38,888 --> 00:00:42,331
+for more tech stories.

@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:04,056
+How did they find an attack hidden in an official update?
+
+2
+00:00:04,206 --> 00:00:07,313
+FireEye, a cybersecurity firm, uncovered it,
+
+3
+00:00:07,313 --> 00:00:10,591
+while investigating the theft of their own tools.
+
+4
+00:00:10,741 --> 00:00:14,980
+Tracing how they got in, they reached the Orion update.
+
+5
+00:00:15,130 --> 00:00:18,192
+Save this now, before you forget it later.
+
+6
+00:00:18,342 --> 00:00:21,342
+This is called a supply chain attack.
+
+7
+00:00:21,492 --> 00:00:25,396
+Instead of attacking you, they target someone you trust.
+
+8
+00:00:25,546 --> 00:00:26,698
+The lesson learned:
+
+9
+00:00:26,698 --> 00:00:29,961
+give each program only the permissions it actually needs.
+
+10
+00:00:30,111 --> 00:00:33,939
+And watch for anything weird, even from a trusted vendor.
+
+11
+00:00:34,089 --> 00:00:37,018
+Comment CHAIN if you want more cases like this.
+
+12
+00:00:37,018 --> 00:00:37,750
+And follow me:
+
+13
+00:00:37,750 --> 00:00:41,130
+for more tech stories.

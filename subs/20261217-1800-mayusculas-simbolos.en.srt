@@ -1,0 +1,55 @@
+1
+00:00:00,100 --> 00:00:03,114
+An uppercase letter, a number, and a symbol.
+
+2
+00:00:03,114 --> 00:00:04,907
+Why do they ask for that?
+
+3
+00:00:05,057 --> 00:00:08,402
+The idea was to make passwords harder to guess.
+
+4
+00:00:08,552 --> 00:00:10,663
+But people did the exact same thing:
+
+5
+00:00:10,663 --> 00:00:13,773
+a name, the year, and a symbol at the end.
+
+6
+00:00:13,923 --> 00:00:17,677
+Stay till the end, the most important part is next.
+
+7
+00:00:17,827 --> 00:00:21,330
+And password-cracking software already knows that trick.
+
+8
+00:00:21,480 --> 00:00:21,726
+Today,
+
+9
+00:00:21,726 --> 00:00:26,143
+the US standards agency recommends prioritizing length.
+
+10
+00:00:26,293 --> 00:00:26,719
+Better yet:
+
+11
+00:00:26,719 --> 00:00:31,359
+a phrase with random words, unique for each site.
+
+12
+00:00:31,509 --> 00:00:34,476
+Comment LONG if your password is already long.
+
+13
+00:00:34,476 --> 00:00:35,257
+And follow me:
+
+14
+00:00:35,257 --> 00:00:39,058
+every week, more 'whys' explained.
