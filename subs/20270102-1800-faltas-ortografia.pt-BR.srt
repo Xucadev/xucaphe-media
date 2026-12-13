@@ -1,0 +1,63 @@
+1
+00:00:00,100 --> 00:00:02,626
+O Chris recebe uma mensagem cheia de erros:
+
+2
+00:00:02,626 --> 00:00:04,627
+"sua conta foi bloquiada".
+
+3
+00:00:04,777 --> 00:00:07,340
+Por que os golpistas escrevem tão mal?
+
+4
+00:00:07,490 --> 00:00:09,013
+Às vezes é descuido.
+
+5
+00:00:09,013 --> 00:00:10,993
+Mas tem outra explicação:
+
+6
+00:00:10,993 --> 00:00:12,154
+é um filtro.
+
+7
+00:00:12,304 --> 00:00:15,276
+Manda pra quem sempre te pergunta essas coisas.
+
+8
+00:00:15,426 --> 00:00:17,537
+Quem nota os erros não responde,
+
+9
+00:00:17,537 --> 00:00:20,059
+e o golpista não perde tempo com essa pessoa.
+
+10
+00:00:20,209 --> 00:00:24,137
+Quem responde mesmo achando estranho é mais fácil de enganar.
+
+11
+00:00:24,287 --> 00:00:24,985
+Mas fique atento:
+
+12
+00:00:24,985 --> 00:00:29,035
+com a IA, chegam cada vez mais mensagens perfeitas.
+
+13
+00:00:29,185 --> 00:00:31,609
+Estar bem escrito não faz ser real.
+
+14
+00:00:31,759 --> 00:00:34,936
+Comenta ERROS se já recebeu uma assim.
+
+15
+00:00:34,936 --> 00:00:35,693
+E me segue:
+
+16
+00:00:35,693 --> 00:00:39,429
+toda semana, mais porquês.

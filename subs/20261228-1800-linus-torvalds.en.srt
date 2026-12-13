@@ -1,0 +1,59 @@
+1
+00:00:00,100 --> 00:00:04,177
+Today is the birthday of the creator of something you use every day without knowing it.
+
+2
+00:00:04,327 --> 00:00:06,862
+His name is Linus Torvalds.
+
+3
+00:00:06,862 --> 00:00:11,469
+In 1991, at 21, he posted on a forum:
+
+4
+00:00:11,619 --> 00:00:14,696
+"I'm making a free operating system."
+
+5
+00:00:14,696 --> 00:00:16,270
+"Just a hobby."
+
+6
+00:00:16,270 --> 00:00:17,513
+"Won't be big."
+
+7
+00:00:17,663 --> 00:00:20,726
+Save this now, before you forget.
+
+8
+00:00:20,876 --> 00:00:22,142
+It was called Linux.
+
+9
+00:00:22,142 --> 00:00:23,662
+And it became huge.
+
+10
+00:00:23,812 --> 00:00:26,984
+Today it runs most internet servers,
+
+11
+00:00:26,984 --> 00:00:29,907
+Android, and distros like Ubuntu or Fedora.
+
+12
+00:00:30,057 --> 00:00:34,370
+He also created Git, which stores almost all the world's code.
+
+13
+00:00:34,520 --> 00:00:37,841
+Comment LINUX if you use Linux (or want to try it).
+
+14
+00:00:37,841 --> 00:00:38,519
+And follow me:
+
+15
+00:00:38,519 --> 00:00:42,322
+more minds that changed everything.

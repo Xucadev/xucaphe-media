@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:03,223
+Amanhã você vai contar os segundos no celular.
+
+2
+00:00:03,223 --> 00:00:05,050
+Como ele sabe a hora exata?
+
+3
+00:00:05,200 --> 00:00:07,954
+Seu celular não confia no próprio relógio.
+
+4
+00:00:07,954 --> 00:00:09,870
+Ele corrige o tempo todo.
+
+5
+00:00:10,020 --> 00:00:14,562
+Ele consulta a rede móvel e servidores de hora na internet.
+
+6
+00:00:14,712 --> 00:00:17,775
+Salva agora, pra não esquecer na hora.
+
+7
+00:00:17,925 --> 00:00:21,495
+E esses servidores sincronizam com relógios atômicos.
+
+8
+00:00:21,645 --> 00:00:23,811
+Assim, a margem de erro é minúscula.
+
+9
+00:00:23,811 --> 00:00:26,073
+Bem menos que um piscar de olhos.
+
+10
+00:00:26,223 --> 00:00:30,829
+Por isso à meia-noite, todos os celulares mudam quase juntos.
+
+11
+00:00:30,979 --> 00:00:35,035
+Comente HORA se vai contar os segundos no celular.
+
+12
+00:00:35,035 --> 00:00:35,735
+E me segue:
+
+13
+00:00:35,735 --> 00:00:39,253
+mais tecnologia explicada.

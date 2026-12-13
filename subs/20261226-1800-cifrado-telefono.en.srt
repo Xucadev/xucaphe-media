@@ -1,0 +1,55 @@
+1
+00:00:00,100 --> 00:00:02,879
+Your phone's passcode doesn't just lock it.
+
+2
+00:00:02,879 --> 00:00:05,259
+It's the key to everything you have on it.
+
+3
+00:00:05,409 --> 00:00:08,557
+Modern phones keep your data encrypted.
+
+4
+00:00:08,707 --> 00:00:12,484
+And the key to decrypt it is protected by your passcode.
+
+5
+00:00:12,634 --> 00:00:15,696
+Save this now, before you forget.
+
+6
+00:00:15,846 --> 00:00:19,470
+Without the code, your data is useless to a thief.
+
+7
+00:00:19,620 --> 00:00:20,210
+That's why:
+
+8
+00:00:20,210 --> 00:00:21,613
+six digits or more,
+
+9
+00:00:21,613 --> 00:00:26,359
+and not 1 2 3 4 5 6, nor your birthday.
+
+10
+00:00:26,509 --> 00:00:28,816
+Fingerprints and face scans are just for convenience.
+
+11
+00:00:28,816 --> 00:00:30,981
+The passcode is the real key.
+
+12
+00:00:31,131 --> 00:00:34,724
+Comment PIN if your code has more than 4 digits.
+
+13
+00:00:34,724 --> 00:00:35,473
+And follow me:
+
+14
+00:00:35,473 --> 00:00:39,114
+more tech explained.

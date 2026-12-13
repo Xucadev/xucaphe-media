@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:03,223
+Tomorrow you'll count the seconds on your phone.
+
+2
+00:00:03,223 --> 00:00:05,050
+How does it know the exact time?
+
+3
+00:00:05,200 --> 00:00:07,954
+Your phone doesn't trust its own clock.
+
+4
+00:00:07,954 --> 00:00:09,870
+It corrects it all the time.
+
+5
+00:00:10,020 --> 00:00:14,562
+It checks with the mobile network and internet time servers.
+
+6
+00:00:14,712 --> 00:00:17,775
+Save this now, before you forget.
+
+7
+00:00:17,925 --> 00:00:21,495
+And those servers sync with atomic clocks.
+
+8
+00:00:21,645 --> 00:00:23,811
+So the error is tiny.
+
+9
+00:00:23,811 --> 00:00:26,073
+Way less than a blink.
+
+10
+00:00:26,223 --> 00:00:30,829
+That's why at midnight, all phones change almost in sync.
+
+11
+00:00:30,979 --> 00:00:35,035
+Comment TIME if you'll count the seconds on your phone.
+
+12
+00:00:35,035 --> 00:00:35,735
+And follow me:
+
+13
+00:00:35,735 --> 00:00:39,253
+more tech explained.

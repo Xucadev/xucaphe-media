@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:04,207
+O Chris mudou a senha, mas alguém continua lendo o e-mail dele.
+
+2
+00:00:04,357 --> 00:00:08,335
+Quando invadem seu e-mail, às vezes criam uma regra de encaminhamento.
+
+3
+00:00:08,485 --> 00:00:11,764
+Cada e-mail novo é copiado para o endereço do invasor.
+
+4
+00:00:11,914 --> 00:00:14,424
+Salva o vídeo e testa hoje mesmo.
+
+5
+00:00:14,574 --> 00:00:17,994
+E mesmo mudando a senha, a regra continua lá.
+
+6
+00:00:18,144 --> 00:00:18,928
+No Gmail:
+
+7
+00:00:18,928 --> 00:00:22,756
+Configurações, Encaminhamento e também Filtros.
+
+8
+00:00:22,906 --> 00:00:23,819
+No Outlook:
+
+9
+00:00:23,819 --> 00:00:27,310
+Configurações, E-mail, Regras e Encaminhamento.
+
+10
+00:00:27,460 --> 00:00:30,068
+Delete qualquer regra que você não tenha criado.
+
+11
+00:00:30,218 --> 00:00:33,478
+Comente ENCAMINHAR se encontrou uma regra estranha.
+
+12
+00:00:33,478 --> 00:00:34,187
+E me segue:
+
+13
+00:00:34,187 --> 00:00:38,012
+amanhã tem outro hack do dia.

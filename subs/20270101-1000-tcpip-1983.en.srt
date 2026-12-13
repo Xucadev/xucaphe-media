@@ -1,0 +1,55 @@
+1
+00:00:00,100 --> 00:00:03,830
+Chris, did you know the internet you use was born on January 1?
+
+2
+00:00:03,980 --> 00:00:04,582
+In 1983,
+
+3
+00:00:04,582 --> 00:00:07,892
+the ARPANET network switched languages so
+
+4
+00:00:07,892 --> 00:00:10,168
+computers could understand each other.
+
+5
+00:00:10,318 --> 00:00:12,832
+That language is called TCP/IP.
+
+6
+00:00:12,982 --> 00:00:16,045
+Save this now, or you'll forget it later.
+
+7
+00:00:16,195 --> 00:00:20,586
+That day, machines that weren't updated got left out.
+
+8
+00:00:20,736 --> 00:00:21,786
+Ever since,
+
+9
+00:00:21,786 --> 00:00:26,019
+any network that speaks TCP/IP can connect to another.
+
+10
+00:00:26,169 --> 00:00:28,331
+And that's where today's internet came from.
+
+11
+00:00:28,481 --> 00:00:32,924
+Every message you send uses that language from 1983.
+
+12
+00:00:33,074 --> 00:00:37,855
+Comment 1983 if you didn't know the internet has a birthday.
+
+13
+00:00:37,855 --> 00:00:38,709
+And follow me:
+
+14
+00:00:38,709 --> 00:00:42,357
+for more tech stories.

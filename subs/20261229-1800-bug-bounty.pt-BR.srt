@@ -1,0 +1,55 @@
+1
+00:00:00,100 --> 00:00:02,598
+Tem empresas que pagam hackers.
+
+2
+00:00:02,598 --> 00:00:03,531
+E é totalmente legal.
+
+3
+00:00:03,681 --> 00:00:06,603
+Chama-se programa de recompensa por falhas:
+
+4
+00:00:06,603 --> 00:00:07,487
+bug bounty.
+
+5
+00:00:07,637 --> 00:00:10,518
+Se você achar uma falha de segurança e reportar
+
+6
+00:00:10,518 --> 00:00:12,511
+seguindo as regras deles, você recebe.
+
+7
+00:00:12,661 --> 00:00:16,414
+Fica até o final, que o mais importante vem agora.
+
+8
+00:00:16,564 --> 00:00:20,529
+Pra empresa, é mais barato pagar isso que sofrer um ataque.
+
+9
+00:00:20,679 --> 00:00:21,687
+Mas tem regras:
+
+10
+00:00:21,687 --> 00:00:26,078
+só teste o que é permitido e reporte em privado.
+
+11
+00:00:26,228 --> 00:00:29,142
+Buscar falhas sem permissão é crime.
+
+12
+00:00:29,292 --> 00:00:32,521
+Comente BOUNTY se você gostaria de ganhar um.
+
+13
+00:00:32,521 --> 00:00:33,289
+E me segue:
+
+14
+00:00:33,289 --> 00:00:37,058
+toda semana, mais porquês.

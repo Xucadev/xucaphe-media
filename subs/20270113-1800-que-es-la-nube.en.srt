@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:02,688
+Chris keeps all his photos in the cloud.
+
+2
+00:00:02,688 --> 00:00:03,958
+But where is it?
+
+3
+00:00:04,108 --> 00:00:05,309
+The cloud doesn't float:
+
+4
+00:00:05,309 --> 00:00:08,729
+they are huge computers, called servers.
+
+5
+00:00:08,879 --> 00:00:12,735
+They're in buildings full of machines, in different countries.
+
+6
+00:00:12,885 --> 00:00:16,898
+If someone in your family might fall for this, send them this video.
+
+7
+00:00:17,048 --> 00:00:21,571
+Your photo gets copied to one of those servers, and usually more than one.
+
+8
+00:00:21,721 --> 00:00:25,814
+That way, if you lose your phone, your photos are still there.
+
+9
+00:00:25,964 --> 00:00:28,449
+What you need to protect is the entrance:
+
+10
+00:00:28,449 --> 00:00:30,516
+unique password and 2-step verification.
+
+11
+00:00:30,666 --> 00:00:33,950
+Comment CLOUD if you use the cloud without knowing what it is.
+
+12
+00:00:33,950 --> 00:00:34,664
+And follow me:
+
+13
+00:00:34,664 --> 00:00:38,219
+more tech explained.

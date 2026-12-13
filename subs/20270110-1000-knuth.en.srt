@@ -1,0 +1,59 @@
+1
+00:00:00,100 --> 00:00:03,030
+Chris, would you get paid to find a bug?
+
+2
+00:00:03,030 --> 00:00:04,972
+This professor actually did.
+
+3
+00:00:05,122 --> 00:00:09,186
+Donald Knuth was born on January 10, 1938.
+
+4
+00:00:09,336 --> 00:00:12,754
+He wrote one of the most respected books in computer science.
+
+5
+00:00:12,904 --> 00:00:16,657
+Stay till the end, the most important part is coming up.
+
+6
+00:00:16,807 --> 00:00:21,065
+And he created TeX, used to write many scientific books.
+
+7
+00:00:21,216 --> 00:00:25,493
+Whoever finds a bug gets $2.56 from him:
+
+8
+00:00:25,493 --> 00:00:27,358
+one hexadecimal dollar.
+
+9
+00:00:27,508 --> 00:00:29,148
+Almost nobody cashes them:
+
+10
+00:00:29,148 --> 00:00:30,255
+they frame them.
+
+11
+00:00:30,405 --> 00:00:31,921
+It's the same concept as today:
+
+12
+00:00:31,921 --> 00:00:34,556
+thanking whoever finds the bugs.
+
+13
+00:00:34,706 --> 00:00:39,058
+Comment 2.56 if you'd like to have one of those checks.
+
+14
+00:00:39,058 --> 00:00:39,864
+And follow me:
+
+15
+00:00:39,864 --> 00:00:44,051
+for more minds that changed everything.

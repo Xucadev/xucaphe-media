@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:02,839
+Chris, do you know who invented Bitcoin?
+
+2
+00:00:02,839 --> 00:00:04,075
+Nobody knows.
+
+3
+00:00:04,225 --> 00:00:07,971
+On January 3, 2009, the first Bitcoin block was created.
+
+4
+00:00:08,121 --> 00:00:12,528
+Its creator signed as Satoshi Nakamoto, and no one knows who it is.
+
+5
+00:00:12,678 --> 00:00:15,741
+Save it now, before you forget.
+
+6
+00:00:15,891 --> 00:00:19,316
+Inside the block, he left a newspaper headline from that day.
+
+7
+00:00:19,466 --> 00:00:22,316
+It talked about bank bailouts in the middle of the crisis.
+
+8
+00:00:22,466 --> 00:00:23,726
+Today's lesson:
+
+9
+00:00:23,726 --> 00:00:26,352
+a crypto payment can't be reversed.
+
+10
+00:00:26,502 --> 00:00:29,431
+That's why scammers always ask for crypto.
+
+11
+00:00:29,581 --> 00:00:32,979
+Comment BITCOIN if you knew about the hidden message.
+
+12
+00:00:32,979 --> 00:00:33,687
+And follow me:
+
+13
+00:00:33,687 --> 00:00:37,014
+more tech stories.

@@ -1,0 +1,39 @@
+1
+00:00:00,100 --> 00:00:03,852
+Chris sells a chair online and sends a photo from home.
+
+2
+00:00:04,002 --> 00:00:08,195
+That photo can store where it was taken, with exact coordinates.
+
+3
+00:00:08,345 --> 00:00:13,158
+Some apps delete it, but if you send it as a file, it's all there.
+
+4
+00:00:13,308 --> 00:00:16,371
+Save this now, before you forget later.
+
+5
+00:00:16,521 --> 00:00:20,748
+On iPhone, tap Options when sharing and turn off Location.
+
+6
+00:00:20,898 --> 00:00:25,296
+On Android, in Google Photos, remove location when sharing.
+
+7
+00:00:25,446 --> 00:00:29,295
+And to never save it, turn it off in the camera app.
+
+8
+00:00:29,445 --> 00:00:32,169
+Comment LOCATION if you didn't know this.
+
+9
+00:00:32,169 --> 00:00:32,925
+And follow me:
+
+10
+00:00:32,925 --> 00:00:36,889
+tomorrow there's another hack of the day.

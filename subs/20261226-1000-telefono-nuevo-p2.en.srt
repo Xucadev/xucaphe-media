@@ -1,0 +1,55 @@
+1
+00:00:00,100 --> 00:00:03,531
+You already updated and locked your new phone.
+
+2
+00:00:03,531 --> 00:00:05,088
+Now, your accounts.
+
+3
+00:00:05,238 --> 00:00:05,514
+One.
+
+4
+00:00:05,514 --> 00:00:08,900
+Save your passwords in your phone's
+
+5
+00:00:08,900 --> 00:00:10,797
+password manager, not in a note.
+
+6
+00:00:10,947 --> 00:00:13,458
+Save this, and test it today.
+
+7
+00:00:13,608 --> 00:00:13,894
+Two.
+
+8
+00:00:13,894 --> 00:00:18,924
+Turn on 2-step verification for email, banking, and WhatsApp.
+
+9
+00:00:19,074 --> 00:00:19,424
+Three.
+
+10
+00:00:19,424 --> 00:00:24,430
+If you use an authenticator app, transfer it before wiping the old one.
+
+11
+00:00:24,580 --> 00:00:27,979
+Otherwise, you could get locked out of your own accounts.
+
+12
+00:00:28,129 --> 00:00:30,263
+Comment DONE if you've already done this.
+
+13
+00:00:30,263 --> 00:00:33,359
+Part 3 drops tomorrow at 10 AM.
+
+14
+00:00:33,359 --> 00:00:36,987
+Follow me so you don't miss it.

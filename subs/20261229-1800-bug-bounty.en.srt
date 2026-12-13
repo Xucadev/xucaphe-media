@@ -1,0 +1,55 @@
+1
+00:00:00,100 --> 00:00:02,598
+There are companies that pay hackers.
+
+2
+00:00:02,598 --> 00:00:03,531
+And it's totally legal.
+
+3
+00:00:03,681 --> 00:00:06,603
+It's called a bug bounty program:
+
+4
+00:00:06,603 --> 00:00:07,487
+bug bounty.
+
+5
+00:00:07,637 --> 00:00:10,518
+If you find a security flaw and report it
+
+6
+00:00:10,518 --> 00:00:12,511
+following their rules, they pay you.
+
+7
+00:00:12,661 --> 00:00:16,414
+Stick around till the end, the most important part is next.
+
+8
+00:00:16,564 --> 00:00:20,529
+For companies, it's cheaper to pay that than get hacked.
+
+9
+00:00:20,679 --> 00:00:21,687
+But there are rules:
+
+10
+00:00:21,687 --> 00:00:26,078
+only test what's allowed, and report it privately.
+
+11
+00:00:26,228 --> 00:00:29,142
+Hunting for bugs without permission is a crime.
+
+12
+00:00:29,292 --> 00:00:32,521
+Comment BOUNTY if you'd like to earn one.
+
+13
+00:00:32,521 --> 00:00:33,289
+And follow me:
+
+14
+00:00:33,289 --> 00:00:37,058
+every week, more 'whys' answered.

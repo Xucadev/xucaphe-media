@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:04,207
+Chris changed his password, but someone's still reading his email.
+
+2
+00:00:04,357 --> 00:00:08,335
+When they get into your email, they sometimes create a forwarding rule.
+
+3
+00:00:08,485 --> 00:00:11,764
+Every new email is copied to the attacker's address.
+
+4
+00:00:11,914 --> 00:00:14,424
+Save this, and check it today.
+
+5
+00:00:14,574 --> 00:00:17,994
+And even if you change your password, the rule stays there.
+
+6
+00:00:18,144 --> 00:00:18,928
+In Gmail:
+
+7
+00:00:18,928 --> 00:00:22,756
+Settings, Forwarding, and also Filters.
+
+8
+00:00:22,906 --> 00:00:23,819
+In Outlook:
+
+9
+00:00:23,819 --> 00:00:27,310
+Settings, Mail, Rules, and Forwarding.
+
+10
+00:00:27,460 --> 00:00:30,068
+Delete any rule you didn't set up yourself.
+
+11
+00:00:30,218 --> 00:00:33,478
+Comment FORWARD if you found a weird rule.
+
+12
+00:00:33,478 --> 00:00:34,187
+And follow me:
+
+13
+00:00:34,187 --> 00:00:38,012
+tomorrow there's another daily hack.

@@ -1,0 +1,39 @@
+1
+00:00:00,100 --> 00:00:04,209
+Chris's phone auto-connected to Wi-Fi at the mall.
+
+2
+00:00:04,359 --> 00:00:07,780
+Many phones automatically connect to open networks.
+
+3
+00:00:07,930 --> 00:00:11,312
+Someone can create a fake network with a familiar name.
+
+4
+00:00:11,462 --> 00:00:13,973
+Save this and try it today.
+
+5
+00:00:14,123 --> 00:00:17,237
+On Android, turn off auto-connect to public networks.
+
+6
+00:00:17,387 --> 00:00:20,410
+On iPhone, turn on ask to join.
+
+7
+00:00:20,560 --> 00:00:23,161
+And delete saved networks you don't use anymore.
+
+8
+00:00:23,311 --> 00:00:25,617
+Comment WIFI once you turn it off.
+
+9
+00:00:25,617 --> 00:00:26,361
+And follow me:
+
+10
+00:00:26,361 --> 00:00:30,289
+tomorrow there's another hack of the day.

@@ -1,0 +1,59 @@
+1
+00:00:00,100 --> 00:00:02,167
+December 31, 1999.
+
+2
+00:00:02,167 --> 00:00:07,333
+The world feared computers would crash at midnight.
+
+3
+00:00:07,483 --> 00:00:10,793
+Many programs stored the year with just two digits,
+
+4
+00:00:10,793 --> 00:00:12,251
+to save memory.
+
+5
+00:00:12,401 --> 00:00:13,074
+The fear:
+
+6
+00:00:13,074 --> 00:00:17,282
+that reaching 2000, they'd read double zero as 1900.
+
+7
+00:00:17,432 --> 00:00:21,446
+Send this video to anyone in your family who’d fall for this.
+
+8
+00:00:21,596 --> 00:00:24,928
+And that banks, airplanes, or the power grid would fail.
+
+9
+00:00:25,078 --> 00:00:29,630
+For years, millions of lines of code were reviewed and fixed.
+
+10
+00:00:29,780 --> 00:00:32,179
+At midnight, almost nothing happened.
+
+11
+00:00:32,179 --> 00:00:33,978
+Not because it was fake:
+
+12
+00:00:33,978 --> 00:00:36,172
+because it was fixed in time.
+
+13
+00:00:36,322 --> 00:00:39,898
+Comment 2000 if you remember the Y2K scare.
+
+14
+00:00:39,898 --> 00:00:40,613
+And follow me:
+
+15
+00:00:40,613 --> 00:00:43,957
+for more tech stories.

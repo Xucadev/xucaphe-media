@@ -1,0 +1,59 @@
+1
+00:00:00,100 --> 00:00:02,167
+31 de dezembro de 1999.
+
+2
+00:00:02,167 --> 00:00:07,333
+O mundo temia que os computadores travassem à meia-noite.
+
+3
+00:00:07,483 --> 00:00:10,793
+Muitos programas salvavam o ano com só dois dígitos,
+
+4
+00:00:10,793 --> 00:00:12,251
+para economizar memória.
+
+5
+00:00:12,401 --> 00:00:13,074
+O medo:
+
+6
+00:00:13,074 --> 00:00:17,282
+que ao chegar em 2000, entendessem zero zero como 1900.
+
+7
+00:00:17,432 --> 00:00:21,446
+Manda esse vídeo pra quem da sua família acreditaria nisso.
+
+8
+00:00:21,596 --> 00:00:24,928
+E que bancos, aviões ou a energia falhassem.
+
+9
+00:00:25,078 --> 00:00:29,630
+Por anos, milhões de linhas de código foram revisadas e corrigidas.
+
+10
+00:00:29,780 --> 00:00:32,179
+À meia-noite, quase nada aconteceu.
+
+11
+00:00:32,179 --> 00:00:33,978
+Não porque era mentira:
+
+12
+00:00:33,978 --> 00:00:36,172
+mas porque corrigiram a tempo.
+
+13
+00:00:36,322 --> 00:00:39,898
+Comente 2000 se você lembra do medo do ano 2000.
+
+14
+00:00:39,898 --> 00:00:40,613
+E me segue:
+
+15
+00:00:40,613 --> 00:00:43,957
+para mais histórias de tech.

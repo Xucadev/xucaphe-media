@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:02,897
+Chris, você acha que o Google pode ser hackeado?
+
+2
+00:00:03,047 --> 00:00:04,546
+Em 12 de janeiro de 2010,
+
+3
+00:00:04,546 --> 00:00:08,430
+o Google revelou que sofreu um ataque muito sofisticado.
+
+4
+00:00:08,580 --> 00:00:12,127
+E que outras grandes empresas também tinham sido atacadas.
+
+5
+00:00:12,277 --> 00:00:15,249
+Mande para quem sempre te pergunta esse tipo de coisa.
+
+6
+00:00:15,399 --> 00:00:17,268
+Foi chamado de Operação Aurora.
+
+7
+00:00:17,418 --> 00:00:19,551
+Eles entraram por uma falha no navegador,
+
+8
+00:00:19,551 --> 00:00:22,151
+depois que alguém abriu um link.
+
+9
+00:00:22,301 --> 00:00:25,569
+Atualize o navegador e desconfie de links,
+
+10
+00:00:25,569 --> 00:00:27,918
+mesmo se vierem de alguém conhecido.
+
+11
+00:00:28,068 --> 00:00:31,276
+Comente AURORA se você não conhecia essa história.
+
+12
+00:00:31,276 --> 00:00:32,005
+E me siga:
+
+13
+00:00:32,005 --> 00:00:35,379
+para mais histórias de tech.

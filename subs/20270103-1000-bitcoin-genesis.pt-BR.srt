@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:02,839
+Chris, você sabe quem inventou o Bitcoin?
+
+2
+00:00:02,839 --> 00:00:04,075
+Ninguém sabe.
+
+3
+00:00:04,225 --> 00:00:07,971
+Em 3 de janeiro de 2009 foi criado o primeiro bloco do Bitcoin.
+
+4
+00:00:08,121 --> 00:00:12,528
+Seu criador assinava como Satoshi Nakamoto, e nunca se soube quem é.
+
+5
+00:00:12,678 --> 00:00:15,741
+Salva agora, antes que você esqueça.
+
+6
+00:00:15,891 --> 00:00:19,316
+Dentro do bloco ele deixou uma manchete de jornal daquele dia.
+
+7
+00:00:19,466 --> 00:00:22,316
+Falava sobre o resgate aos bancos em plena crise.
+
+8
+00:00:22,466 --> 00:00:23,726
+A lição de hoje:
+
+9
+00:00:23,726 --> 00:00:26,352
+um pagamento em cripto não pode ser devolvido.
+
+10
+00:00:26,502 --> 00:00:29,431
+Por isso os golpistas sempre pedem cripto.
+
+11
+00:00:29,581 --> 00:00:32,979
+Comente BITCOIN se você sabia da mensagem escondida.
+
+12
+00:00:32,979 --> 00:00:33,687
+E me segue:
+
+13
+00:00:33,687 --> 00:00:37,014
+mais histórias de tech.

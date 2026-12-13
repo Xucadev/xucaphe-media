@@ -1,0 +1,59 @@
+1
+00:00:00,100 --> 00:00:03,030
+Chris, te pagariam para achar um erro?
+
+2
+00:00:03,030 --> 00:00:04,972
+Esse professor fazia isso.
+
+3
+00:00:05,122 --> 00:00:09,186
+Donald Knuth nasceu em 10 de janeiro de 1938.
+
+4
+00:00:09,336 --> 00:00:12,754
+Ele escreveu um dos livros mais respeitados da computação.
+
+5
+00:00:12,904 --> 00:00:16,657
+Fica até o final, o mais importante vem agora.
+
+6
+00:00:16,807 --> 00:00:21,065
+E criou o TeX, usado para escrever muitos livros científicos.
+
+7
+00:00:21,216 --> 00:00:25,493
+Para quem achar um erro, ele envia 2.56 dólares:
+
+8
+00:00:25,493 --> 00:00:27,358
+um dólar hexadecimal.
+
+9
+00:00:27,508 --> 00:00:29,148
+Quase ninguém desconta os cheques:
+
+10
+00:00:29,148 --> 00:00:30,255
+eles são emoldurados.
+
+11
+00:00:30,405 --> 00:00:31,921
+É a mesma ideia de hoje:
+
+12
+00:00:31,921 --> 00:00:34,556
+agradecer a quem encontra as falhas.
+
+13
+00:00:34,706 --> 00:00:39,058
+Comenta 2.56 se você gostaria de ter um desses cheques.
+
+14
+00:00:39,058 --> 00:00:39,864
+E me segue:
+
+15
+00:00:39,864 --> 00:00:44,051
+para mais mentes que mudaram tudo.

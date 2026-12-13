@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:03,659
+Chris lent his computer and never logged out of Google.
+
+2
+00:00:03,809 --> 00:00:06,869
+Your account might still be open on an old phone or
+
+3
+00:00:06,869 --> 00:00:08,679
+a device you don't recognize.
+
+4
+00:00:08,829 --> 00:00:10,479
+Check it in one minute.
+
+5
+00:00:10,629 --> 00:00:13,692
+Save this now, before you forget.
+
+6
+00:00:13,842 --> 00:00:16,449
+Go to your Google account and tap Security.
+
+7
+00:00:16,599 --> 00:00:20,571
+Scroll to Your devices and tap Manage all.
+
+8
+00:00:20,721 --> 00:00:23,729
+If you see one you don't recognize, tap Sign out.
+
+9
+00:00:23,879 --> 00:00:26,466
+Then, change your password.
+
+10
+00:00:26,616 --> 00:00:30,226
+Comment SESSIONS if you found a weird device.
+
+11
+00:00:30,226 --> 00:00:30,920
+And follow me:
+
+12
+00:00:30,920 --> 00:00:34,704
+tomorrow there's another hack of the day.

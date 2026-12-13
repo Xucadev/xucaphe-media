@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:02,688
+O Chris guarda todas as fotos dele na nuvem.
+
+2
+00:00:02,688 --> 00:00:03,958
+Mas onde é que ela fica?
+
+3
+00:00:04,108 --> 00:00:05,309
+A nuvem não flutua:
+
+4
+00:00:05,309 --> 00:00:08,729
+são computadores enormes, chamados servidores.
+
+5
+00:00:08,879 --> 00:00:12,735
+Estão em prédios cheios de máquinas, em vários países.
+
+6
+00:00:12,885 --> 00:00:16,898
+Se alguém da sua família puder cair nessa, manda esse vídeo.
+
+7
+00:00:17,048 --> 00:00:21,571
+Sua foto é copiada pra um desses servidores, e quase sempre pra mais de um.
+
+8
+00:00:21,721 --> 00:00:25,814
+Assim, se você perder o celular, suas fotos continuam lá.
+
+9
+00:00:25,964 --> 00:00:28,449
+O que precisa ser protegido é a entrada:
+
+10
+00:00:28,449 --> 00:00:30,516
+senha única e verificação em duas etapas.
+
+11
+00:00:30,666 --> 00:00:33,950
+Comente NUVEM se você usa a nuvem sem saber o que é.
+
+12
+00:00:33,950 --> 00:00:34,664
+E me segue:
+
+13
+00:00:34,664 --> 00:00:38,219
+mais tecnologia explicada.

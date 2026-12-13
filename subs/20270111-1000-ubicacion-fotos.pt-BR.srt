@@ -1,0 +1,39 @@
+1
+00:00:00,100 --> 00:00:03,852
+O Chris vende uma cadeira online e manda uma foto de casa.
+
+2
+00:00:04,002 --> 00:00:08,195
+Essa foto pode salvar onde foi tirada, com coordenadas exatas.
+
+3
+00:00:08,345 --> 00:00:13,158
+Algumas redes apagam, mas se mandar como arquivo, vai completa.
+
+4
+00:00:13,308 --> 00:00:16,371
+Salva isso agora, porque na hora você esquece.
+
+5
+00:00:16,521 --> 00:00:20,748
+No iPhone, ao compartilhar, toque em Opções e desligue a Localização.
+
+6
+00:00:20,898 --> 00:00:25,296
+No Android, no Google Fotos, remova a localização ao compartilhar.
+
+7
+00:00:25,446 --> 00:00:29,295
+E para nunca mais salvar, desative no app da câmera.
+
+8
+00:00:29,445 --> 00:00:32,169
+Comente LOCALIZAÇÃO se você não sabia disso.
+
+9
+00:00:32,169 --> 00:00:32,925
+E me segue:
+
+10
+00:00:32,925 --> 00:00:36,889
+amanhã tem outro hack do dia.
