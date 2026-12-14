@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:03,692
+Chris, how long does a virus take to go around the world?
+
+2
+00:00:03,842 --> 00:00:08,851
+On January 25, 2003, Slammer did it in about ten minutes.
+
+3
+00:00:09,001 --> 00:00:12,155
+It exploited a flaw in database software.
+
+4
+00:00:12,305 --> 00:00:15,367
+Save this now so you don't forget.
+
+5
+00:00:15,517 --> 00:00:18,589
+It infected at least seventy-five thousand servers.
+
+6
+00:00:18,739 --> 00:00:21,650
+Networks, ATMs, and even flights went down.
+
+7
+00:00:21,800 --> 00:00:22,351
+The worst part:
+
+8
+00:00:22,351 --> 00:00:25,418
+the patch had existed for six months.
+
+9
+00:00:25,568 --> 00:00:28,002
+Those who updated were saved.
+
+10
+00:00:28,152 --> 00:00:31,129
+Comment 10 if that speed shocks you.
+
+11
+00:00:31,129 --> 00:00:31,873
+And follow me:
+
+12
+00:00:31,873 --> 00:00:35,280
+for more tech stories.

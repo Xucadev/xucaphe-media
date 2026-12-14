@@ -1,0 +1,59 @@
+1
+00:00:00,100 --> 00:00:02,285
+O telefone da mãe do Chris toca.
+
+2
+00:00:02,435 --> 00:00:03,461
+Uma voz séria:
+
+3
+00:00:03,461 --> 00:00:05,243
+"Aqui é a polícia."
+
+4
+00:00:05,393 --> 00:00:07,970
+Diz que há um mandado de prisão em nome dela.
+
+5
+00:00:08,120 --> 00:00:10,432
+Tem o nome e o número do documento dela.
+
+6
+00:00:10,582 --> 00:00:14,829
+Para resolver hoje, precisa pagar uma multa por transferência.
+
+7
+00:00:14,829 --> 00:00:15,849
+E não desligar.
+
+8
+00:00:15,999 --> 00:00:17,649
+O que você faria?
+
+9
+00:00:17,799 --> 00:00:17,962
+A:
+
+10
+00:00:17,962 --> 00:00:21,067
+Pago a multa para não ter problemas.
+
+11
+00:00:21,067 --> 00:00:21,231
+B:
+
+12
+00:00:21,231 --> 00:00:23,933
+Desligo e eu mesmo ligo para a polícia.
+
+13
+00:00:24,083 --> 00:00:26,739
+Comente PAGO ou DESLIGO e diga o que faria.
+
+14
+00:00:26,739 --> 00:00:29,395
+A parte 2 sai hoje às 6 da tarde.
+
+15
+00:00:29,395 --> 00:00:32,958
+Siga para não perder.

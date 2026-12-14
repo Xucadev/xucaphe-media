@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:03,143
+O Chris deu permissão a um app pra postar uma foto.
+
+2
+00:00:03,293 --> 00:00:05,539
+E o app ficou com acesso a todas.
+
+3
+00:00:05,689 --> 00:00:08,498
+Até prints do seu banco ou do seu documento.
+
+4
+00:00:08,648 --> 00:00:11,710
+Salva agora, senão você esquece depois.
+
+5
+00:00:11,860 --> 00:00:12,690
+No Android:
+
+6
+00:00:12,690 --> 00:00:16,026
+Gerenciador de permissões, Fotos e vídeos.
+
+7
+00:00:16,176 --> 00:00:17,002
+No iPhone:
+
+8
+00:00:17,002 --> 00:00:19,649
+Privacidade e Segurança, Fotos.
+
+9
+00:00:19,799 --> 00:00:22,977
+Mude para acesso limitado ou revogue a permissão.
+
+10
+00:00:23,127 --> 00:00:26,570
+Comente FOTOS se algum app tinha todas as suas fotos.
+
+11
+00:00:26,570 --> 00:00:27,258
+E me segue:
+
+12
+00:00:27,258 --> 00:00:31,025
+amanhã tem outro hack do dia.

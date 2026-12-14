@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:03,416
+O Chris perdeu o celular e estava sem internet.
+
+2
+00:00:03,566 --> 00:00:05,853
+Mesmo assim, dá para encontrar.
+
+3
+00:00:06,003 --> 00:00:08,595
+Seu celular emite um sinal por Bluetooth.
+
+4
+00:00:08,745 --> 00:00:12,759
+Se alguém da sua família precisa disso, manda esse vídeo.
+
+5
+00:00:12,909 --> 00:00:16,411
+Celulares de outras pessoas que passam perto a detectam.
+
+6
+00:00:16,561 --> 00:00:18,353
+Eles enviam a localização criptografada:
+
+7
+00:00:18,353 --> 00:00:21,146
+nem eles nem a empresa sabem de quem é.
+
+8
+00:00:21,296 --> 00:00:24,685
+Ative no Buscar, ou no Encontrar Meu Dispositivo:
+
+9
+00:00:24,685 --> 00:00:26,414
+a opção offline.
+
+10
+00:00:26,564 --> 00:00:29,485
+Comente ENCONTRAR se você ativou.
+
+11
+00:00:29,485 --> 00:00:30,215
+E me segue:
+
+12
+00:00:30,215 --> 00:00:33,811
+mais tecnologia explicada.

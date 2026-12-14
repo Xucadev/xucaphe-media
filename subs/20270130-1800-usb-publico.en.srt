@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:02,725
+Chris charges his phone at the airport,
+
+2
+00:00:02,725 --> 00:00:04,879
+at the first USB he finds.
+
+3
+00:00:05,029 --> 00:00:07,593
+A USB port doesn't just supply power:
+
+4
+00:00:07,593 --> 00:00:09,154
+it also transfers data.
+
+5
+00:00:09,304 --> 00:00:13,795
+In theory, a modified one could steal data or install something.
+
+6
+00:00:13,945 --> 00:00:16,917
+Send this to whoever always asks you these things.
+
+7
+00:00:17,067 --> 00:00:20,347
+Real cases are rare, but the risk is there.
+
+8
+00:00:20,497 --> 00:00:24,598
+Bring your charger and plug it into a wall, or use a power bank.
+
+9
+00:00:24,748 --> 00:00:28,806
+And if it asks "Trust this device?", say no.
+
+10
+00:00:28,956 --> 00:00:32,994
+Comment USB if you charge your phone anywhere.
+
+11
+00:00:32,994 --> 00:00:33,756
+And follow me:
+
+12
+00:00:33,756 --> 00:00:37,507
+every week, more explanations.

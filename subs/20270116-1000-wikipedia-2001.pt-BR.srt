@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:02,470
+Chris faz a lição com a Wikipédia.
+
+2
+00:00:02,470 --> 00:00:03,825
+Mas como ela nasceu?
+
+3
+00:00:03,975 --> 00:00:07,107
+Em 15 de janeiro de 2001, a Wikipédia foi lançada.
+
+4
+00:00:07,257 --> 00:00:10,702
+Uma enciclopédia grátis, escrita por voluntários.
+
+5
+00:00:10,852 --> 00:00:14,605
+Fica até o final, o mais importante vem agora.
+
+6
+00:00:14,755 --> 00:00:15,849
+Muitos pensavam:
+
+7
+00:00:15,849 --> 00:00:19,572
+se qualquer um pode editar, qualquer um pode mentir.
+
+8
+00:00:19,722 --> 00:00:22,851
+Deu certo porque todo artigo precisa citar fontes.
+
+9
+00:00:23,001 --> 00:00:25,882
+Essa é a regra contra fake news:
+
+10
+00:00:25,882 --> 00:00:27,325
+qual é a fonte?
+
+11
+00:00:27,475 --> 00:00:30,543
+Comenta WIKIPÉDIA se você usa pra lição.
+
+12
+00:00:30,543 --> 00:00:31,256
+E me segue:
+
+13
+00:00:31,256 --> 00:00:34,596
+mais histórias de tech.

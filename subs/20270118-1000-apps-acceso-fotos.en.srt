@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:03,143
+Chris gave an app permission to upload one photo.
+
+2
+00:00:03,293 --> 00:00:05,539
+And the app kept access to all of them.
+
+3
+00:00:05,689 --> 00:00:08,498
+Even screenshots of your bank or your ID.
+
+4
+00:00:08,648 --> 00:00:11,710
+Save this now, you'll forget it later.
+
+5
+00:00:11,860 --> 00:00:12,690
+On Android:
+
+6
+00:00:12,690 --> 00:00:16,026
+Permission manager, Photos and videos.
+
+7
+00:00:16,176 --> 00:00:17,002
+On iPhone:
+
+8
+00:00:17,002 --> 00:00:19,649
+Privacy & Security, Photos.
+
+9
+00:00:19,799 --> 00:00:22,977
+Switch to limited access, or revoke permission.
+
+10
+00:00:23,127 --> 00:00:26,570
+Comment PHOTOS if an app had access to all of them.
+
+11
+00:00:26,570 --> 00:00:27,258
+And follow me:
+
+12
+00:00:27,258 --> 00:00:31,025
+tomorrow there's another hack of the day.

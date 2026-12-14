@@ -1,0 +1,43 @@
+1
+00:00:00,100 --> 00:00:02,932
+Uma amiga do Chris teve o Instagram hackeado,
+
+2
+00:00:02,932 --> 00:00:04,989
+e só descobriu três dias depois.
+
+3
+00:00:05,139 --> 00:00:07,532
+Sua conta pode te avisar na hora.
+
+4
+00:00:07,682 --> 00:00:10,539
+Vá em Configurações, Central de Contas.
+
+5
+00:00:10,689 --> 00:00:13,752
+Salva agora, senão você esquece.
+
+6
+00:00:13,902 --> 00:00:18,204
+Senha e segurança, e ative os alertas de login.
+
+7
+00:00:18,354 --> 00:00:21,671
+Ali mesmo, encerre as sessões que não reconhecer.
+
+8
+00:00:21,821 --> 00:00:24,227
+E ative a autenticação em duas etapas.
+
+9
+00:00:24,377 --> 00:00:26,919
+Comente ALERTAS quando ativar.
+
+10
+00:00:26,919 --> 00:00:27,646
+E me segue:
+
+11
+00:00:27,646 --> 00:00:31,522
+amanhã tem outro hack do dia.

@@ -1,0 +1,43 @@
+1
+00:00:00,100 --> 00:00:04,348
+Chris, did you know the first PC virus had a phone number?
+
+2
+00:00:04,498 --> 00:00:08,544
+On January 19, 1986, Brain appeared.
+
+3
+00:00:08,694 --> 00:00:11,871
+Two brothers in Lahore, Pakistan wrote it.
+
+4
+00:00:12,021 --> 00:00:15,084
+Save this now so you don't forget.
+
+5
+00:00:15,234 --> 00:00:18,413
+It spread from computer to computer on floppy disks.
+
+6
+00:00:18,563 --> 00:00:22,842
+Inside, they left their names, address, and store phone numbers.
+
+7
+00:00:22,992 --> 00:00:24,698
+Today, viruses don't sign their work.
+
+8
+00:00:24,848 --> 00:00:28,983
+So, be careful with anything from unofficial sources.
+
+9
+00:00:29,133 --> 00:00:33,592
+Comment BRAIN if you knew the first PC virus had an address.
+
+10
+00:00:33,592 --> 00:00:34,268
+And follow me:
+
+11
+00:00:34,268 --> 00:00:37,524
+for more tech stories.

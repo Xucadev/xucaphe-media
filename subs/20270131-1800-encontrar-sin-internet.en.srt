@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:03,416
+Chris lost his phone, and it had no internet.
+
+2
+00:00:03,566 --> 00:00:05,853
+Even so, it can be found.
+
+3
+00:00:06,003 --> 00:00:08,595
+Your phone emits a Bluetooth signal.
+
+4
+00:00:08,745 --> 00:00:12,759
+If someone in your family needs this, send them this video.
+
+5
+00:00:12,909 --> 00:00:16,411
+Other people's phones passing by detect it.
+
+6
+00:00:16,561 --> 00:00:18,353
+They send the encrypted location:
+
+7
+00:00:18,353 --> 00:00:21,146
+neither they nor the company know whose it is.
+
+8
+00:00:21,296 --> 00:00:24,685
+Turn it on in Find My, or Find My Device:
+
+9
+00:00:24,685 --> 00:00:26,414
+the offline option.
+
+10
+00:00:26,564 --> 00:00:29,485
+Comment FIND if you have it turned on.
+
+11
+00:00:29,485 --> 00:00:30,215
+And follow me:
+
+12
+00:00:30,215 --> 00:00:33,811
+more tech explained.

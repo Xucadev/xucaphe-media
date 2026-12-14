@@ -1,0 +1,43 @@
+1
+00:00:00,100 --> 00:00:03,223
+Chris tapped "Sign in with Google" on a hundred apps.
+
+2
+00:00:03,373 --> 00:00:06,129
+Each one can keep access to your account.
+
+3
+00:00:06,279 --> 00:00:08,138
+Depending on what you accepted:
+
+4
+00:00:08,138 --> 00:00:10,894
+email, contacts, or calendar.
+
+5
+00:00:11,044 --> 00:00:13,554
+Save this and try it today.
+
+6
+00:00:13,704 --> 00:00:16,477
+Go to your Google account, Security.
+
+7
+00:00:16,627 --> 00:00:19,083
+Tap your third-party app connections.
+
+8
+00:00:19,233 --> 00:00:21,386
+And remove access to the ones you don't use.
+
+9
+00:00:21,536 --> 00:00:24,991
+Comment REMOVED with how many apps you cleared.
+
+10
+00:00:24,991 --> 00:00:25,696
+And follow me:
+
+11
+00:00:25,696 --> 00:00:29,512
+tomorrow there's another hack of the day.

@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:03,380
+Chris, the web you use every day was given away.
+
+2
+00:00:03,530 --> 00:00:09,112
+In 1989, Tim Berners-Lee was working at CERN, in Switzerland.
+
+3
+00:00:09,262 --> 00:00:12,981
+He proposed a system to link documents between computers.
+
+4
+00:00:13,131 --> 00:00:16,193
+Save this now, so you don't forget later.
+
+5
+00:00:16,343 --> 00:00:19,325
+He created the first website and the first browser.
+
+6
+00:00:19,475 --> 00:00:24,953
+In 1993, CERN released it for anyone to use for free.
+
+7
+00:00:25,103 --> 00:00:27,836
+That's why anyone can build a website.
+
+8
+00:00:27,836 --> 00:00:29,178
+Even a fake one.
+
+9
+00:00:29,328 --> 00:00:31,189
+Always check the address.
+
+10
+00:00:31,339 --> 00:00:34,806
+Comment WEB if you didn't know the web was given away.
+
+11
+00:00:34,806 --> 00:00:35,560
+And follow me:
+
+12
+00:00:35,560 --> 00:00:39,591
+more minds that changed everything.

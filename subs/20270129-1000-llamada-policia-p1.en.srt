@@ -1,0 +1,59 @@
+1
+00:00:00,100 --> 00:00:02,285
+Chris's mom's phone rings.
+
+2
+00:00:02,435 --> 00:00:03,461
+A serious voice:
+
+3
+00:00:03,461 --> 00:00:05,243
+"This is the police."
+
+4
+00:00:05,393 --> 00:00:07,970
+Says there's an arrest warrant in her name.
+
+5
+00:00:08,120 --> 00:00:10,432
+They have her name and ID number.
+
+6
+00:00:10,582 --> 00:00:14,829
+To resolve it today, she must pay a fine by transfer.
+
+7
+00:00:14,829 --> 00:00:15,849
+And don't hang up.
+
+8
+00:00:15,999 --> 00:00:17,649
+What would you do?
+
+9
+00:00:17,799 --> 00:00:17,962
+A:
+
+10
+00:00:17,962 --> 00:00:21,067
+Pay the fine to avoid trouble.
+
+11
+00:00:21,067 --> 00:00:21,231
+B:
+
+12
+00:00:21,231 --> 00:00:23,933
+Hang up and call the police myself.
+
+13
+00:00:24,083 --> 00:00:26,739
+Comment PAY or HANG UP and tell me what you'd do.
+
+14
+00:00:26,739 --> 00:00:29,395
+Part 2 comes out today at 6 PM.
+
+15
+00:00:29,395 --> 00:00:32,958
+Follow me so you don't miss it.

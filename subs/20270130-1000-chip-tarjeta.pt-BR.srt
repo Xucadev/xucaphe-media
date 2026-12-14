@@ -1,0 +1,43 @@
+1
+00:00:00,100 --> 00:00:02,848
+O Chris ainda passa o cartão na tarja.
+
+2
+00:00:02,998 --> 00:00:05,625
+A tarja guarda sempre os mesmos dados.
+
+3
+00:00:05,775 --> 00:00:10,214
+Se alguém copiar com um aparelho escondido, pode clonar seu cartão.
+
+4
+00:00:10,364 --> 00:00:14,117
+Fica até o final, que o mais importante vem agora.
+
+5
+00:00:14,267 --> 00:00:17,197
+O chip gera um código diferente a cada compra.
+
+6
+00:00:17,347 --> 00:00:19,463
+Esse código só funciona uma vez.
+
+7
+00:00:19,463 --> 00:00:20,903
+Copiar não serve de nada.
+
+8
+00:00:21,053 --> 00:00:23,534
+Pague com o chip ou por aproximação.
+
+9
+00:00:23,684 --> 00:00:26,394
+Comente CHIP se você sempre usa o chip.
+
+10
+00:00:26,394 --> 00:00:27,127
+E me segue:
+
+11
+00:00:27,127 --> 00:00:30,728
+mais tecnologia explicada.

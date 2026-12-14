@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:03,692
+Chris, quanto tempo um vírus leva pra dar a volta ao mundo?
+
+2
+00:00:03,842 --> 00:00:08,851
+Em 25 de janeiro de 2003, o Slammer fez isso em uns dez minutos.
+
+3
+00:00:09,001 --> 00:00:12,155
+Ele explorava uma falha num programa de banco de dados.
+
+4
+00:00:12,305 --> 00:00:15,367
+Salva agora pra não esquecer depois.
+
+5
+00:00:15,517 --> 00:00:18,589
+Infectou pelo menos setenta e cinco mil servidores.
+
+6
+00:00:18,739 --> 00:00:21,650
+Redes, caixas eletrônicos e até voos caíram.
+
+7
+00:00:21,800 --> 00:00:22,351
+O pior:
+
+8
+00:00:22,351 --> 00:00:25,418
+a correção já existia seis meses antes.
+
+9
+00:00:25,568 --> 00:00:28,002
+Quem atualizou, se salvou.
+
+10
+00:00:28,152 --> 00:00:31,129
+Comenta 10 se essa velocidade te surpreendeu.
+
+11
+00:00:31,129 --> 00:00:31,873
+E me segue:
+
+12
+00:00:31,873 --> 00:00:35,280
+pra mais histórias de tech.

@@ -1,0 +1,39 @@
+1
+00:00:00,100 --> 00:00:04,253
+Chris, por que as mensagens da internet não ficam em loop?
+
+2
+00:00:04,403 --> 00:00:07,851
+Nos anos 80, muitas redes se conectavam entre si.
+
+3
+00:00:08,001 --> 00:00:11,397
+E as mensagens podiam ficar dando voltas em círculo.
+
+4
+00:00:11,547 --> 00:00:14,609
+Salva agora pra não esquecer depois.
+
+5
+00:00:14,759 --> 00:00:18,393
+Radia Perlman inventou uma forma de achar um único caminho.
+
+6
+00:00:18,543 --> 00:00:21,142
+É chamado de protocolo Spanning Tree.
+
+7
+00:00:21,292 --> 00:00:25,238
+É a base de quase todas as redes de escritórios e universidades.
+
+8
+00:00:25,388 --> 00:00:27,743
+Comente REDES se você não sabia dessa.
+
+9
+00:00:27,743 --> 00:00:28,478
+E me segue:
+
+10
+00:00:28,478 --> 00:00:32,456
+para mais mentes que mudaram tudo.

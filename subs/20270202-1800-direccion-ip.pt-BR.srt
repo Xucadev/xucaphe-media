@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:02,619
+Alguém manda mensagem pro Chris num jogo:
+
+2
+00:00:02,619 --> 00:00:03,693
+"tenho seu IP".
+
+3
+00:00:03,843 --> 00:00:05,550
+O que é um endereço IP?
+
+4
+00:00:05,700 --> 00:00:07,342
+É o número da sua conexão,
+
+5
+00:00:07,342 --> 00:00:10,152
+como o endereço de uma casa para os dados.
+
+6
+00:00:10,302 --> 00:00:13,274
+Manda isso pra quem sempre te pergunta essas coisas.
+
+7
+00:00:13,424 --> 00:00:17,489
+Seu provedor de internet dá ele, e muda de tempos em tempos.
+
+8
+00:00:17,639 --> 00:00:21,048
+Com ele dá pra saber, mais ou menos, sua cidade.
+
+9
+00:00:21,198 --> 00:00:23,121
+Mas não sua casa nem seu nome.
+
+10
+00:00:23,271 --> 00:00:26,006
+"Tenho seu IP" quase sempre é só pra te assustar.
+
+11
+00:00:26,156 --> 00:00:29,617
+Comente IP se alguém já te ameaçou com seu IP.
+
+12
+00:00:29,617 --> 00:00:30,338
+E me segue:
+
+13
+00:00:30,338 --> 00:00:33,910
+mais tecnologia explicada.

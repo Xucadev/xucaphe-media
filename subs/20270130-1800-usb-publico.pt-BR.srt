@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:02,725
+Chris carrega o celular no aeroporto,
+
+2
+00:00:02,725 --> 00:00:04,879
+no primeiro USB que encontra.
+
+3
+00:00:05,029 --> 00:00:07,593
+Uma porta USB não fornece só energia:
+
+4
+00:00:07,593 --> 00:00:09,154
+ela também transfere dados.
+
+5
+00:00:09,304 --> 00:00:13,795
+Em teoria, uma modificada poderia roubar dados ou instalar algo.
+
+6
+00:00:13,945 --> 00:00:16,917
+Mande para quem sempre te pergunta essas coisas.
+
+7
+00:00:17,067 --> 00:00:20,347
+Casos reais são poucos, mas o risco existe.
+
+8
+00:00:20,497 --> 00:00:24,598
+Leve seu carregador e ligue na tomada, ou use uma bateria externa.
+
+9
+00:00:24,748 --> 00:00:28,806
+E se perguntar "confiar neste dispositivo?", diga não.
+
+10
+00:00:28,956 --> 00:00:32,994
+Comente USB se você carrega o celular em qualquer lugar.
+
+11
+00:00:32,994 --> 00:00:33,756
+E me siga:
+
+12
+00:00:33,756 --> 00:00:37,507
+toda semana, mais porquês.

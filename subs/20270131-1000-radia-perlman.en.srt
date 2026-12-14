@@ -1,0 +1,39 @@
+1
+00:00:00,100 --> 00:00:04,253
+Chris, why don't internet messages get stuck in loops?
+
+2
+00:00:04,403 --> 00:00:07,851
+In the 80s, many networks were connecting together.
+
+3
+00:00:08,001 --> 00:00:11,397
+And messages could get stuck going in circles.
+
+4
+00:00:11,547 --> 00:00:14,609
+Save this now before you forget.
+
+5
+00:00:14,759 --> 00:00:18,393
+Radia Perlman invented a way to find a single path.
+
+6
+00:00:18,543 --> 00:00:21,142
+It's called the Spanning Tree Protocol.
+
+7
+00:00:21,292 --> 00:00:25,238
+It's the backbone of almost all office and campus networks.
+
+8
+00:00:25,388 --> 00:00:27,743
+Comment NETWORKS if you didn't know this.
+
+9
+00:00:27,743 --> 00:00:28,478
+And follow me:
+
+10
+00:00:28,478 --> 00:00:32,456
+for more minds that changed everything.

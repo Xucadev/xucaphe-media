@@ -1,0 +1,55 @@
+1
+00:00:00,100 --> 00:00:03,690
+Chris's router is eight years old and has never been updated.
+
+2
+00:00:03,840 --> 00:00:06,816
+The router is your whole home's gateway to the internet.
+
+3
+00:00:06,966 --> 00:00:10,489
+And like your phone, it gets security updates.
+
+4
+00:00:10,639 --> 00:00:13,702
+Save this now, because you'll forget later.
+
+5
+00:00:13,852 --> 00:00:14,189
+One:
+
+6
+00:00:14,189 --> 00:00:15,619
+check the sticker:
+
+7
+00:00:15,619 --> 00:00:17,556
+it shows how to log in.
+
+8
+00:00:17,706 --> 00:00:18,021
+Two:
+
+9
+00:00:18,021 --> 00:00:20,239
+look for firmware update.
+
+10
+00:00:20,389 --> 00:00:20,733
+Three:
+
+11
+00:00:20,733 --> 00:00:24,825
+if it's from your internet provider, ask them to update it.
+
+12
+00:00:24,975 --> 00:00:28,194
+Comment ROUTER if you've never updated it.
+
+13
+00:00:28,194 --> 00:00:28,894
+And follow me:
+
+14
+00:00:28,894 --> 00:00:32,693
+tomorrow there's another hack of the day.

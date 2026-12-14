@@ -1,0 +1,43 @@
+1
+00:00:00,100 --> 00:00:04,348
+Chris, sabia que o primeiro vírus de PC vinha com um número de telefone?
+
+2
+00:00:04,498 --> 00:00:08,544
+Em 19 de janeiro de 1986, surgiu o Brain.
+
+3
+00:00:08,694 --> 00:00:11,871
+Dois irmãos em Lahore, no Paquistão, o criaram.
+
+4
+00:00:12,021 --> 00:00:15,084
+Salva agora pra não esquecer depois.
+
+5
+00:00:15,234 --> 00:00:18,413
+Ele passava de computador pra computador em disquetes.
+
+6
+00:00:18,563 --> 00:00:22,842
+Eles deixaram lá dentro seus nomes, endereço e os telefones da loja.
+
+7
+00:00:22,992 --> 00:00:24,698
+Hoje, os vírus não deixam assinatura.
+
+8
+00:00:24,848 --> 00:00:28,983
+Por isso, desconfie de tudo que venha de fontes não oficiais.
+
+9
+00:00:29,133 --> 00:00:33,592
+Comenta BRAIN se você sabia que o primeiro vírus de PC tinha endereço.
+
+10
+00:00:33,592 --> 00:00:34,268
+E me segue:
+
+11
+00:00:34,268 --> 00:00:37,524
+pra mais histórias de tech.

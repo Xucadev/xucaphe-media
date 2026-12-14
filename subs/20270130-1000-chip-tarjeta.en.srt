@@ -1,0 +1,43 @@
+1
+00:00:00,100 --> 00:00:02,848
+Chris still swipes the card.
+
+2
+00:00:02,998 --> 00:00:05,625
+The stripe always stores the same data.
+
+3
+00:00:05,775 --> 00:00:10,214
+If someone copies it with a hidden device, they can clone your card.
+
+4
+00:00:10,364 --> 00:00:14,117
+Stay till the end, the most important part is coming up.
+
+5
+00:00:14,267 --> 00:00:17,197
+The chip creates a unique code for every purchase.
+
+6
+00:00:17,347 --> 00:00:19,463
+That code only works once.
+
+7
+00:00:19,463 --> 00:00:20,903
+Copying it is useless.
+
+8
+00:00:21,053 --> 00:00:23,534
+Pay with the chip or tap your card.
+
+9
+00:00:23,684 --> 00:00:26,394
+Comment CHIP if you always use the chip.
+
+10
+00:00:26,394 --> 00:00:27,127
+And follow me:
+
+11
+00:00:27,127 --> 00:00:30,728
+more tech explained.

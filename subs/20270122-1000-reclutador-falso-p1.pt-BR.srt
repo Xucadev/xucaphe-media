@@ -1,0 +1,55 @@
+1
+00:00:00,100 --> 00:00:02,607
+Chris está há semanas procurando emprego.
+
+2
+00:00:02,757 --> 00:00:04,508
+Uma recrutadora manda mensagem:
+
+3
+00:00:04,508 --> 00:00:07,207
+viu o perfil dele e tem uma vaga remota.
+
+4
+00:00:07,357 --> 00:00:10,896
+A entrevista é por chat, e ele passa no mesmo dia.
+
+5
+00:00:11,046 --> 00:00:14,244
+Só falta pagar o treinamento e o equipamento.
+
+6
+00:00:14,394 --> 00:00:16,674
+Eles devolvem no primeiro salário.
+
+7
+00:00:16,824 --> 00:00:18,474
+O que você faria?
+
+8
+00:00:18,624 --> 00:00:18,786
+A:
+
+9
+00:00:18,786 --> 00:00:21,784
+pago o curso, o salário vale a pena.
+
+10
+00:00:21,784 --> 00:00:21,946
+B:
+
+11
+00:00:21,946 --> 00:00:25,682
+não pago nada e checo se a empresa existe.
+
+12
+00:00:25,832 --> 00:00:28,509
+Comenta PAGO ou CHECO e me diz o que faria.
+
+13
+00:00:28,509 --> 00:00:31,187
+A parte 2 sai hoje às 6 da tarde.
+
+14
+00:00:31,187 --> 00:00:34,764
+Me segue para não perder.

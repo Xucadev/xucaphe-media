@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:02,470
+Chris does his homework with Wikipedia.
+
+2
+00:00:02,470 --> 00:00:03,825
+But how did it start?
+
+3
+00:00:03,975 --> 00:00:07,107
+On January 15, 2001, Wikipedia launched.
+
+4
+00:00:07,257 --> 00:00:10,702
+A free encyclopedia, written by volunteers.
+
+5
+00:00:10,852 --> 00:00:14,605
+Stay till the end, the most important part is next.
+
+6
+00:00:14,755 --> 00:00:15,849
+Many people thought:
+
+7
+00:00:15,849 --> 00:00:19,572
+if anyone can edit, anyone can lie.
+
+8
+00:00:19,722 --> 00:00:22,851
+It worked because every article must cite sources.
+
+9
+00:00:23,001 --> 00:00:25,882
+That's the rule against fake news:
+
+10
+00:00:25,882 --> 00:00:27,325
+what's the source?
+
+11
+00:00:27,475 --> 00:00:30,543
+Comment WIKIPEDIA if you use it for homework.
+
+12
+00:00:30,543 --> 00:00:31,256
+And follow me:
+
+13
+00:00:31,256 --> 00:00:34,596
+more tech stories.

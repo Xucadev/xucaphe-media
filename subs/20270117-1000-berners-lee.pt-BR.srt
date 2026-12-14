@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:03,380
+Chris, a web que você usa todo dia foi dada de graça.
+
+2
+00:00:03,530 --> 00:00:09,112
+Em 1989, Tim Berners-Lee trabalhava no CERN, na Suíça.
+
+3
+00:00:09,262 --> 00:00:12,981
+Ele propôs um sistema para conectar documentos entre computadores.
+
+4
+00:00:13,131 --> 00:00:16,193
+Salva agora pra não esquecer depois.
+
+5
+00:00:16,343 --> 00:00:19,325
+Ele criou o primeiro site e o primeiro navegador.
+
+6
+00:00:19,475 --> 00:00:24,953
+Em 1993, o CERN a liberou de graça pra qualquer um usar.
+
+7
+00:00:25,103 --> 00:00:27,836
+Por isso qualquer um pode criar um site.
+
+8
+00:00:27,836 --> 00:00:29,178
+Inclusive um falso.
+
+9
+00:00:29,328 --> 00:00:31,189
+Sempre confira o endereço.
+
+10
+00:00:31,339 --> 00:00:34,806
+Comente WEB se não sabia que a web foi dada de graça.
+
+11
+00:00:34,806 --> 00:00:35,560
+E me segue:
+
+12
+00:00:35,560 --> 00:00:39,591
+mais mentes que mudaram tudo.

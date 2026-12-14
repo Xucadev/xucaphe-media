@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:03,205
+Chris, everything on your phone is ones and zeros.
+
+2
+00:00:03,205 --> 00:00:04,531
+Who thought of that?
+
+3
+00:00:04,681 --> 00:00:10,187
+In 1948, Claude Shannon explained how to measure information in bits.
+
+4
+00:00:10,337 --> 00:00:15,080
+Thanks to that idea, we have the internet, texting, and digital music.
+
+5
+00:00:15,230 --> 00:00:19,244
+If someone in your family would fall for this, send them this video.
+
+6
+00:00:19,394 --> 00:00:21,701
+He also worked in cryptography:
+
+7
+00:00:21,701 --> 00:00:23,025
+encrypting messages.
+
+8
+00:00:23,175 --> 00:00:26,251
+And he rode a unicycle down his office hallways.
+
+9
+00:00:26,401 --> 00:00:29,707
+That's why he's called the father of information theory.
+
+10
+00:00:29,857 --> 00:00:33,185
+Comment BIT if you didn't know where the bit came from.
+
+11
+00:00:33,185 --> 00:00:33,893
+And follow me:
+
+12
+00:00:33,893 --> 00:00:37,788
+more minds that changed everything.
