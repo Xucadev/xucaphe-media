@@ -4293,7 +4293,19 @@
     }
    }
   },
-  "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
+  "otras_redes": "Metricool (Instagram, Facebook, TikTok)",
+  "estado": {
+   "youtube": {
+    "intentos": 0,
+    "url": "https://youtube.com/shorts/u3T7xlFo_p8",
+    "publicado": "2026-12-15T15:54:11+00:00",
+    "subs": [
+     "en",
+     "es",
+     "pt-BR"
+    ]
+   }
+  }
  },
  {
   "id": "20261215-1800-pago-contacto",
@@ -4322,7 +4334,19 @@
    }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)",
-  "hora_nota": "YouTube a las 16:00 (mejor hora en Metricool); IG/TikTok a las 18:00"
+  "hora_nota": "YouTube a las 16:00 (mejor hora en Metricool); IG/TikTok a las 18:00",
+  "estado": {
+   "youtube": {
+    "intentos": 0,
+    "url": "https://youtube.com/shorts/214bsazY3Qo",
+    "publicado": "2026-12-15T15:54:16+00:00",
+    "subs": [
+     "en",
+     "es",
+     "pt-BR"
+    ]
+   }
+  }
  },
  {
   "id": "20261216-1000-vota-por-mi",
