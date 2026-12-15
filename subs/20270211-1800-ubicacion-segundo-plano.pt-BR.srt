@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:03,169
+Um app de lanterna sabe onde o Chris está o dia todo.
+
+2
+00:00:03,319 --> 00:00:05,551
+Tem permissão de localização Sempre.
+
+3
+00:00:05,701 --> 00:00:07,351
+Mesmo estando fechado.
+
+4
+00:00:07,501 --> 00:00:10,011
+Salve este vídeo e tente hoje mesmo.
+
+5
+00:00:10,161 --> 00:00:10,960
+No iPhone:
+
+6
+00:00:10,960 --> 00:00:14,083
+Privacidade e Segurança, Serviços de Localização.
+
+7
+00:00:14,233 --> 00:00:15,135
+No Android:
+
+8
+00:00:15,135 --> 00:00:17,600
+Localização, Permissões do app.
+
+9
+00:00:17,750 --> 00:00:20,324
+Mude para Durante o uso do app, ou Nunca.
+
+10
+00:00:20,474 --> 00:00:23,504
+Deixe Sempre só para o app que encontra seu celular.
+
+11
+00:00:23,654 --> 00:00:27,487
+Comente LOCALIZAÇÃO com quantos apps tinham permissão Sempre.
+
+12
+00:00:27,487 --> 00:00:28,197
+E me siga:
+
+13
+00:00:28,197 --> 00:00:32,025
+amanhã tem outro hack do dia.

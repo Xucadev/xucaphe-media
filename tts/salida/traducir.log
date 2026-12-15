@@ -1,54 +1,53 @@
 modelos: ['gemini-flash-latest', 'gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-2.5-flash', 'gemini-omni-1.2-flash', 'gemini-omni-1.1-flash', 'gemini-omni-flash-preview', 'gemini-3-flash-preview', 'gemini-flash-lite-latest', 'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-2.5-flash-lite', 'gemini-3.1-flash-lite-preview']
 traducidas 0
-OK subs 20270114-1000-alertas-inicio-sesion gemini-flash-latest 41s
-OK subs 20270114-1800-modo-incognito gemini-flash-latest 62s
-OK subs 20270115-1000-alquiler-falso-p1 gemini-flash-latest 111s
-OK subs 20270115-1800-alquiler-falso-p2 gemini-flash-latest 153s
-OK subs 20270116-1000-wikipedia-2001 gemini-flash-latest 175s
+OK subs 20270203-1000-reembolso-impuestos gemini-flash-latest 55s
+OK subs 20270203-1800-correo-a-spam gemini-flash-latest 116s
+ERR subs gemini-flash-latest  The read operation timed out
+ERR subs gemini-3.8-flash  The read operation timed out
+ERR subs gemini-3.7-flash 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+OK subs 20270204-1000-facebook-2004 gemini-3.6-flash 265s
 ERR subs gemini-flash-latest 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-OK subs 20270116-1800-apps-acceso-google gemini-3.8-flash 225s
-OK subs 20270117-1000-berners-lee gemini-flash-latest 257s
-OK subs 20270117-1800-correo-te-grabe gemini-flash-latest 285s
-OK subs 20270118-1000-apps-acceso-fotos gemini-flash-latest 315s
-OK subs 20270118-1800-stalkerware gemini-flash-latest 349s
+ERR subs gemini-3.8-flash 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+ERR subs gemini-3.7-flash  The read operation timed out
+OK subs 20270204-1800-quien-ve-mi-perfil gemini-3.6-flash 357s
+ERR subs gemini-flash-latest  The read operation timed out
+ERR subs gemini-3.8-flash 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+ERR subs gemini-3.7-flash 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+OK subs 20270205-1000-piramide-p1 gemini-3.6-flash 442s
 ERR subs gemini-flash-latest 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-OK subs 20270119-1000-virus-brain gemini-3.8-flash 395s
-OK subs 20270119-1800-privacidad-whatsapp gemini-flash-latest 433s
-OK subs 20270120-1000-prueba-gratis gemini-flash-latest 494s
-OK subs 20270120-1800-numeros-parecidos gemini-flash-latest 541s
-OK subs 20270121-1000-recuperacion-cuenta gemini-flash-latest 575s
-OK subs 20270121-1800-como-funciona-antivirus gemini-flash-latest 612s
-OK subs 20270122-1000-reclutador-falso-p1 gemini-flash-latest 651s
-OK subs 20270122-1800-reclutador-falso-p2 gemini-flash-latest 702s
-OK subs 20270123-1000-actualizar-router gemini-flash-latest 743s
-ERR subs gemini-flash-latest 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
-OK subs 20270123-1800-claude-shannon gemini-3.8-flash 780s
-OK subs 20270124-1000-macintosh-1984 gemini-flash-latest 800s
-ERR subs gemini-flash-latest 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
-OK subs 20270124-1800-no-le-digas-a-nadie gemini-3.8-flash 837s
-ERR subs gemini-flash-latest 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
-ERR subs gemini-3.8-flash 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
-OK subs 20270125-1000-sql-slammer gemini-3.7-flash 897s
-OK subs 20270125-1800-silenciar-desconocidos gemini-3.8-flash 911s
-OK subs 20270126-1000-bloquear-chats gemini-3.8-flash 925s
-OK subs 20270126-1800-que-es-filtracion gemini-3.8-flash 940s
-ERR subs gemini-3.8-flash 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
-ERR subs gemini-3.7-flash 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
-OK subs 20270127-1000-tarjetas-guardadas gemini-3.6-flash 997s
-ERR subs gemini-3.8-flash 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
-ERR subs gemini-3.7-flash 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
-OK subs 20270127-1800-reiniciar-telefono gemini-3.6-flash 1055s
-OK subs 20270128-1000-dia-proteccion-datos gemini-3.6-flash 1067s
-OK subs 20270128-1800-revisar-suscripciones gemini-3.6-flash 1078s
-OK subs 20270129-1000-llamada-policia-p1 gemini-3.6-flash 1092s
-OK subs 20270129-1800-llamada-policia-p2 gemini-3.6-flash 1105s
-OK subs 20270130-1000-chip-tarjeta gemini-3.6-flash 1117s
-OK subs 20270130-1800-usb-publico gemini-3.6-flash 1127s
-OK subs 20270131-1000-radia-perlman gemini-3.6-flash 1139s
-OK subs 20270131-1800-encontrar-sin-internet gemini-3.6-flash 1150s
-OK subs 20270201-1000-bluetooth-emparejados gemini-3.6-flash 1159s
-OK subs 20270201-1800-soporte-banco-redes gemini-3.6-flash 1169s
-OK subs 20270202-1000-pin-app-banco gemini-3.6-flash 1181s
-OK subs 20270202-1800-direccion-ip gemini-3.6-flash 1191s
+ERR subs gemini-3.8-flash  The read operation timed out
+ERR subs gemini-3.7-flash 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+OK subs 20270205-1800-piramide-p2 gemini-3.6-flash 535s
+ERR subs gemini-flash-latest 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+ERR subs gemini-3.8-flash 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+ERR subs gemini-3.7-flash  The read operation timed out
+OK subs 20270206-1000-app-oficial gemini-3.6-flash 623s
+ERR subs gemini-flash-latest  The read operation timed out
+ERR subs gemini-3.8-flash  The read operation timed out
+ERR subs gemini-3.7-flash 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+OK subs 20270206-1800-keylogger gemini-3.6-flash 775s
+ERR subs gemini-flash-latest 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+ERR subs gemini-3.8-flash 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
+ERR subs gemini-3.7-flash  The read operation timed out
+OK subs 20270207-1000-mafiaboy-2000 gemini-3.6-flash 877s
+ERR subs gemini-flash-latest 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+ERR subs gemini-3.8-flash 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
+ERR subs gemini-3.7-flash 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
+OK subs 20270207-1800-apps-conectadas-instagram gemini-3.6-flash 938s
+ERR subs gemini-flash-latest  The read operation timed out
+ERR subs gemini-3.7-flash 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
+OK subs 20270208-1000-factura-falsa gemini-3.6-flash 1035s
+ERR subs gemini-flash-latest 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
+OK subs 20270208-1800-katherine-johnson gemini-3.6-flash 1071s
+ERR subs gemini-flash-latest 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+OK subs 20270209-1000-dia-internet-seguro gemini-3.6-flash 1108s
+ERR subs gemini-flash-latest 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
+OK subs 20270209-1800-pase-abordar gemini-3.6-flash 1142s
+OK subs 20270210-1000-deep-blue-1996 gemini-3.6-flash 1154s
+OK subs 20270210-1800-tienda-san-valentin gemini-3.6-flash 1164s
+OK subs 20270211-1000-anna-kournikova-2001 gemini-3.6-flash 1175s
+OK subs 20270211-1800-ubicacion-segundo-plano gemini-3.6-flash 1184s
+OK subs 20270212-1000-amor-a-distancia-p1 gemini-3.6-flash 1194s
+OK subs 20270212-1800-amor-a-distancia-p2 gemini-3.6-flash 1204s
 subtítulos: sigo mañana
-subtítulos traducidos 40
+subtítulos traducidos 20

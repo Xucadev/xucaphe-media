@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:03,249
+Chris sent a quote, but his client never saw it.
+
+2
+00:00:03,399 --> 00:00:05,244
+It was in the spam folder.
+
+3
+00:00:05,394 --> 00:00:08,653
+Email systems check who sent the message and from where.
+
+4
+00:00:08,803 --> 00:00:12,816
+If someone in your family would fall for this, send them this video.
+
+5
+00:00:12,966 --> 00:00:15,064
+If it looks like a scam:
+
+6
+00:00:15,064 --> 00:00:17,977
+all caps, 'free', weird links.
+
+7
+00:00:18,127 --> 00:00:20,903
+And if other people already flagged it as spam.
+
+8
+00:00:21,053 --> 00:00:26,110
+If you have a business, get SPF, DKIM, and DMARC set up.
+
+9
+00:00:26,260 --> 00:00:29,057
+They are the digital signatures proving the email is yours.
+
+10
+00:00:29,207 --> 00:00:33,059
+Comment SPAM if this has happened to an important email of yours.
+
+11
+00:00:33,059 --> 00:00:33,773
+And follow me:
+
+12
+00:00:33,773 --> 00:00:37,398
+every week, more 'whys'.

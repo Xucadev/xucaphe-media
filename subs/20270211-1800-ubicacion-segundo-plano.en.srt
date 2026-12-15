@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:03,169
+A flashlight app knows where Chris is all day.
+
+2
+00:00:03,319 --> 00:00:05,551
+It has location access set to Always.
+
+3
+00:00:05,701 --> 00:00:07,351
+Even when it's closed.
+
+4
+00:00:07,501 --> 00:00:10,011
+Save this and try it today.
+
+5
+00:00:10,161 --> 00:00:10,960
+On iPhone:
+
+6
+00:00:10,960 --> 00:00:14,083
+Privacy & Security, Location Services.
+
+7
+00:00:14,233 --> 00:00:15,135
+On Android:
+
+8
+00:00:15,135 --> 00:00:17,600
+Location, App permissions.
+
+9
+00:00:17,750 --> 00:00:20,324
+Change to While Using the App, or Never.
+
+10
+00:00:20,474 --> 00:00:23,504
+Leave Always only for the app that finds your phone.
+
+11
+00:00:23,654 --> 00:00:27,487
+Comment LOCATION with how many apps had Always access.
+
+12
+00:00:27,487 --> 00:00:28,197
+And follow me:
+
+13
+00:00:28,197 --> 00:00:32,025
+tomorrow there's another hack of the day.

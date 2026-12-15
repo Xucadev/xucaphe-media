@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:00,467
+Chris,
+
+2
+00:00:00,467 --> 00:00:04,675
+when did a machine first beat the chess champion?
+
+3
+00:00:04,825 --> 00:00:08,026
+On February 10, 1996.
+
+4
+00:00:08,176 --> 00:00:10,439
+The computer was called Deep Blue.
+
+5
+00:00:10,589 --> 00:00:14,342
+Stay until the end, the most important part is coming up.
+
+6
+00:00:14,492 --> 00:00:18,344
+It won a game against Garry Kasparov, the world champion.
+
+7
+00:00:18,494 --> 00:00:20,898
+Kasparov won that match,
+
+8
+00:00:20,898 --> 00:00:24,932
+but in the 1997 rematch, the machine won.
+
+9
+00:00:25,082 --> 00:00:29,352
+Today, the chess app on your phone plays better than a champion.
+
+10
+00:00:29,502 --> 00:00:32,130
+Comment CHESS if you play chess.
+
+11
+00:00:32,130 --> 00:00:32,903
+And follow me:
+
+12
+00:00:32,903 --> 00:00:36,373
+more tech stories.

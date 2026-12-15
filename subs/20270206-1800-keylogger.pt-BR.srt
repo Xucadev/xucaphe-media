@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:03,640
+Chris acessou o banco do computador de uma lan house.
+
+2
+00:00:03,790 --> 00:00:06,119
+Aquele computador tinha um keylogger.
+
+3
+00:00:06,269 --> 00:00:09,049
+É um programa que salva tudo o que você digita.
+
+4
+00:00:09,199 --> 00:00:12,171
+Mande para quem sempre te pergunta essas coisas.
+
+5
+00:00:12,321 --> 00:00:15,495
+Senhas, mensagens, números de cartão.
+
+6
+00:00:15,645 --> 00:00:19,118
+Ele vem escondido em programas piratas ou anexos.
+
+7
+00:00:19,268 --> 00:00:22,244
+Não acesse seu banco em computadores de terceiros.
+
+8
+00:00:22,394 --> 00:00:24,868
+E ative a verificação em duas etapas:
+
+9
+00:00:24,868 --> 00:00:26,991
+assim uma senha roubada não basta.
+
+10
+00:00:27,141 --> 00:00:30,408
+Comente TECLAS se você usa computadores públicos.
+
+11
+00:00:30,408 --> 00:00:31,135
+E me siga:
+
+12
+00:00:31,135 --> 00:00:34,720
+para mais tecnologia explicada.

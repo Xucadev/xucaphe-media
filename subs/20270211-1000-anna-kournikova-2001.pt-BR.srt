@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:03,317
+Chris, você abriria uma foto enviada por um amigo?
+
+2
+00:00:03,467 --> 00:00:06,798
+Em fevereiro de 2001, milhões fizeram isso.
+
+3
+00:00:06,948 --> 00:00:09,998
+O e-mail prometia a foto de uma tenista famosa.
+
+4
+00:00:10,148 --> 00:00:13,211
+Salve agora, porque na hora você esquece.
+
+5
+00:00:13,361 --> 00:00:16,877
+O arquivo parecia uma imagem, mas era um programa.
+
+6
+00:00:17,027 --> 00:00:20,569
+Ao abrir, ele se reenviava sozinho para todos os contatos.
+
+7
+00:00:20,719 --> 00:00:22,848
+Em poucas horas, lotou milhões de caixas de entrada.
+
+8
+00:00:22,998 --> 00:00:24,570
+Hoje o truque é o mesmo:
+
+9
+00:00:24,570 --> 00:00:27,026
+se não estava esperando, não abra.
+
+10
+00:00:27,176 --> 00:00:31,334
+Comente FOTO se você já abriu um anexo por curiosidade.
+
+11
+00:00:31,334 --> 00:00:32,016
+E me siga:
+
+12
+00:00:32,016 --> 00:00:35,286
+para mais histórias de tech.

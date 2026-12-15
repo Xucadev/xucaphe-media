@@ -1,0 +1,43 @@
+1
+00:00:00,100 --> 00:00:03,659
+Chris, did you know a 15-year-old took down Yahoo?
+
+2
+00:00:03,809 --> 00:00:06,283
+It was on February 7, 2000.
+
+3
+00:00:06,433 --> 00:00:09,086
+The site was down for hours.
+
+4
+00:00:09,236 --> 00:00:12,299
+Save this now before you forget later.
+
+5
+00:00:12,449 --> 00:00:17,053
+He used infected computers to flood it with traffic.
+
+6
+00:00:17,203 --> 00:00:19,779
+It's called a denial-of-service attack.
+
+7
+00:00:19,929 --> 00:00:22,239
+He got caught because he bragged in forums.
+
+8
+00:00:22,389 --> 00:00:26,597
+And many of those computers belonged to regular people, unaware.
+
+9
+00:00:26,747 --> 00:00:30,102
+Comment MAFIABOY if you didn't know this story.
+
+10
+00:00:30,102 --> 00:00:30,831
+And follow me:
+
+11
+00:00:30,831 --> 00:00:34,206
+for more tech stories.

@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:03,482
+Chris, what would you do if your life depended on a calculation?
+
+2
+00:00:03,632 --> 00:00:04,240
+In 1962,
+
+3
+00:00:04,240 --> 00:00:09,504
+John Glenn was going to be the first American to orbit Earth.
+
+4
+00:00:09,654 --> 00:00:14,003
+The math was done by an electronic computer, something brand new.
+
+5
+00:00:14,153 --> 00:00:17,126
+Send this to whoever always asks you these things.
+
+6
+00:00:17,276 --> 00:00:20,307
+But Glenn asked a person to check them by hand.
+
+7
+00:00:20,457 --> 00:00:24,286
+That person was Katherine Johnson, a NASA mathematician.
+
+8
+00:00:24,436 --> 00:00:27,335
+She also did calculations for the Moon missions.
+
+9
+00:00:27,485 --> 00:00:30,658
+She died in 2020, at one hundred and one years old.
+
+10
+00:00:30,808 --> 00:00:33,877
+Comment CALCULATIONS if you didn't know her story.
+
+11
+00:00:33,877 --> 00:00:34,575
+And follow me:
+
+12
+00:00:34,575 --> 00:00:38,437
+more minds that changed everything.

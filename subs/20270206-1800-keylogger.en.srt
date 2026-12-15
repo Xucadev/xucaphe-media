@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:03,640
+Chris logged into his bank from a cybercafe computer.
+
+2
+00:00:03,790 --> 00:00:06,119
+That computer had a keylogger.
+
+3
+00:00:06,269 --> 00:00:09,049
+It's a program that saves everything you type.
+
+4
+00:00:09,199 --> 00:00:12,171
+Send this to whoever always asks you these things.
+
+5
+00:00:12,321 --> 00:00:15,495
+Passwords, messages, card numbers.
+
+6
+00:00:15,645 --> 00:00:19,118
+It comes hidden in pirated software or attachments.
+
+7
+00:00:19,268 --> 00:00:22,244
+Don't access your bank on other people's computers.
+
+8
+00:00:22,394 --> 00:00:24,868
+And enable two-step verification:
+
+9
+00:00:24,868 --> 00:00:26,991
+so a stolen password isn't enough.
+
+10
+00:00:27,141 --> 00:00:30,408
+Comment KEYS if you use public computers.
+
+11
+00:00:30,408 --> 00:00:31,135
+And follow me:
+
+12
+00:00:31,135 --> 00:00:34,720
+for more tech explained.

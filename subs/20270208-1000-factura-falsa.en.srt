@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:02,472
+Chris gets an email at the office:
+
+2
+00:00:02,472 --> 00:00:03,766
+pending invoice.
+
+3
+00:00:03,916 --> 00:00:05,606
+It has an attachment.
+
+4
+00:00:05,756 --> 00:00:08,516
+When opened, it asks to enable content.
+
+5
+00:00:08,666 --> 00:00:12,680
+If anyone in your family would fall for this, send them this video.
+
+6
+00:00:12,830 --> 00:00:15,554
+And right there, a program that steals passwords installs.
+
+7
+00:00:15,704 --> 00:00:16,191
+Or worse:
+
+8
+00:00:16,191 --> 00:00:18,656
+one that hijacks your computer.
+
+9
+00:00:18,806 --> 00:00:21,827
+If you weren't expecting that invoice, don't open it.
+
+10
+00:00:21,977 --> 00:00:24,427
+Confirm with the vendor through another channel.
+
+11
+00:00:24,577 --> 00:00:28,255
+Comment INVOICE if you got one you didn't recognize.
+
+12
+00:00:28,255 --> 00:00:28,990
+And follow me:
+
+13
+00:00:28,990 --> 00:00:32,893
+soon, another scam exposed.

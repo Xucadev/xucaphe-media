@@ -1,0 +1,43 @@
+1
+00:00:00,100 --> 00:00:03,659
+Chris, você sabia que um garoto de 15 anos derrubou o Yahoo?
+
+2
+00:00:03,809 --> 00:00:06,283
+Foi em 7 de fevereiro de 2000.
+
+3
+00:00:06,433 --> 00:00:09,086
+O site ficou fora do ar por horas.
+
+4
+00:00:09,236 --> 00:00:12,299
+Salva agora, porque depois você esquece.
+
+5
+00:00:12,449 --> 00:00:17,053
+Ele usou computadores infectados para inundá-lo de tráfego.
+
+6
+00:00:17,203 --> 00:00:19,779
+É o chamado ataque de negação de serviço.
+
+7
+00:00:19,929 --> 00:00:22,239
+Ele foi pego porque se gabou em fóruns.
+
+8
+00:00:22,389 --> 00:00:26,597
+E muitos desses computadores eram de pessoas comuns, sem elas saberem.
+
+9
+00:00:26,747 --> 00:00:30,102
+Comente MAFIABOY se você não conhecia essa história.
+
+10
+00:00:30,102 --> 00:00:30,831
+E me siga:
+
+11
+00:00:30,831 --> 00:00:34,206
+para mais histórias de tech.
