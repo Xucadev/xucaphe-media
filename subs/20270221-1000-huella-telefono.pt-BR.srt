@@ -1,0 +1,43 @@
+1
+00:00:00,100 --> 00:00:03,724
+Chris se pergunta se o celular guarda uma foto da sua digital.
+
+2
+00:00:03,874 --> 00:00:05,524
+Não exatamente.
+
+3
+00:00:05,674 --> 00:00:08,554
+O sensor lê os pontos e as linhas do seu dedo.
+
+4
+00:00:08,704 --> 00:00:11,766
+Salva agora, antes que você esqueça.
+
+5
+00:00:11,916 --> 00:00:14,591
+E os converte em um modelo matemático.
+
+6
+00:00:14,741 --> 00:00:18,043
+Fica salva criptografada, numa parte especial do chip.
+
+7
+00:00:18,193 --> 00:00:21,506
+Não sai do celular, nem vai para a internet.
+
+8
+00:00:21,656 --> 00:00:24,707
+Mas para o banco, combine com uma senha.
+
+9
+00:00:24,857 --> 00:00:27,319
+Comente DIGITAL se você usa a digital.
+
+10
+00:00:27,319 --> 00:00:28,065
+E me siga:
+
+11
+00:00:28,065 --> 00:00:31,700
+mais tecnologia explicada.

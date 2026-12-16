@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:03,476
+Chris, when did the GPS you use for maps start?
+
+2
+00:00:03,626 --> 00:00:08,799
+On February 22, 1978, the first satellite launched.
+
+3
+00:00:08,949 --> 00:00:10,666
+It was a military project.
+
+4
+00:00:10,816 --> 00:00:14,570
+Stay until the end, the most important part is next.
+
+5
+00:00:14,720 --> 00:00:17,050
+Years later, it opened for civilian use.
+
+6
+00:00:17,200 --> 00:00:19,413
+GPS only receives signals.
+
+7
+00:00:19,413 --> 00:00:21,387
+It doesn't send your location.
+
+8
+00:00:21,537 --> 00:00:24,090
+The apps you give permission to send it.
+
+9
+00:00:24,240 --> 00:00:25,890
+Check which ones they are.
+
+10
+00:00:26,040 --> 00:00:29,219
+Comment GPS if you use GPS every day.
+
+11
+00:00:29,219 --> 00:00:30,034
+And follow me:
+
+12
+00:00:30,034 --> 00:00:33,598
+more tech stories.

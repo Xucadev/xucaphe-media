@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:02,647
+Oferecem um trabalho fácil pro Chris:
+
+2
+00:00:02,647 --> 00:00:04,302
+comprador misterioso.
+
+3
+00:00:04,452 --> 00:00:07,007
+Mandam um cheque de quarenta mil pesos pra ele.
+
+4
+00:00:07,157 --> 00:00:11,591
+Ele fica com cinco mil e transfere o resto pra avaliar um envio.
+
+5
+00:00:11,741 --> 00:00:14,491
+O banco já mostra o dinheiro na conta.
+
+6
+00:00:14,641 --> 00:00:16,291
+O que você faria?
+
+7
+00:00:16,441 --> 00:00:16,621
+A:
+
+8
+00:00:16,621 --> 00:00:20,480
+transfiro, o dinheiro já está na minha conta.
+
+9
+00:00:20,480 --> 00:00:20,660
+B:
+
+10
+00:00:20,660 --> 00:00:22,535
+não transfiro nada.
+
+11
+00:00:22,685 --> 00:00:25,420
+Comente DEPÓSITO ou NÃO e me diga o que faria.
+
+12
+00:00:25,420 --> 00:00:28,155
+A parte 2 sai hoje às 6 da tarde.
+
+13
+00:00:28,155 --> 00:00:31,771
+Me segue pra não perder.

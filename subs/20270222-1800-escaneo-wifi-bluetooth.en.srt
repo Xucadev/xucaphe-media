@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:01,593
+Chris turned off Wi-Fi…
+
+2
+00:00:01,593 --> 00:00:04,464
+but his phone is still looking for networks.
+
+3
+00:00:04,614 --> 00:00:07,610
+Many Androids always scan for Wi-Fi and Bluetooth.
+
+4
+00:00:07,760 --> 00:00:09,418
+To improve location accuracy.
+
+5
+00:00:09,568 --> 00:00:12,079
+Save this and try it today.
+
+6
+00:00:12,229 --> 00:00:14,469
+Go to Settings, Location.
+
+7
+00:00:14,619 --> 00:00:16,491
+Tap Location Services.
+
+8
+00:00:16,641 --> 00:00:19,146
+And turn off Wi-Fi and Bluetooth scanning.
+
+9
+00:00:19,296 --> 00:00:22,325
+You save battery and your phone stops broadcasting itself.
+
+10
+00:00:22,475 --> 00:00:25,246
+Comment SCAN if yours was on.
+
+11
+00:00:25,246 --> 00:00:25,975
+And follow me:
+
+12
+00:00:25,975 --> 00:00:29,860
+tomorrow there's another hack of the day.

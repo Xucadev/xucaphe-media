@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:02,085
+A rede do Chris se chama:
+
+2
+00:00:02,085 --> 00:00:03,922
+Família do Chris, 3B.
+
+3
+00:00:04,072 --> 00:00:06,784
+Qualquer um perto sabe quem mora ali e onde.
+
+4
+00:00:06,934 --> 00:00:09,734
+E o nome de fábrica diz qual roteador você tem.
+
+5
+00:00:09,884 --> 00:00:12,947
+Salva agora, antes que você se esqueça.
+
+6
+00:00:13,097 --> 00:00:15,073
+Isso ajuda a achar falhas nele.
+
+7
+00:00:15,223 --> 00:00:18,412
+Entre nas configurações do roteador e mude o nome.
+
+8
+00:00:18,562 --> 00:00:21,070
+Um que não diga quem você é nem onde mora.
+
+9
+00:00:21,220 --> 00:00:22,077
+E aproveita:
+
+10
+00:00:22,077 --> 00:00:24,174
+mude a senha de fábrica.
+
+11
+00:00:24,324 --> 00:00:27,308
+Comente NOME quando mudar o nome.
+
+12
+00:00:27,308 --> 00:00:28,002
+E me segue:
+
+13
+00:00:28,002 --> 00:00:31,784
+amanhã tem outro hack do dia.

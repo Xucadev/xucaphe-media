@@ -1,0 +1,43 @@
+1
+00:00:00,100 --> 00:00:03,724
+Chris wonders if his phone saves a photo of his fingerprint.
+
+2
+00:00:03,874 --> 00:00:05,524
+Not exactly.
+
+3
+00:00:05,674 --> 00:00:08,554
+The sensor reads the points and lines of your finger.
+
+4
+00:00:08,704 --> 00:00:11,766
+Save this now, before you forget.
+
+5
+00:00:11,916 --> 00:00:14,591
+And converts them into a mathematical template.
+
+6
+00:00:14,741 --> 00:00:18,043
+It's stored encrypted, in a special part of the chip.
+
+7
+00:00:18,193 --> 00:00:21,506
+It doesn't leave your phone, nor is it sent to the internet.
+
+8
+00:00:21,656 --> 00:00:24,707
+But for banking, combine it with a passcode.
+
+9
+00:00:24,857 --> 00:00:27,319
+Comment FINGERPRINT if you use your fingerprint.
+
+10
+00:00:27,319 --> 00:00:28,065
+And follow me:
+
+11
+00:00:28,065 --> 00:00:31,700
+more tech explained.

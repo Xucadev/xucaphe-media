@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:03,476
+Chris, quando começou o GPS que você usa no mapa?
+
+2
+00:00:03,626 --> 00:00:08,799
+Em 22 de fevereiro de 1978, subiu o primeiro satélite.
+
+3
+00:00:08,949 --> 00:00:10,666
+Era um projeto militar.
+
+4
+00:00:10,816 --> 00:00:14,570
+Fica até o final, o mais importante vem agora.
+
+5
+00:00:14,720 --> 00:00:17,050
+Anos depois, foi liberado para uso civil.
+
+6
+00:00:17,200 --> 00:00:19,413
+O GPS só recebe sinais.
+
+7
+00:00:19,413 --> 00:00:21,387
+Ele não envia sua localização.
+
+8
+00:00:21,537 --> 00:00:24,090
+Quem envia são os apps que você autoriza.
+
+9
+00:00:24,240 --> 00:00:25,890
+Confere quais são.
+
+10
+00:00:26,040 --> 00:00:29,219
+Comente GPS se você usa GPS todo dia.
+
+11
+00:00:29,219 --> 00:00:30,034
+E me segue:
+
+12
+00:00:30,034 --> 00:00:33,598
+mais histórias de tech.

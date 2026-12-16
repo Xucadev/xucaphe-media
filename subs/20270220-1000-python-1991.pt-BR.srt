@@ -1,0 +1,43 @@
+1
+00:00:00,100 --> 00:00:03,150
+Chris, você sabe por que o Python se chama Python?
+
+2
+00:00:03,300 --> 00:00:07,739
+A primeira versão saiu em 20 de fevereiro de 1991.
+
+3
+00:00:07,889 --> 00:00:10,999
+Foi lançada pelo programador holandês Guido van Rossum.
+
+4
+00:00:11,149 --> 00:00:14,902
+Fica até o final, que o mais importante vem agora.
+
+5
+00:00:15,052 --> 00:00:17,359
+E o nome não vem da cobra.
+
+6
+00:00:17,509 --> 00:00:20,712
+Vem de um programa de comédia britânico que ele gostava.
+
+7
+00:00:20,862 --> 00:00:24,517
+Hoje, grande parte da inteligência artificial é feita com Python.
+
+8
+00:00:24,667 --> 00:00:27,411
+E é um dos mais fáceis para começar a programar.
+
+9
+00:00:27,561 --> 00:00:30,859
+Comente PYTHON se você está aprendendo a programar.
+
+10
+00:00:30,859 --> 00:00:31,546
+E me segue:
+
+11
+00:00:31,546 --> 00:00:34,827
+para mais histórias de tech.

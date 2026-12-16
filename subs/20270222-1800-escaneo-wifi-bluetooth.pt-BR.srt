@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:01,593
+O Chris desligou o Wi-Fi…
+
+2
+00:00:01,593 --> 00:00:04,464
+mas o celular continua buscando redes.
+
+3
+00:00:04,614 --> 00:00:07,610
+Muitos Androids buscam Wi-Fi e Bluetooth direto.
+
+4
+00:00:07,760 --> 00:00:09,418
+Para melhorar a localização.
+
+5
+00:00:09,568 --> 00:00:12,079
+Salva e testa hoje mesmo.
+
+6
+00:00:12,229 --> 00:00:14,469
+Vai em Configurações, Localização.
+
+7
+00:00:14,619 --> 00:00:16,491
+Toca em Serviços de localização.
+
+8
+00:00:16,641 --> 00:00:19,146
+E desativa a busca por Wi-Fi e Bluetooth.
+
+9
+00:00:19,296 --> 00:00:22,325
+Economiza bateria e seu celular para de se expor.
+
+10
+00:00:22,475 --> 00:00:25,246
+Comenta SCAN se o seu tava ativado.
+
+11
+00:00:25,246 --> 00:00:25,975
+E me segue:
+
+12
+00:00:25,975 --> 00:00:29,860
+amanhã tem outro hack do dia.

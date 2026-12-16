@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:02,647
+Chris is offered an easy job:
+
+2
+00:00:02,647 --> 00:00:04,302
+mystery shopper.
+
+3
+00:00:04,452 --> 00:00:07,007
+They send him a check for forty thousand pesos.
+
+4
+00:00:07,157 --> 00:00:11,591
+He keeps five thousand and transfers the rest to evaluate a shipment.
+
+5
+00:00:11,741 --> 00:00:14,491
+The bank already shows the money in his account.
+
+6
+00:00:14,641 --> 00:00:16,291
+What would you do?
+
+7
+00:00:16,441 --> 00:00:16,621
+A:
+
+8
+00:00:16,621 --> 00:00:20,480
+I transfer, the money is already in my account.
+
+9
+00:00:20,480 --> 00:00:20,660
+B:
+
+10
+00:00:20,660 --> 00:00:22,535
+I don't transfer anything.
+
+11
+00:00:22,685 --> 00:00:25,420
+Comment DEPOSIT or NO and tell me what you'd do.
+
+12
+00:00:25,420 --> 00:00:28,155
+Part 2 drops today at 6 PM.
+
+13
+00:00:28,155 --> 00:00:31,771
+Follow me so you don't miss it.

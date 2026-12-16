@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:02,085
+Chris's network is called:
+
+2
+00:00:02,085 --> 00:00:03,922
+Chris Family, 3B.
+
+3
+00:00:04,072 --> 00:00:06,784
+Anyone nearby knows who lives there and where.
+
+4
+00:00:06,934 --> 00:00:09,734
+And the default name reveals your router model.
+
+5
+00:00:09,884 --> 00:00:12,947
+Save this now, so you don't forget later.
+
+6
+00:00:13,097 --> 00:00:15,073
+That makes it easy to find vulnerabilities.
+
+7
+00:00:15,223 --> 00:00:18,412
+Go to your router settings and change the name.
+
+8
+00:00:18,562 --> 00:00:21,070
+Choose one that doesn't say who or where you are.
+
+9
+00:00:21,220 --> 00:00:22,077
+And while you're at it:
+
+10
+00:00:22,077 --> 00:00:24,174
+change the default password.
+
+11
+00:00:24,324 --> 00:00:27,308
+Comment NAME when you change it.
+
+12
+00:00:27,308 --> 00:00:28,002
+And follow me:
+
+13
+00:00:28,002 --> 00:00:31,784
+tomorrow there's another hack of the day.
