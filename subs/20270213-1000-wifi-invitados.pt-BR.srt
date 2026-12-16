@@ -1,0 +1,55 @@
+1
+00:00:00,100 --> 00:00:03,004
+Todo mundo que visita o Chris se conecta no Wi-Fi dele.
+
+2
+00:00:03,154 --> 00:00:06,353
+E fica na mesma rede das câmeras e do computador dele.
+
+3
+00:00:06,503 --> 00:00:07,380
+A solução:
+
+4
+00:00:07,380 --> 00:00:09,084
+uma rede de convidados.
+
+5
+00:00:09,234 --> 00:00:12,296
+Salva agora, antes que você esqueça.
+
+6
+00:00:12,446 --> 00:00:14,749
+Entra nas configurações do seu roteador.
+
+7
+00:00:14,749 --> 00:00:16,919
+O endereço tá na etiqueta.
+
+8
+00:00:17,069 --> 00:00:19,461
+Procura por Rede de convidados, ou Guest.
+
+9
+00:00:19,611 --> 00:00:20,857
+Coloca outra senha:
+
+10
+00:00:20,857 --> 00:00:24,181
+dá internet, mas não deixa ver seus aparelhos.
+
+11
+00:00:24,331 --> 00:00:27,957
+Se não encontrar, pede pro seu provedor de internet.
+
+12
+00:00:28,107 --> 00:00:30,545
+Comenta CONVIDADOS quando criar.
+
+13
+00:00:30,545 --> 00:00:31,261
+E me segue:
+
+14
+00:00:31,261 --> 00:00:35,110
+amanhã tem outro hack do dia.

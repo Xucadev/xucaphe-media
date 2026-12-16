@@ -1,0 +1,43 @@
+1
+00:00:00,100 --> 00:00:04,142
+Chris, imagina um computador do tamanho de uma sala inteira.
+
+2
+00:00:04,292 --> 00:00:09,666
+Ele se chamava ENIAC e foi apresentado em 15 de fevereiro de 1946.
+
+3
+00:00:09,816 --> 00:00:11,860
+Tinha milhares de válvulas a vácuo.
+
+4
+00:00:12,010 --> 00:00:15,073
+Salve agora, senão você esquece depois.
+
+5
+00:00:15,223 --> 00:00:18,205
+E era programado conectando cabos, à mão.
+
+6
+00:00:18,355 --> 00:00:20,687
+A imprensa o chamou de cérebro gigante.
+
+7
+00:00:20,837 --> 00:00:24,834
+Foi programado por seis mulheres que quase ninguém mencionou por décadas.
+
+8
+00:00:24,984 --> 00:00:28,063
+Hoje seu celular é milhões de vezes mais potente.
+
+9
+00:00:28,213 --> 00:00:31,226
+Comente ENIAC se você sabia que ele pesava tanto.
+
+10
+00:00:31,226 --> 00:00:31,960
+E me segue:
+
+11
+00:00:31,960 --> 00:00:35,347
+para mais histórias de tech.

@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:03,025
+Chris's bank website won't load.
+
+2
+00:00:03,025 --> 00:00:05,005
+They're under a DDoS attack.
+
+3
+00:00:05,155 --> 00:00:06,017
+Picture it like this:
+
+4
+00:00:06,017 --> 00:00:09,387
+thousands of people calling the same number at once.
+
+5
+00:00:09,537 --> 00:00:13,439
+The line jams, and real customers can't get through.
+
+6
+00:00:13,589 --> 00:00:17,602
+If someone in your family would fall for this, send them this video.
+
+7
+00:00:17,752 --> 00:00:20,876
+Attackers use thousands of infected devices.
+
+8
+00:00:21,026 --> 00:00:24,981
+It doesn't steal data on its own, but it shuts everything down.
+
+9
+00:00:25,131 --> 00:00:28,406
+And your camera or router could be taking part.
+
+10
+00:00:28,556 --> 00:00:30,458
+Change their default password.
+
+11
+00:00:30,608 --> 00:00:34,906
+Comment TRAFFIC if a site didn't load for you because of this.
+
+12
+00:00:34,906 --> 00:00:35,599
+And follow me:
+
+13
+00:00:35,599 --> 00:00:39,102
+more tech explained.

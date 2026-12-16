@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:03,675
+Chris's gallery is full of memes from groups he never opened.
+
+2
+00:00:03,825 --> 00:00:05,682
+WhatsApp downloads them on its own.
+
+3
+00:00:05,832 --> 00:00:08,860
+Go to Settings, Storage and data.
+
+4
+00:00:09,010 --> 00:00:12,073
+Save this now, or you'll forget later.
+
+5
+00:00:12,223 --> 00:00:14,078
+Tap Auto-download.
+
+6
+00:00:14,228 --> 00:00:17,571
+And choose No media for cellular, Wi-Fi, and roaming.
+
+7
+00:00:17,721 --> 00:00:20,095
+That way, only what you tap gets downloaded.
+
+8
+00:00:20,245 --> 00:00:23,570
+And never open a dot-apk file someone sends you:
+
+9
+00:00:23,570 --> 00:00:24,486
+it's an app.
+
+10
+00:00:24,636 --> 00:00:27,420
+Comment DOWNLOAD once you turn it off.
+
+11
+00:00:27,420 --> 00:00:28,152
+And follow me:
+
+12
+00:00:28,152 --> 00:00:32,047
+tomorrow there's another hack of the day.

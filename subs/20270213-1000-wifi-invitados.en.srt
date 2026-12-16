@@ -1,0 +1,55 @@
+1
+00:00:00,100 --> 00:00:03,004
+Everyone who visits Chris connects to his Wi-Fi.
+
+2
+00:00:03,154 --> 00:00:06,353
+And ends up on the same network as his cameras and computer.
+
+3
+00:00:06,503 --> 00:00:07,380
+The solution:
+
+4
+00:00:07,380 --> 00:00:09,084
+a guest network.
+
+5
+00:00:09,234 --> 00:00:12,296
+Save this now, before you forget.
+
+6
+00:00:12,446 --> 00:00:14,749
+Go to your router's settings.
+
+7
+00:00:14,749 --> 00:00:16,919
+The address is on the label.
+
+8
+00:00:17,069 --> 00:00:19,461
+Look for Guest Network, or Guest.
+
+9
+00:00:19,611 --> 00:00:20,857
+Set a different password:
+
+10
+00:00:20,857 --> 00:00:24,181
+it gives internet, but hides your devices.
+
+11
+00:00:24,331 --> 00:00:27,957
+If you can't find it, ask your internet provider.
+
+12
+00:00:28,107 --> 00:00:30,545
+Comment GUEST once you set it up.
+
+13
+00:00:30,545 --> 00:00:31,261
+And follow me:
+
+14
+00:00:31,261 --> 00:00:35,110
+tomorrow brings another hack of the day.

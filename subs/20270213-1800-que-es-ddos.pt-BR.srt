@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:03,025
+O site do banco do Chris não quer carregar.
+
+2
+00:00:03,025 --> 00:00:05,005
+Eles estão sofrendo um ataque DDoS.
+
+3
+00:00:05,155 --> 00:00:06,017
+Pense assim:
+
+4
+00:00:06,017 --> 00:00:09,387
+milhares de pessoas ligando pro mesmo número ao mesmo tempo.
+
+5
+00:00:09,537 --> 00:00:13,439
+A linha congestiona, e clientes de verdade não conseguem entrar.
+
+6
+00:00:13,589 --> 00:00:17,602
+Se alguém da sua família cairia nessa, mande esse vídeo.
+
+7
+00:00:17,752 --> 00:00:20,876
+Os invasores usam milhares de aparelhos infectados.
+
+8
+00:00:21,026 --> 00:00:24,981
+Não rouba dados por si só, mas deixa tudo fora do ar.
+
+9
+00:00:25,131 --> 00:00:28,406
+E a sua câmera ou roteador podem estar participando.
+
+10
+00:00:28,556 --> 00:00:30,458
+Troque a senha padrão de fábrica.
+
+11
+00:00:30,608 --> 00:00:34,906
+Comente TRÁFEGO se um site já não carregou pra você por causa disso.
+
+12
+00:00:34,906 --> 00:00:35,599
+E me siga:
+
+13
+00:00:35,599 --> 00:00:39,102
+mais tecnologia explicada.

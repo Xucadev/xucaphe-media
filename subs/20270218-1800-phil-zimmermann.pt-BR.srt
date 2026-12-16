@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:00,431
+Chris,
+
+2
+00:00:00,431 --> 00:00:04,404
+você sabia que a criptografia já foi tratada como uma arma?
+
+3
+00:00:04,554 --> 00:00:10,752
+Em 1991, Phil Zimmermann lançou um programa grátis para criptografar e-mails.
+
+4
+00:00:10,902 --> 00:00:12,552
+Ele se chamava PGP.
+
+5
+00:00:12,702 --> 00:00:15,674
+Manda isso para quem sempre te pergunta essas coisas.
+
+6
+00:00:15,824 --> 00:00:19,622
+E o governo dos EUA o investigou por três anos.
+
+7
+00:00:19,772 --> 00:00:23,646
+Em 1996, encerraram o caso, sem acusações.
+
+8
+00:00:23,796 --> 00:00:26,297
+Hoje o WhatsApp e o Signal seguem a mesma ideia.
+
+9
+00:00:26,447 --> 00:00:29,611
+Que só você e a outra pessoa possam ler o que escrevem.
+
+10
+00:00:29,761 --> 00:00:32,630
+Comente PGP se você não conhecia essa história.
+
+11
+00:00:32,630 --> 00:00:33,366
+E me siga:
+
+12
+00:00:33,366 --> 00:00:37,343
+mais mentes que mudaram tudo.
