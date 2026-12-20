@@ -4737,7 +4737,19 @@
    }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)",
-  "hora_nota": "YouTube a las 16:00 (mejor hora en Metricool); IG/TikTok a las 18:00"
+  "hora_nota": "YouTube a las 16:00 (mejor hora en Metricool); IG/TikTok a las 18:00",
+  "estado": {
+   "youtube": {
+    "intentos": 0,
+    "url": "https://youtube.com/shorts/97PjNfN35-8",
+    "publicado": "2026-12-20T13:48:02+00:00",
+    "subs": [
+     "en",
+     "es",
+     "pt-BR"
+    ]
+   }
+  }
  },
  {
   "id": "20261221-1000-tarjetas-regalo",
