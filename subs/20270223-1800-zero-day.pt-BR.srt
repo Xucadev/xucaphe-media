@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:01,182
+O Chris recebe:
+
+2
+00:00:01,182 --> 00:00:03,720
+atualização urgente de segurança.
+
+3
+00:00:03,870 --> 00:00:06,648
+Diz que a falha já tá sendo explorada.
+
+4
+00:00:06,798 --> 00:00:08,680
+Isso é uma falha de dia zero.
+
+5
+00:00:08,830 --> 00:00:12,843
+Se alguém da sua família cairia nessa, manda esse vídeo.
+
+6
+00:00:12,993 --> 00:00:16,533
+Os invasores usam antes do fabricante corrigir.
+
+7
+00:00:16,683 --> 00:00:19,539
+O fabricante teve zero dias pra se preparar.
+
+8
+00:00:19,689 --> 00:00:22,562
+Quando sai a correção, se chama patch.
+
+9
+00:00:22,712 --> 00:00:25,947
+Se for de segurança, instala no mesmo dia.
+
+10
+00:00:26,097 --> 00:00:29,120
+Comenta PATCH se você atualiza assim que sai.
+
+11
+00:00:29,120 --> 00:00:29,857
+E me segue:
+
+12
+00:00:29,857 --> 00:00:33,469
+mais tecnologia explicada.

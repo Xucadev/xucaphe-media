@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:04,570
+Chris, everyone talks about Turing, but who cracked Enigma first?
+
+2
+00:00:04,720 --> 00:00:06,425
+A Polish mathematician:
+
+3
+00:00:06,425 --> 00:00:07,893
+Marian Rejewski.
+
+4
+00:00:08,043 --> 00:00:11,003
+Enigma was the machine used by the German army
+
+5
+00:00:11,003 --> 00:00:12,391
+to encrypt their messages.
+
+6
+00:00:12,541 --> 00:00:15,513
+Send this to someone who always asks you these things.
+
+7
+00:00:15,663 --> 00:00:20,722
+In late 1932, he reconstructed it using math.
+
+8
+00:00:20,872 --> 00:00:23,785
+In 1939, weeks before the war,
+
+9
+00:00:23,785 --> 00:00:27,515
+they shared it with the British and French.
+
+10
+00:00:27,665 --> 00:00:31,512
+That work was the foundation for what Turing's team did later.
+
+11
+00:00:31,662 --> 00:00:34,601
+Comment ENIGMA if you didn't know his story.
+
+12
+00:00:34,601 --> 00:00:35,301
+And follow me:
+
+13
+00:00:35,301 --> 00:00:39,170
+more minds that changed everything.
