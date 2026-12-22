@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:02,409
+Chris leaves his phone on the table…
+
+2
+00:00:02,409 --> 00:00:04,481
+and the bank code is visible.
+
+3
+00:00:04,631 --> 00:00:08,247
+With the screen locked, messages still show up.
+
+4
+00:00:08,397 --> 00:00:10,422
+Anyone walking by can see them.
+
+5
+00:00:10,572 --> 00:00:13,635
+Save this now, before you forget.
+
+6
+00:00:13,785 --> 00:00:14,558
+On iPhone:
+
+7
+00:00:14,558 --> 00:00:19,288
+Notifications, Show Previews, When Unlocked.
+
+8
+00:00:19,438 --> 00:00:20,292
+On Android:
+
+9
+00:00:20,292 --> 00:00:24,731
+Notifications, Lock screen, Hide content.
+
+10
+00:00:24,881 --> 00:00:27,897
+This way you only see the alert, not the message.
+
+11
+00:00:28,047 --> 00:00:30,470
+Comment HIDDEN when you change it.
+
+12
+00:00:30,470 --> 00:00:31,205
+And follow me:
+
+13
+00:00:31,205 --> 00:00:35,105
+tomorrow there's another hack of the day.

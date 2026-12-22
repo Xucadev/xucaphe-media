@@ -1,0 +1,43 @@
+1
+00:00:00,100 --> 00:00:02,948
+Chris, o que tem dentro de um QR Code?
+
+2
+00:00:03,098 --> 00:00:05,912
+Só um link, desenhado em quadradinhos.
+
+3
+00:00:06,062 --> 00:00:06,807
+O problema:
+
+4
+00:00:06,807 --> 00:00:09,769
+você não sabe para onde vai até escanear.
+
+5
+00:00:09,919 --> 00:00:12,982
+Salva agora, porque na hora você esquece.
+
+6
+00:00:13,132 --> 00:00:16,202
+Por isso colam códigos falsos em cima dos reais.
+
+7
+00:00:16,352 --> 00:00:20,234
+Antes de abrir, veja o endereço que a câmera mostra.
+
+8
+00:00:20,384 --> 00:00:23,241
+Se pedir cartão ou senha, fecha.
+
+9
+00:00:23,391 --> 00:00:26,246
+Comenta QR se você escaneia QR sem olhar.
+
+10
+00:00:26,246 --> 00:00:27,038
+E me segue:
+
+11
+00:00:27,038 --> 00:00:30,790
+mais tecnologia explicada.
