@@ -4939,7 +4939,19 @@
     }
    }
   },
-  "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
+  "otras_redes": "Metricool (Instagram, Facebook, TikTok)",
+  "estado": {
+   "youtube": {
+    "intentos": 0,
+    "url": "https://youtube.com/shorts/qGbb8DrFjl8",
+    "publicado": "2026-12-23T02:56:31+00:00",
+    "subs": [
+     "en",
+     "es",
+     "pt-BR"
+    ]
+   }
+  }
  },
  {
   "id": "20261223-1800-streaming-falso",
