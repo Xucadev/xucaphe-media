@@ -1,0 +1,43 @@
+1
+00:00:00,100 --> 00:00:03,462
+Chris, what was the first big virus panic?
+
+2
+00:00:03,612 --> 00:00:08,310
+The Michelangelo virus, on March 6, 1992.
+
+3
+00:00:08,460 --> 00:00:11,362
+It hid in the boot sector and spread via floppies.
+
+4
+00:00:11,512 --> 00:00:15,265
+Stay till the end, the most important part is coming up.
+
+5
+00:00:15,415 --> 00:00:18,585
+Every March 6th, it wiped drive data.
+
+6
+00:00:18,735 --> 00:00:21,412
+The news turned it into a global panic.
+
+7
+00:00:21,562 --> 00:00:25,224
+It infected less than reported, but left a lesson:
+
+8
+00:00:25,224 --> 00:00:26,659
+backups.
+
+9
+00:00:26,809 --> 00:00:30,391
+Comment MICHELANGELO if you remember floppy disks.
+
+10
+00:00:30,391 --> 00:00:31,067
+And follow me:
+
+11
+00:00:31,067 --> 00:00:34,323
+for more tech stories.

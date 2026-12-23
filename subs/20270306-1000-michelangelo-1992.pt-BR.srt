@@ -1,0 +1,43 @@
+1
+00:00:00,100 --> 00:00:03,462
+Chris, qual foi o primeiro grande pânico de vírus?
+
+2
+00:00:03,612 --> 00:00:08,310
+O vírus Michelangelo, em 6 de março de 1992.
+
+3
+00:00:08,460 --> 00:00:11,362
+Escondia no boot e se espalhava por disquetes.
+
+4
+00:00:11,512 --> 00:00:15,265
+Fica até o final, que o mais importante vem agora.
+
+5
+00:00:15,415 --> 00:00:18,585
+Todo 6 de março, apagava dados do disco.
+
+6
+00:00:18,735 --> 00:00:21,412
+As notícias transformaram isso num pânico mundial.
+
+7
+00:00:21,562 --> 00:00:25,224
+Infectou menos do que se falou, mas deixou uma lição:
+
+8
+00:00:25,224 --> 00:00:26,659
+fazer backup.
+
+9
+00:00:26,809 --> 00:00:30,391
+Comenta MICHELANGELO se você lembra dos disquetes.
+
+10
+00:00:30,391 --> 00:00:31,067
+E me segue:
+
+11
+00:00:31,067 --> 00:00:34,323
+para mais histórias de tech.

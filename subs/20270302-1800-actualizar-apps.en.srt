@@ -1,0 +1,39 @@
+1
+00:00:00,100 --> 00:00:03,366
+Chris, why do apps update every week?
+
+2
+00:00:03,516 --> 00:00:06,371
+Most of the time, they're fixing a security flaw.
+
+3
+00:00:06,521 --> 00:00:09,947
+And when the fix comes out, everyone knows what was broken.
+
+4
+00:00:10,097 --> 00:00:13,069
+Send this to whoever is always asking you these things.
+
+5
+00:00:13,219 --> 00:00:15,847
+Attackers look for anyone who hasn't updated.
+
+6
+00:00:15,997 --> 00:00:18,546
+Turn on automatic updates.
+
+7
+00:00:18,696 --> 00:00:20,676
+And delete apps you don't use anymore.
+
+8
+00:00:20,826 --> 00:00:24,232
+Comment UPDATE if you have them on automatic.
+
+9
+00:00:24,232 --> 00:00:24,972
+And follow me:
+
+10
+00:00:24,972 --> 00:00:28,667
+every week, more answers why.
