@@ -5102,7 +5102,19 @@
    }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)",
-  "hora_nota": "Felicitación de Navidad (prueba de subnichos: cálido vs. dominicano con humor), 21:00 en todas las redes"
+  "hora_nota": "Felicitación de Navidad (prueba de subnichos: cálido vs. dominicano con humor), 21:00 en todas las redes",
+  "estado": {
+   "youtube": {
+    "intentos": 0,
+    "url": "https://youtube.com/shorts/N1G6n7Xy6co",
+    "publicado": "2026-12-24T16:03:02+00:00",
+    "subs": [
+     "en",
+     "es",
+     "pt-BR"
+    ]
+   }
+  }
  },
  {
   "id": "20261225-2100-navidad-dominicana",
@@ -5131,7 +5143,19 @@
    }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)",
-  "hora_nota": "Felicitación de Navidad (prueba de subnichos: cálido vs. dominicano con humor), 21:00 en todas las redes"
+  "hora_nota": "Felicitación de Navidad (prueba de subnichos: cálido vs. dominicano con humor), 21:00 en todas las redes",
+  "estado": {
+   "youtube": {
+    "intentos": 0,
+    "url": "https://youtube.com/shorts/gb2T8U0j49E",
+    "publicado": "2026-12-24T16:03:10+00:00",
+    "subs": [
+     "en",
+     "es",
+     "pt-BR"
+    ]
+   }
+  }
  },
  {
   "id": "20261225-1000-telefono-nuevo-p1",
