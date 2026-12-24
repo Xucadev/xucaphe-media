@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:03,816
+Chris, who was the first woman to win the Turing Award?
+
+2
+00:00:03,966 --> 00:00:05,325
+Frances Allen.
+
+3
+00:00:05,325 --> 00:00:09,861
+She joined IBM in 1957 to teach programming.
+
+4
+00:00:10,011 --> 00:00:12,192
+She stayed for 45 years.
+
+5
+00:00:12,342 --> 00:00:16,095
+Stay until the end, the most important part is coming up.
+
+6
+00:00:16,245 --> 00:00:17,919
+She worked on compilers:
+
+7
+00:00:17,919 --> 00:00:21,496
+they translate code for machines and make it run faster.
+
+8
+00:00:21,646 --> 00:00:26,287
+In 2006, she won the Turing Award, the top prize in computing.
+
+9
+00:00:26,437 --> 00:00:28,708
+Happy International Women's Day.
+
+10
+00:00:28,858 --> 00:00:31,734
+Comment ALLEN if you didn't know her story.
+
+11
+00:00:31,734 --> 00:00:32,436
+And follow me:
+
+12
+00:00:32,436 --> 00:00:36,310
+for more minds that changed everything.

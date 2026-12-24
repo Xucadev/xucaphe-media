@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:02,299
+Chris uses the same password everywhere.
+
+2
+00:00:02,299 --> 00:00:03,734
+What's wrong with that?
+
+3
+00:00:03,884 --> 00:00:07,080
+When a site gets breached, passwords circulate.
+
+4
+00:00:07,230 --> 00:00:10,302
+Attackers test them on other sites.
+
+5
+00:00:10,452 --> 00:00:13,424
+Send this to whoever always asks you these things.
+
+6
+00:00:13,574 --> 00:00:16,334
+Email, social media, the bank.
+
+7
+00:00:16,484 --> 00:00:18,617
+A single breach unlocks everything.
+
+8
+00:00:18,767 --> 00:00:21,893
+Use a unique password for each account and a manager.
+
+9
+00:00:22,043 --> 00:00:24,424
+And turn on two-step verification.
+
+10
+00:00:24,574 --> 00:00:27,604
+Comment CHANGED if you use the same one everywhere.
+
+11
+00:00:27,604 --> 00:00:28,361
+And follow me:
+
+12
+00:00:28,361 --> 00:00:32,101
+every week, more answers.

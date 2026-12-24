@@ -1,0 +1,43 @@
+1
+00:00:00,100 --> 00:00:03,091
+Mandaram um link pro Chris com o "novo app" do banco.
+
+2
+00:00:03,241 --> 00:00:06,043
+Se o seu WhatsApp tem permissão para instalar apps…
+
+3
+00:00:06,193 --> 00:00:08,567
+…esse app falso é instalado em dois toques.
+
+4
+00:00:08,717 --> 00:00:11,780
+Salva agora, porque na hora você esquece.
+
+5
+00:00:11,930 --> 00:00:13,185
+Procure em Configurações:
+
+6
+00:00:13,185 --> 00:00:15,347
+Instalar apps desconhecidos.
+
+7
+00:00:15,497 --> 00:00:19,522
+Tire a permissão de todos, principalmente do navegador e do WhatsApp.
+
+8
+00:00:19,672 --> 00:00:22,301
+Apps de banco só se baixam pela loja.
+
+9
+00:00:22,451 --> 00:00:25,656
+Comente BLOQUEEI se algum app tinha a permissão.
+
+10
+00:00:25,656 --> 00:00:26,338
+E me segue:
+
+11
+00:00:26,338 --> 00:00:30,086
+amanhã tem outro hack do dia.

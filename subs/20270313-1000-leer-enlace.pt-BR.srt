@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:02,749
+Chris, como eu sei se um link é falso?
+
+2
+00:00:02,899 --> 00:00:05,728
+Olhe o nome logo antes da primeira barra.
+
+3
+00:00:05,878 --> 00:00:07,814
+Esse é o dono do site.
+
+4
+00:00:07,964 --> 00:00:11,026
+Salva agora, senão você esquece na hora.
+
+5
+00:00:11,176 --> 00:00:13,794
+Neste aqui, o dono não é o banco.
+
+6
+00:00:13,944 --> 00:00:15,221
+É pagosweb.net.
+
+7
+00:00:15,221 --> 00:00:18,586
+O nome do banco só está ali pra te enganar.
+
+8
+00:00:18,736 --> 00:00:22,256
+Segure o dedo no link para ver o endereço completo.
+
+9
+00:00:22,406 --> 00:00:25,006
+Na dúvida, digite você mesmo o endereço.
+
+10
+00:00:25,156 --> 00:00:28,259
+Comente DOMÍNIO se agora você confere os links.
+
+11
+00:00:28,259 --> 00:00:28,998
+E me segue:
+
+12
+00:00:28,998 --> 00:00:32,615
+mais tecnologia explicada.

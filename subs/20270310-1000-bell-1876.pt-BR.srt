@@ -1,0 +1,39 @@
+1
+00:00:00,100 --> 00:00:03,245
+Chris, qual foi a primeira ligação da história?
+
+2
+00:00:03,395 --> 00:00:06,538
+No dia 10 de março de 1876.
+
+3
+00:00:06,688 --> 00:00:10,264
+Alexander Graham Bell falou com seu assistente em outro quarto.
+
+4
+00:00:10,414 --> 00:00:14,168
+Fica até o final, o mais importante vem agora.
+
+5
+00:00:14,318 --> 00:00:17,987
+"Senhor Watson, venha cá, quero ver você."
+
+6
+00:00:18,137 --> 00:00:21,686
+Hoje, o telefone é a ferramenta favorita dos golpistas.
+
+7
+00:00:21,836 --> 00:00:25,233
+Se te ligarem pedindo dados, desligue e ligue você.
+
+8
+00:00:25,383 --> 00:00:28,010
+Comente WATSON se você sabia a frase.
+
+9
+00:00:28,010 --> 00:00:28,783
+E me siga:
+
+10
+00:00:28,783 --> 00:00:32,253
+mais histórias de tech.

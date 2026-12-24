@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:02,299
+O Chris usa a mesma senha pra tudo.
+
+2
+00:00:02,299 --> 00:00:03,734
+Qual é o problema?
+
+3
+00:00:03,884 --> 00:00:07,080
+Quando um site vaza, as senhas circulam.
+
+4
+00:00:07,230 --> 00:00:10,302
+Os atacantes testam elas em outros sites.
+
+5
+00:00:10,452 --> 00:00:13,424
+Manda pra quem sempre te pergunta isso.
+
+6
+00:00:13,574 --> 00:00:16,334
+O e-mail, as redes, o banco.
+
+7
+00:00:16,484 --> 00:00:18,617
+Um único vazamento abre tudo.
+
+8
+00:00:18,767 --> 00:00:21,893
+Use uma senha diferente por conta e um gerenciador.
+
+9
+00:00:22,043 --> 00:00:24,424
+E ative a verificação em duas etapas.
+
+10
+00:00:24,574 --> 00:00:27,604
+Comente MUDEI se você usa a mesma pra tudo.
+
+11
+00:00:27,604 --> 00:00:28,361
+E me segue:
+
+12
+00:00:28,361 --> 00:00:32,101
+toda semana, mais porquês.

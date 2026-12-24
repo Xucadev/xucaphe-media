@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:02,749
+Chris, how do I know if a link is fake?
+
+2
+00:00:02,899 --> 00:00:05,728
+Look at the name right before the first slash.
+
+3
+00:00:05,878 --> 00:00:07,814
+That’s the owner of the website.
+
+4
+00:00:07,964 --> 00:00:11,026
+Save this now, you’ll forget it later.
+
+5
+00:00:11,176 --> 00:00:13,794
+In this one, the owner isn't the bank.
+
+6
+00:00:13,944 --> 00:00:15,221
+It's pagosweb.net.
+
+7
+00:00:15,221 --> 00:00:18,586
+The bank's name is just there to trick you.
+
+8
+00:00:18,736 --> 00:00:22,256
+Hold down on the link to see the full address.
+
+9
+00:00:22,406 --> 00:00:25,006
+When in doubt, type the address yourself.
+
+10
+00:00:25,156 --> 00:00:28,259
+Comment DOMAIN if you check links now.
+
+11
+00:00:28,259 --> 00:00:28,998
+And follow me:
+
+12
+00:00:28,998 --> 00:00:32,615
+more tech explained.

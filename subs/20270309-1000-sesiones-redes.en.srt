@@ -1,0 +1,39 @@
+1
+00:00:00,100 --> 00:00:03,350
+Chris's account is still logged in on a phone he sold.
+
+2
+00:00:03,500 --> 00:00:06,373
+Every session stays active until you close it.
+
+3
+00:00:06,523 --> 00:00:08,306
+Go to Accounts Center.
+
+4
+00:00:08,456 --> 00:00:11,519
+Save this now before you forget.
+
+5
+00:00:11,669 --> 00:00:13,706
+Tap Where You're Logged In.
+
+6
+00:00:13,856 --> 00:00:15,985
+Log out of anything you don't recognize.
+
+7
+00:00:16,135 --> 00:00:19,048
+If you see anything weird, change your password.
+
+8
+00:00:19,198 --> 00:00:22,112
+Comment CLOSED with how many sessions you closed.
+
+9
+00:00:22,112 --> 00:00:22,840
+And follow me:
+
+10
+00:00:22,840 --> 00:00:26,723
+tomorrow there's another hack of the day.
