@@ -1,0 +1,35 @@
+1
+00:00:00,100 --> 00:00:03,500
+At the beach, Chris shares his phone's internet.
+
+2
+00:00:03,650 --> 00:00:05,859
+His password is still the default one.
+
+3
+00:00:06,009 --> 00:00:09,071
+Save this now, before you forget.
+
+4
+00:00:09,221 --> 00:00:12,217
+Anyone nearby connects and uses up his data.
+
+5
+00:00:12,367 --> 00:00:15,625
+Settings, Hotspot, Password.
+
+6
+00:00:15,775 --> 00:00:17,545
+And turn it off when you're done.
+
+7
+00:00:17,695 --> 00:00:20,021
+Comment PASSWORD when you change it.
+
+8
+00:00:20,021 --> 00:00:20,749
+And follow me:
+
+9
+00:00:20,749 --> 00:00:24,627
+tomorrow there's another hack of the day.

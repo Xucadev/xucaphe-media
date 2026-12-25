@@ -1,0 +1,43 @@
+1
+00:00:00,100 --> 00:00:02,302
+Chris's internet is slow...
+
+2
+00:00:02,302 --> 00:00:04,674
+and there are devices that aren't his.
+
+3
+00:00:04,824 --> 00:00:09,000
+The neighbor, a guest from months ago, an old phone.
+
+4
+00:00:09,150 --> 00:00:12,376
+Go to your provider's app or router page.
+
+5
+00:00:12,526 --> 00:00:15,589
+Save this now, or you'll forget later.
+
+6
+00:00:15,739 --> 00:00:18,342
+Look for the connected devices list.
+
+7
+00:00:18,492 --> 00:00:21,668
+If you see anything strange, change the Wi-Fi password.
+
+8
+00:00:21,818 --> 00:00:25,183
+The router address is usually on the bottom label.
+
+9
+00:00:25,333 --> 00:00:27,896
+Comment INTRUSO if you found one.
+
+10
+00:00:27,896 --> 00:00:28,628
+And follow me:
+
+11
+00:00:28,628 --> 00:00:32,521
+tomorrow there's another hack of the day.
