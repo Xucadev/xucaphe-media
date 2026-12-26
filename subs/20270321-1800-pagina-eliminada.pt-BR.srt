@@ -1,0 +1,39 @@
+1
+00:00:00,100 --> 00:00:03,516
+A página do negócio do Chris recebe um aviso da Meta.
+
+2
+00:00:03,666 --> 00:00:07,992
+"Sua página será excluída em 24 horas por infração."
+
+3
+00:00:08,142 --> 00:00:11,093
+O link pede a senha dele e o código de duas etapas.
+
+4
+00:00:11,243 --> 00:00:13,798
+Mande para os seus pais antes que recebam isso.
+
+5
+00:00:13,948 --> 00:00:16,597
+Os avisos reais aparecem dentro do app.
+
+6
+00:00:16,747 --> 00:00:19,419
+Não acesse links de mensagens nem de e-mails.
+
+7
+00:00:19,569 --> 00:00:22,150
+E nunca dê o seu código de duas etapas a ninguém.
+
+8
+00:00:22,300 --> 00:00:25,415
+Comente PÁGINA se você recebeu um aviso assim.
+
+9
+00:00:25,415 --> 00:00:26,193
+E me siga:
+
+10
+00:00:26,193 --> 00:00:30,221
+em breve, mais um golpe exposto.

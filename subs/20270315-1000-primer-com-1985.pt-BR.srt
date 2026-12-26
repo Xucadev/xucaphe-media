@@ -1,0 +1,39 @@
+1
+00:00:00,100 --> 00:00:03,178
+Chris, qual foi o primeiro ponto com da internet?
+
+2
+00:00:03,328 --> 00:00:08,089
+symbolics ponto com, em 15 de março de 1985.
+
+3
+00:00:08,239 --> 00:00:10,742
+Uma empresa de computadores que registrou.
+
+4
+00:00:10,892 --> 00:00:13,954
+Salva agora, que depois você esquece.
+
+5
+00:00:14,104 --> 00:00:16,562
+Faltavam anos para a web existir.
+
+6
+00:00:16,712 --> 00:00:20,126
+Hoje qualquer um registra um nome parecido com o do seu banco.
+
+7
+00:00:20,276 --> 00:00:23,143
+Um ponto com não torna um site confiável.
+
+8
+00:00:23,293 --> 00:00:26,772
+Comente PONTOCOM se você não sabia qual era o primeiro.
+
+9
+00:00:26,772 --> 00:00:27,468
+E me segue:
+
+10
+00:00:27,468 --> 00:00:30,769
+para mais histórias de tech.

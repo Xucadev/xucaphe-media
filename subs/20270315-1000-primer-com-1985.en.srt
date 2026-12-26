@@ -1,0 +1,39 @@
+1
+00:00:00,100 --> 00:00:03,178
+Chris, what was the first dot-com on the internet?
+
+2
+00:00:03,328 --> 00:00:08,089
+symbolics dot com, on March 15, 1985.
+
+3
+00:00:08,239 --> 00:00:10,742
+Registered by a computer company.
+
+4
+00:00:10,892 --> 00:00:13,954
+Save this now, before you forget it.
+
+5
+00:00:14,104 --> 00:00:16,562
+It was years before the web even existed.
+
+6
+00:00:16,712 --> 00:00:20,126
+Today anyone can register a name like your bank's.
+
+7
+00:00:20,276 --> 00:00:23,143
+A dot-com doesn't make a website trustworthy.
+
+8
+00:00:23,293 --> 00:00:26,772
+Comment DOTCOM if you didn't know the first one.
+
+9
+00:00:26,772 --> 00:00:27,468
+And follow me:
+
+10
+00:00:27,468 --> 00:00:30,769
+for more tech stories.

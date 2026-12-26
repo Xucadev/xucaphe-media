@@ -1,0 +1,43 @@
+1
+00:00:00,100 --> 00:00:02,486
+Chris, what was the first tweet?
+
+2
+00:00:02,636 --> 00:00:05,062
+March 21, 2006.
+
+3
+00:00:05,212 --> 00:00:06,762
+Jack Dorsey wrote:
+
+4
+00:00:06,762 --> 00:00:08,556
+just setting up my twttr.
+
+5
+00:00:08,706 --> 00:00:11,768
+Save this now, before you forget it.
+
+6
+00:00:11,918 --> 00:00:15,446
+That service became Twitter, and today it's called X.
+
+7
+00:00:15,596 --> 00:00:18,148
+What you post there is public and stays.
+
+8
+00:00:18,298 --> 00:00:21,177
+Would you mind if your boss reads it in ten years?
+
+9
+00:00:21,327 --> 00:00:24,554
+Comment TWEET if you've had an account for years.
+
+10
+00:00:24,554 --> 00:00:25,256
+And follow me for:
+
+11
+00:00:25,256 --> 00:00:28,569
+more tech stories.

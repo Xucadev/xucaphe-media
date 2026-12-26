@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:02,857
+Chris, how do they guess a password?
+
+2
+00:00:03,007 --> 00:00:03,836
+They don't guess:
+
+3
+00:00:03,836 --> 00:00:06,975
+a program tries all combinations.
+
+4
+00:00:07,125 --> 00:00:09,418
+One after another, super fast.
+
+5
+00:00:09,568 --> 00:00:13,322
+Stay until the end, the most important part is next.
+
+6
+00:00:13,472 --> 00:00:16,764
+The shorter your password, the faster they find it.
+
+7
+00:00:16,914 --> 00:00:19,018
+What matters most is length:
+
+8
+00:00:19,018 --> 00:00:21,156
+a phrase with multiple words.
+
+9
+00:00:21,306 --> 00:00:24,162
+And two-step verification stops the attack.
+
+10
+00:00:24,312 --> 00:00:26,941
+Comment LONG if your password is short.
+
+11
+00:00:26,941 --> 00:00:27,692
+And follow me:
+
+12
+00:00:27,692 --> 00:00:31,340
+more tech explained.

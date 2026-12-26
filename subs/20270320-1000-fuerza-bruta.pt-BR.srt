@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:02,857
+Chris, como eles adivinham uma senha?
+
+2
+00:00:03,007 --> 00:00:03,836
+Eles não adivinham:
+
+3
+00:00:03,836 --> 00:00:06,975
+um programa testa todas as combinações.
+
+4
+00:00:07,125 --> 00:00:09,418
+Uma atrás da outra, muito rápido.
+
+5
+00:00:09,568 --> 00:00:13,322
+Fique até o final, o mais importante vem agora.
+
+6
+00:00:13,472 --> 00:00:16,764
+Quanto mais curta a sua senha, mais rápido encontram.
+
+7
+00:00:16,914 --> 00:00:19,018
+O que mais importa é o tamanho:
+
+8
+00:00:19,018 --> 00:00:21,156
+uma frase com várias palavras.
+
+9
+00:00:21,306 --> 00:00:24,162
+E a verificação em duas etapas para o ataque.
+
+10
+00:00:24,312 --> 00:00:26,941
+Comente LONGA se a sua senha for curta.
+
+11
+00:00:26,941 --> 00:00:27,692
+E me segue:
+
+12
+00:00:27,692 --> 00:00:31,340
+mais tecnologia explicada.
