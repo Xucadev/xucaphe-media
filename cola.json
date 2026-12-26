@@ -5305,7 +5305,19 @@
    }
   },
   "otras_redes": "Metricool (Instagram, Facebook, TikTok)",
-  "hora_nota": "YouTube a las 16:00 (mejor hora en Metricool); IG/TikTok a las 18:00"
+  "hora_nota": "YouTube a las 16:00 (mejor hora en Metricool); IG/TikTok a las 18:00",
+  "estado": {
+   "youtube": {
+    "intentos": 0,
+    "url": "https://youtube.com/shorts/C2UZT34W6II",
+    "publicado": "2026-12-26T13:55:59+00:00",
+    "subs": [
+     "en",
+     "es",
+     "pt-BR"
+    ]
+   }
+  }
  },
  {
   "id": "20261227-1000-telefono-nuevo-p3",
