@@ -1,0 +1,55 @@
+1
+00:00:00,100 --> 00:00:02,933
+Chris is getting cash at a street ATM.
+
+2
+00:00:03,083 --> 00:00:06,196
+They attach devices to the slot to skim your card.
+
+3
+00:00:06,346 --> 00:00:06,711
+One:
+
+4
+00:00:06,711 --> 00:00:08,172
+wiggle the card slot.
+
+5
+00:00:08,172 --> 00:00:10,532
+If it moves, don't use it.
+
+6
+00:00:10,682 --> 00:00:13,745
+Save this now, so you don't forget later.
+
+7
+00:00:13,895 --> 00:00:14,191
+Two:
+
+8
+00:00:14,191 --> 00:00:17,401
+check if the keypad is loose or raised.
+
+9
+00:00:17,551 --> 00:00:17,931
+Three:
+
+10
+00:00:17,931 --> 00:00:20,231
+cover the keypad with your hand.
+
+11
+00:00:20,381 --> 00:00:23,179
+Better yet, use ATMs inside a bank.
+
+12
+00:00:23,329 --> 00:00:25,912
+Comment ATM if you'll check from now on.
+
+13
+00:00:25,912 --> 00:00:26,650
+And follow me:
+
+14
+00:00:26,650 --> 00:00:30,560
+tomorrow there's another hack of the day.

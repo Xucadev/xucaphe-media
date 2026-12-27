@@ -1,0 +1,39 @@
+1
+00:00:00,100 --> 00:00:03,738
+Chris, remember when everyone wanted a Pentium?
+
+2
+00:00:03,888 --> 00:00:08,088
+The first one came out on March 22, 1993.
+
+3
+00:00:08,238 --> 00:00:10,613
+It was synonymous with a fast computer.
+
+4
+00:00:10,763 --> 00:00:14,516
+Stay till the end, the most important part is coming up.
+
+5
+00:00:14,666 --> 00:00:18,087
+The following year, it was found to fail at some divisions.
+
+6
+00:00:18,237 --> 00:00:20,319
+Even the newest tech has bugs.
+
+7
+00:00:20,469 --> 00:00:22,843
+That's why updates exist.
+
+8
+00:00:22,993 --> 00:00:26,734
+Comment PENTIUM if you had a Pentium computer.
+
+9
+00:00:26,734 --> 00:00:27,414
+And follow me:
+
+10
+00:00:27,414 --> 00:00:30,680
+for more tech stories.
