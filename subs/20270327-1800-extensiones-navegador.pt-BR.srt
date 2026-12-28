@@ -1,0 +1,43 @@
+1
+00:00:00,100 --> 00:00:03,199
+O Chris abre o navegador e tem doze extensões.
+
+2
+00:00:03,349 --> 00:00:06,449
+Muitas podem ler tudo o que você faz em cada página.
+
+3
+00:00:06,599 --> 00:00:08,630
+Até mesmo no site do banco.
+
+4
+00:00:08,780 --> 00:00:11,290
+Salva aí e testa hoje mesmo.
+
+5
+00:00:11,440 --> 00:00:12,080
+Chrome:
+
+6
+00:00:12,080 --> 00:00:15,080
+Menu, Extensões, Gerenciar.
+
+7
+00:00:15,230 --> 00:00:17,434
+Confira as permissões de cada uma.
+
+8
+00:00:17,584 --> 00:00:20,161
+E apague as que não usa ou não reconhece.
+
+9
+00:00:20,311 --> 00:00:23,432
+Comenta APAGUEI e quantas você deletou.
+
+10
+00:00:23,432 --> 00:00:24,158
+E me segue:
+
+11
+00:00:24,158 --> 00:00:28,033
+amanhã tem outro hack do dia.

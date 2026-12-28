@@ -1,0 +1,43 @@
+1
+00:00:00,100 --> 00:00:00,976
+Quinta-feira Santa.
+
+2
+00:00:00,976 --> 00:00:04,180
+O Chris recebe uma ligação do setor de fraudes.
+
+3
+00:00:04,330 --> 00:00:06,973
+"Tem uma compra suspeita no seu cartão."
+
+4
+00:00:07,123 --> 00:00:11,158
+Como o banco está fechado, pedem o código que vai chegar.
+
+5
+00:00:11,308 --> 00:00:13,863
+Manda pros seus pais antes que aconteça com eles.
+
+6
+00:00:14,013 --> 00:00:17,258
+Eles aproveitam o feriado porque é mais difícil checar.
+
+7
+00:00:17,408 --> 00:00:20,086
+Nenhum banco pede código por telefone.
+
+8
+00:00:20,236 --> 00:00:22,722
+Desliga e liga você mesmo pro número do cartão.
+
+9
+00:00:22,872 --> 00:00:26,346
+Comenta FERIADO se já te ligaram num feriado.
+
+10
+00:00:26,346 --> 00:00:27,070
+E me segue:
+
+11
+00:00:27,070 --> 00:00:30,940
+em breve, outro golpe revelado.

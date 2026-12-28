@@ -1,0 +1,43 @@
+1
+00:00:00,100 --> 00:00:03,132
+Chris's nephew asks for his phone to play a game.
+
+2
+00:00:03,282 --> 00:00:06,113
+In two taps, he could be in his photos or buying stuff.
+
+3
+00:00:06,263 --> 00:00:08,774
+Save this and try it today.
+
+4
+00:00:08,924 --> 00:00:09,787
+On Android:
+
+5
+00:00:09,787 --> 00:00:11,447
+App pinning.
+
+6
+00:00:11,597 --> 00:00:12,344
+On iPhone:
+
+7
+00:00:12,344 --> 00:00:15,798
+Guided Access: triple-click the side button.
+
+8
+00:00:15,948 --> 00:00:18,335
+To exit the app, you need your passcode.
+
+9
+00:00:18,485 --> 00:00:20,834
+Comment PIN once you turn it on.
+
+10
+00:00:20,834 --> 00:00:21,567
+And follow me:
+
+11
+00:00:21,567 --> 00:00:25,466
+tomorrow there's another hack of the day.

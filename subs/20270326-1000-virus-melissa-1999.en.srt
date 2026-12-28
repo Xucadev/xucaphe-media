@@ -1,0 +1,39 @@
+1
+00:00:00,100 --> 00:00:03,358
+Chris, what virus sent itself to your contacts?
+
+2
+00:00:03,508 --> 00:00:08,048
+Melissa, on March 26, 1999.
+
+3
+00:00:08,198 --> 00:00:10,817
+It came hidden in a Word document.
+
+4
+00:00:10,967 --> 00:00:14,721
+Stay till the end, the most important part is next.
+
+5
+00:00:14,871 --> 00:00:18,589
+When opened, it emailed itself to the first 50 contacts.
+
+6
+00:00:18,739 --> 00:00:21,919
+Since it came from someone you knew, people opened it.
+
+7
+00:00:22,069 --> 00:00:25,245
+A file from someone you know can also be dangerous.
+
+8
+00:00:25,395 --> 00:00:28,517
+Comment ATTACHMENT if you open every attachment.
+
+9
+00:00:28,517 --> 00:00:29,226
+And follow me:
+
+10
+00:00:29,226 --> 00:00:32,557
+for more tech stories.

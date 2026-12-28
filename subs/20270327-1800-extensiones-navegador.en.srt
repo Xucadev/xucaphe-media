@@ -1,0 +1,43 @@
+1
+00:00:00,100 --> 00:00:03,199
+Chris opens his browser and has twelve extensions.
+
+2
+00:00:03,349 --> 00:00:06,449
+Many can read everything you do on every page.
+
+3
+00:00:06,599 --> 00:00:08,630
+Even on your bank's website.
+
+4
+00:00:08,780 --> 00:00:11,290
+Save this, and try it today.
+
+5
+00:00:11,440 --> 00:00:12,080
+Chrome:
+
+6
+00:00:12,080 --> 00:00:15,080
+Menu, Extensions, Manage.
+
+7
+00:00:15,230 --> 00:00:17,434
+Check the permissions for each one.
+
+8
+00:00:17,584 --> 00:00:20,161
+And delete the ones you don't use or recognize.
+
+9
+00:00:20,311 --> 00:00:23,432
+Comment DELETED and how many you removed.
+
+10
+00:00:23,432 --> 00:00:24,158
+And follow me:
+
+11
+00:00:24,158 --> 00:00:28,033
+tomorrow there's another hack of the day.

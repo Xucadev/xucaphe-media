@@ -1,0 +1,39 @@
+1
+00:00:00,100 --> 00:00:03,358
+Chris, qual vírus se enviava sozinho pros seus contatos?
+
+2
+00:00:03,508 --> 00:00:08,048
+Melissa, em 26 de março de 1999.
+
+3
+00:00:08,198 --> 00:00:10,817
+Vinha escondido num documento do Word.
+
+4
+00:00:10,967 --> 00:00:14,721
+Fica até o final, que o mais importante vem agora.
+
+5
+00:00:14,871 --> 00:00:18,589
+Ao abrir, ele se enviava pros primeiros 50 contatos.
+
+6
+00:00:18,739 --> 00:00:21,919
+Como vinha de um conhecido, o pessoal abria.
+
+7
+00:00:22,069 --> 00:00:25,245
+Um arquivo de um conhecido também pode ser perigoso.
+
+8
+00:00:25,395 --> 00:00:28,517
+Comenta ANEXO se você abre todos os anexos.
+
+9
+00:00:28,517 --> 00:00:29,226
+E me segue:
+
+10
+00:00:29,226 --> 00:00:32,557
+pra mais histórias de tech.

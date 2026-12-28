@@ -1,0 +1,43 @@
+1
+00:00:00,100 --> 00:00:02,271
+Chris chega ao estacionamento da praia.
+
+2
+00:00:02,421 --> 00:00:03,442
+Ele vê uma placa:
+
+3
+00:00:03,442 --> 00:00:05,184
+"Pague aqui com QR Code".
+
+4
+00:00:05,334 --> 00:00:07,713
+Abre uma página e ele paga no cartão.
+
+5
+00:00:07,863 --> 00:00:10,267
+Naquela noite, chegam cobranças que ele não fez.
+
+6
+00:00:10,417 --> 00:00:13,397
+O QR Code era um adesivo por cima do original.
+
+7
+00:00:13,547 --> 00:00:16,177
+Confira o link antes de abrir a página.
+
+8
+00:00:16,327 --> 00:00:20,162
+Se um QR na rua pedir cartão, pague em dinheiro.
+
+9
+00:00:20,312 --> 00:00:23,725
+Comente PAGO se já pagou com QR na rua.
+
+10
+00:00:23,725 --> 00:00:24,467
+E me siga:
+
+11
+00:00:24,467 --> 00:00:28,388
+em breve, outro golpe exposto.
