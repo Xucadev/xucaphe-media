@@ -5426,7 +5426,19 @@
     }
    }
   },
-  "otras_redes": "Metricool (Instagram, Facebook, TikTok)"
+  "otras_redes": "Metricool (Instagram, Facebook, TikTok)",
+  "estado": {
+   "youtube": {
+    "intentos": 0,
+    "url": "https://youtube.com/shorts/ZgtGc9ruDYU",
+    "publicado": "2026-12-28T03:02:56+00:00",
+    "subs": [
+     "en",
+     "es",
+     "pt-BR"
+    ]
+   }
+  }
  },
  {
   "id": "20261228-1800-linus-torvalds",
