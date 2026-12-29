@@ -1,0 +1,39 @@
+1
+00:00:00,100 --> 00:00:02,482
+Chris gets a call from a foreign number.
+
+2
+00:00:02,632 --> 00:00:05,654
+For scammers, it's cheap and hard to track.
+
+3
+00:00:05,804 --> 00:00:08,466
+A program dials thousands of random numbers.
+
+4
+00:00:08,616 --> 00:00:11,588
+Send this to whoever always asks you these things.
+
+5
+00:00:11,738 --> 00:00:14,611
+Sometimes they just want to know if your number is active.
+
+6
+00:00:14,761 --> 00:00:18,108
+If you're not expecting a call from abroad, don't answer.
+
+7
+00:00:18,258 --> 00:00:20,077
+Block and report the number.
+
+8
+00:00:20,227 --> 00:00:23,571
+Comment BLOQUEO if foreign numbers call you.
+
+9
+00:00:23,571 --> 00:00:24,298
+And follow me:
+
+10
+00:00:24,298 --> 00:00:27,958
+every week, more 'whys' answered.

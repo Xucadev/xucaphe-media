@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:02,568
+Chris has never backed up his phone.
+
+2
+00:00:02,718 --> 00:00:05,101
+The best backup is the automatic one.
+
+3
+00:00:05,251 --> 00:00:05,940
+Android:
+
+4
+00:00:05,940 --> 00:00:09,213
+Settings, Google, Backup.
+
+5
+00:00:09,363 --> 00:00:11,874
+Save this and try it today.
+
+6
+00:00:12,024 --> 00:00:12,672
+iPhone:
+
+7
+00:00:12,672 --> 00:00:16,084
+Your name, iCloud, iCloud Backup.
+
+8
+00:00:16,234 --> 00:00:16,966
+WhatsApp:
+
+9
+00:00:16,966 --> 00:00:19,249
+Chats, Chat Backup.
+
+10
+00:00:19,399 --> 00:00:21,629
+Check the date of the last backup.
+
+11
+00:00:21,779 --> 00:00:24,181
+Comment DONE when you activate it.
+
+12
+00:00:24,181 --> 00:00:24,908
+And follow me:
+
+13
+00:00:24,908 --> 00:00:28,789
+tomorrow there's another hack of the day.

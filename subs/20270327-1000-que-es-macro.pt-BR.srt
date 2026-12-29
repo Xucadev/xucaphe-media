@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:03,495
+Chris, um documento está pedindo para Habilitar Conteúdo.
+
+2
+00:00:03,495 --> 00:00:04,373
+O que eu faço?
+
+3
+00:00:04,523 --> 00:00:05,974
+Isso ativa uma macro:
+
+4
+00:00:05,974 --> 00:00:08,425
+um programa dentro do documento.
+
+5
+00:00:08,575 --> 00:00:10,466
+Serve para automatizar tarefas.
+
+6
+00:00:10,616 --> 00:00:13,678
+Salve agora, para não esquecer depois.
+
+7
+00:00:13,828 --> 00:00:16,498
+Mas também pode instalar programas espiões.
+
+8
+00:00:16,648 --> 00:00:19,510
+Por isso o Office bloqueia em arquivos da internet.
+
+9
+00:00:19,660 --> 00:00:22,519
+Se você não sabe quem fez, não habilite.
+
+10
+00:00:22,669 --> 00:00:25,736
+Comente MACROS se já viu esse aviso.
+
+11
+00:00:25,736 --> 00:00:26,484
+E me segue:
+
+12
+00:00:26,484 --> 00:00:30,125
+mais tecnologia explicada.

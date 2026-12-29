@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:03,495
+Chris, a document is asking me to Enable Content.
+
+2
+00:00:03,495 --> 00:00:04,373
+What do I do?
+
+3
+00:00:04,523 --> 00:00:05,974
+That triggers a macro:
+
+4
+00:00:05,974 --> 00:00:08,425
+a program inside the document.
+
+5
+00:00:08,575 --> 00:00:10,466
+It's used to automate tasks.
+
+6
+00:00:10,616 --> 00:00:13,678
+Save this now, before you forget later.
+
+7
+00:00:13,828 --> 00:00:16,498
+But it can also install spyware.
+
+8
+00:00:16,648 --> 00:00:19,510
+That's why Office blocks them on internet files.
+
+9
+00:00:19,660 --> 00:00:22,519
+If you don't know who created it, don't enable it.
+
+10
+00:00:22,669 --> 00:00:25,736
+Comment MACROS if you've seen this alert.
+
+11
+00:00:25,736 --> 00:00:26,484
+And follow me:
+
+12
+00:00:26,484 --> 00:00:30,125
+more tech explained.

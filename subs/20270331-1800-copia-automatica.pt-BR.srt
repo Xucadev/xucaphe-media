@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:02,568
+O Chris nunca fez backup do celular.
+
+2
+00:00:02,718 --> 00:00:05,101
+O melhor backup é o que faz sozinho.
+
+3
+00:00:05,251 --> 00:00:05,940
+Android:
+
+4
+00:00:05,940 --> 00:00:09,213
+Configurações, Google, Backup.
+
+5
+00:00:09,363 --> 00:00:11,874
+Salve e teste hoje mesmo.
+
+6
+00:00:12,024 --> 00:00:12,672
+iPhone:
+
+7
+00:00:12,672 --> 00:00:16,084
+Seu nome, iCloud, Backup do iCloud.
+
+8
+00:00:16,234 --> 00:00:16,966
+WhatsApp:
+
+9
+00:00:16,966 --> 00:00:19,249
+Conversas, Backup de conversas.
+
+10
+00:00:19,399 --> 00:00:21,629
+Confira a data do último backup.
+
+11
+00:00:21,779 --> 00:00:24,181
+Comente ATIVEI quando ativar.
+
+12
+00:00:24,181 --> 00:00:24,908
+E me segue:
+
+13
+00:00:24,908 --> 00:00:28,789
+amanhã tem outro hack do dia.
