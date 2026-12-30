@@ -1,0 +1,43 @@
+1
+00:00:00,100 --> 00:00:02,713
+Chris, how do I never lose my photos?
+
+2
+00:00:02,863 --> 00:00:04,637
+With the 3-2-1 rule.
+
+3
+00:00:04,787 --> 00:00:06,604
+Three copies of what's important.
+
+4
+00:00:06,754 --> 00:00:09,817
+Save this now, because you'll forget later.
+
+5
+00:00:09,967 --> 00:00:11,687
+In two different places:
+
+6
+00:00:11,687 --> 00:00:13,440
+the phone and a drive.
+
+7
+00:00:13,590 --> 00:00:15,982
+And one off-site, in the cloud.
+
+8
+00:00:16,132 --> 00:00:18,835
+And test every now and then that the backup opens.
+
+9
+00:00:18,985 --> 00:00:22,055
+Comment COPY if you have a backup of your photos.
+
+10
+00:00:22,055 --> 00:00:22,769
+And follow me:
+
+11
+00:00:22,769 --> 00:00:26,325
+more tech explained.
